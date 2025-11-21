@@ -1,9 +1,12 @@
-import React from 'react'
+import HistoryLanding from "@/components/HistoryLanding";
+import React from "react";
 
 const History = () => {
   return (
-    <div className="h-screen bg-gray-600">History</div>
-  )
-}
+    <div className=" bg-gray-600">
+      <HistoryLanding />
+    </div>
+  );
+};
 
-export default History
+export default History;
