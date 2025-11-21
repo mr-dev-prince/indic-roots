@@ -1,29 +1,43 @@
 import { NextResponse } from "next/server";
 
-// For demonstration, we'll just store scores in memory.
-// In production, use a database like MongoDB, PostgreSQL, Firebase, etc.
-let leaderboard = [];
+// In-memory leaderboard object: key = state, value = array of scores
+let leaderboardByState = {};
 
 export async function POST(request) {
   try {
-    const { name, score } = await request.json();
+    const { name, score, state } = await request.json();
 
-    if (!name || score === undefined) {
-      return NextResponse.json({ error: "Name and score are required" }, { status: 400 });
+    if (!name || score === undefined || !state) {
+      return NextResponse.json(
+        { error: "Name, score and state are required" },
+        { status: 400 }
+      );
     }
 
-    // Add the new score
-    leaderboard.push({ name, score });
+    // Initialize array if it doesn't exist
+    if (!leaderboardByState[state]) leaderboardByState[state] = [];
 
+    leaderboardByState[state].push({ name, score });
     // Sort descending by score
-    leaderboard.sort((a, b) => b.score - a.score);
+    leaderboardByState[state].sort((a, b) => b.score - a.score);
 
-    return NextResponse.json({ message: "Score added", leaderboard });
-  } catch (error) {
-    return NextResponse.json({ error: error.message }, { status: 500 });
+    return NextResponse.json({
+      message: "Score added",
+      leaderboard: leaderboardByState[state],
+    });
+  } catch (err) {
+    return NextResponse.json({ error: err.message }, { status: 500 });
   }
 }
 
-export async function GET() {
+export async function GET(request) {
+  const { searchParams } = new URL(request.url);
+  const state = searchParams.get("state");
+
+  if (!state) {
+    return NextResponse.json({ error: "State is required" }, { status: 400 });
+  }
+
+  const leaderboard = leaderboardByState[state] || [];
   return NextResponse.json({ leaderboard });
 }

@@ -64,12 +64,12 @@ export default function QuizPage() {
   // Step 3: Quiz finished
   if (currentQIndex >= questions.length) {
     if (playerName) {
-      fetch("/api/games/quiz", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: playerName, score }),
-      }).catch((err) => console.error("Failed to save score:", err));
-    }
+    fetch("/api/games/quiz", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: playerName, score, state: selectedState }),
+    }).catch((err) => console.error("Failed to save score:", err));
+  }
 
     return (
       <Result
@@ -97,7 +97,7 @@ export default function QuizPage() {
           onAnswer={handleAnswer}
           playerName={playerName}
         />
-        <Leaderboard scores={scores} />
+        <Leaderboard state={selectedState} />
       </div>
 
       <StateSelector

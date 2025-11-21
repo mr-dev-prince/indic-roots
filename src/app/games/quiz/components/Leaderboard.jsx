@@ -1,21 +1,25 @@
 "use client";
 import { useEffect, useState } from "react";
 
-export default function Leaderboard() {
+export default function Leaderboard({ state }) {
   const [scores, setScores] = useState([]);
 
   useEffect(() => {
-    fetch("/api/games/quiz")
+    if (!state) return;
+
+    fetch(`/api/games/quiz?state=${state}`)
       .then((res) => res.json())
       .then((data) => setScores(data.leaderboard || []))
       .catch((err) => console.error(err));
-  }, []);
+  }, [state]);
 
   const sortedScores = [...scores].sort((a, b) => b.score - a.score);
 
   return (
     <div className="mt-8 bg-gray-100 p-4 rounded-lg shadow-inner">
-      <h2 className="text-xl font-semibold mb-2 text-gray-700">Leaderboard</h2>
+      <h2 className="text-xl font-semibold mb-2 text-gray-700">
+        {state} Leaderboard
+      </h2>
       {sortedScores.length === 0 ? (
         <p className="text-gray-600">No scores yet. Be the first!</p>
       ) : (
