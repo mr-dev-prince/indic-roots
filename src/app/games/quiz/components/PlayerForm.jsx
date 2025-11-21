@@ -30,6 +30,7 @@ export default function PlayerForm({ onSubmit }) {
           Start Quiz
         </button>
       </form>
+      
     </div>
   );
 }

@@ -7,10 +7,17 @@ export default function Leaderboard({ state }) {
   useEffect(() => {
     if (!state) return;
 
-    fetch(`/api/games/quiz?state=${state}`)
-      .then((res) => res.json())
-      .then((data) => setScores(data.leaderboard || []))
-      .catch((err) => console.error(err));
+    const fetchLeaderboard = async () => {
+      try {
+        const res = await fetch(`/api/games/quiz?state=${state}`);
+        const data = await res.json();
+        setScores(data.leaderboard || []);
+      } catch (err) {
+        console.error("Failed to fetch leaderboard:", err);
+      }
+    };
+
+    fetchLeaderboard();
   }, [state]);
 
   const sortedScores = [...scores].sort((a, b) => b.score - a.score);
