@@ -26,29 +26,3 @@ button {
 .navigation-button-dev {
   @apply p-3 bg-white outline-none cursor-pointer hover:scale-95 mx-3 rounded-md;
 }
-
-.animated-border {
-  background: linear-gradient(
-    130deg,
-    #ff8a00,
-    #e52e71,
-    #4b00e0,
-    #00c6ff,
-    #ff8a00
-  );
-  background-size: 400% 400%;
-  animation: moveGradient 6s ease infinite;
-  border-radius: 0.75rem; /* match rounded-xl */
-}
-
-@keyframes moveGradient {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
