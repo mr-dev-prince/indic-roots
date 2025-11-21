@@ -5,7 +5,6 @@ import clientPromise from "@/lib/mongodb";
 export async function POST(request) {
   try {
     const { name, score, state } = await request.json();
-    console.log(name, score, state);
 
     if (!name || score === undefined || !state) {
       return NextResponse.json(
@@ -15,15 +14,15 @@ export async function POST(request) {
     }
 
     const client = await clientPromise;
-    console.log(client,"in route.js");
+
     const db = client.db("indic_roots"); // database name
-    console.log(db,"in route.js");
+
     const collection = db.collection("leaderboard");
-    console.log(collection);
+
 
     await collection.insertOne({ name, score, state, createdAt: new Date() });
 
-    console.log("here");
+
 
     // Return updated leaderboard for the state
     const leaderboard = await collection
@@ -32,7 +31,7 @@ export async function POST(request) {
       .limit(10)
       .toArray();
 
-    console.log(leaderboard);
+
 
     return NextResponse.json({ message: "Score added", leaderboard });
   } catch (err) {
