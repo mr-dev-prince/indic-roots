@@ -14,6 +14,18 @@ const nextConfig = {
         protocol: "https",
         hostname: "unsplash.com",
       },
+      {
+        protocol: "https",
+        hostname: "api.dicebear.com",
+      },
+      {
+        protocol: "https",
+        hostname: "source.dicebear.com",
+      },
+      {
+        protocol: "https",
+        hostname: "dicebear.com",
+      },
     ],
   },
 };

@@ -7,21 +7,19 @@ import {
   Sparkles,
   Bot,
   User,
-  ArrowRight,
 } from "lucide-react";
 import Image from "next/image";
 
 const AIHeritageGuide = () => {
-  // Simple animation for the chat bubbles
   const [showReply, setShowReply] = useState(false);
 
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowReply(true);
-    }, 1500); // Delay the bot response for a realistic effect
+    }, 1500); 
     return () => clearTimeout(timer);
   }, []);
-
+  //TODO-P: show the reply continuously in intervals
   return (
     <section className="py-24 bg-gray-900 overflow-hidden relative w-full px-6 md:px-16 ">
       <div className="absolute top-0 right-0 w-1/3 h-full bg-orange-600/10 blur-3xl rounded-l-full pointer-events-none"></div>
@@ -71,7 +69,7 @@ const AIHeritageGuide = () => {
             <div className="w-full max-w-md bg-gray-800 border border-gray-700 rounded-3xl shadow-2xl overflow-hidden transform transition-transform hover:scale-[1.02] duration-500">
               <div className="bg-gray-900/50 p-4 border-b border-gray-700 flex items-center justify-between backdrop-blur-sm">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center text-white">
+                  <div className="w-10 h-10 rounded-full bg-linear-to-br from-orange-500 to-orange-700 flex items-center justify-center text-white">
                     <Bot size={24} />
                   </div>
                   <div>

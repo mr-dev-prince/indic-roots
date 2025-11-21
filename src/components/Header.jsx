@@ -29,6 +29,7 @@ const Header = () => {
     { name: "Chat", href: "/chat" },
     { name: "Gallery", href: "/gallery" },
     { name: "VR", href: "/vr" },
+    { name: "Games", href: "/games" },
   ];
 
   return (
