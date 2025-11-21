@@ -22,3 +22,7 @@
 button {
   @apply cursor-pointer;
 }
+
+.navigation-button-dev {
+  @apply p-3 bg-white outline-none cursor-pointer hover:scale-95 mx-3 rounded-md;
+}

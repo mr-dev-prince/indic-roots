@@ -13,3 +13,9 @@ client = new MongoClient(uri);
 clientPromise = client.connect();
 
 export default clientPromise;
+
+// TODO: use better way to connect db and write apis
+
+// go-through this once ->
+// https://github.com/mr-dev-prince/Journio/tree/master/src/app/api/v1
+// -> i've added you as a collaborator
