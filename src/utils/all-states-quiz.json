@@ -1,0 +1,4317 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Andhra Pradesh?",
+        "options": ["Blackbuck", "Tiger", "Elephant", "Indian Bison"],
+        "answer": "Blackbuck"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Andhra Pradesh?",
+        "options": ["Amaravati", "Visakhapatnam", "Tirupati", "Vijayawada"],
+        "answer": "Amaravati"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Andhra Pradesh?",
+        "options": ["Pulihora", "Dhokla", "Sarson ka Saag", "Bisi Bele Bath"],
+        "answer": "Pulihora"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Andhra Pradesh?",
+        "options": ["Lepakshi", "Jaisalmer Fort", "Hampi", "Konark Temple"],
+        "answer": "Lepakshi"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is strongly associated with Andhra Pradesh's history?",
+        "options": ["Sri Krishnadevaraya", "Ashoka", "Akbar", "Ranjit Singh"],
+        "answer": "Sri Krishnadevaraya"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Andhra Pradesh?",
+        "options": ["Ugadi", "Lohri", "Onam", "Pongal"],
+        "answer": "Ugadi"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently through Andhra Pradesh?",
+        "options": ["Godavari", "Ganga", "Yamuna", "Cauvery"],
+        "answer": "Godavari"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Andhra Pradesh?",
+        "options": [
+          "Golkonda Fort",
+          "Nagarjuna Konda Fort",
+          "Chittorgarh Fort",
+          "Amer Fort"
+        ],
+        "answer": "Nagarjuna Konda Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Andhra Pradesh?",
+        "options": ["Kuchipudi", "Kathak", "Odissi", "Bharatanatyam"],
+        "answer": "Kuchipudi"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Andhra Pradesh?",
+        "options": [
+          "Sri Venkateswara National Park",
+          "Jim Corbett",
+          "Kaziranga",
+          "Ranthambore"
+        ],
+        "answer": "Sri Venkateswara National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Andhra Pradesh?",
+        "options": ["Kalamkari", "Chikankari", "Pashmina", "Bandhani"],
+        "answer": "Kalamkari"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Andhra Pradesh?",
+        "options": ["Konda Reddy", "Gond", "Bhils", "Santhal"],
+        "answer": "Konda Reddy"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Andhra Pradesh?",
+        "options": [
+          "Tirumala Venkateswara Temple",
+          "Somnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Tirumala Venkateswara Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Andhra Pradesh is known for its cultural importance?",
+        "options": ["Visakhapatnam", "Varanasi", "Patna", "Shimla"],
+        "answer": "Visakhapatnam"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Andhra Pradesh?",
+        "options": [
+          "Coringa Wildlife Sanctuary",
+          "Mudumalai Sanctuary",
+          "Gir Sanctuary",
+          "Periyar Sanctuary"
+        ],
+        "answer": "Coringa Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Arunachal Pradesh?",
+        "options": ["Mithun", "Snow Leopard", "Red Panda", "Clouded Leopard"],
+        "answer": "Mithun"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Arunachal Pradesh?",
+        "options": ["Itanagar", "Aizawl", "Agartala", "Imphal"],
+        "answer": "Itanagar"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Arunachal Pradesh?",
+        "options": ["Thukpa", "Puttu", "Litti Chokha", "Dhokla"],
+        "answer": "Thukpa"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Arunachal Pradesh?",
+        "options": ["Tawang Monastery", "Sanchi Stupa", "Nalanda", "Bodh Gaya"],
+        "answer": "Tawang Monastery"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Arunachal Pradesh?",
+        "options": [
+          "Rukmini of Bhismaknagar",
+          "Ashoka",
+          "Tipu Sultan",
+          "Sher Shah Suri"
+        ],
+        "answer": "Rukmini of Bhismaknagar"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Arunachal Pradesh?",
+        "options": ["Losar", "Bihu", "Hornbill Festival", "Onam"],
+        "answer": "Losar"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Arunachal Pradesh?",
+        "options": ["Siang River", "Ganga", "Krishna River", "Mahanadi"],
+        "answer": "Siang River"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Arunachal Pradesh?",
+        "options": [
+          "Bhismaknagar Fort",
+          "Red Fort",
+          "Chittorgarh Fort",
+          "Raigad Fort"
+        ],
+        "answer": "Bhismaknagar Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Arunachal Pradesh?",
+        "options": ["Ponung Dance", "Bihu Dance", "Ghoomar", "Lavani"],
+        "answer": "Ponung Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Arunachal Pradesh?",
+        "options": [
+          "Namdapha National Park",
+          "Bandipur National Park",
+          "Kanha National Park",
+          "Sundarbans National Park"
+        ],
+        "answer": "Namdapha National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Arunachal Pradesh?",
+        "options": [
+          "Monpa Handmade Carpets",
+          "Kanchipuram Silk",
+          "Bandhani Tie Dye",
+          "Pashmina Shawls"
+        ],
+        "answer": "Monpa Handmade Carpets"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Arunachal Pradesh?",
+        "options": ["Nyishi", "Munda", "Warli", "Bhotiya"],
+        "answer": "Nyishi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Arunachal Pradesh?",
+        "options": [
+          "Tawang Monastery Temple",
+          "Somnath Temple",
+          "Kamakhya Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Tawang Monastery Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Arunachal Pradesh is known for its cultural importance?",
+        "options": ["Ziro", "Guwahati", "Shillong", "Kohima"],
+        "answer": "Ziro"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Arunachal Pradesh?",
+        "options": [
+          "Eaglenest Wildlife Sanctuary",
+          "Periyar Sanctuary",
+          "Gir Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Eaglenest Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Assam",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Assam?",
+        "options": [
+          "One Horned Rhinoceros",
+          "Elephant",
+          "Royal Bengal Tiger",
+          "Red Panda"
+        ],
+        "answer": "One Horned Rhinoceros"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Assam?",
+        "options": ["Dispur", "Guwahati", "Jorhat", "Tezpur"],
+        "answer": "Dispur"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Assam?",
+        "options": ["Assamese Thali", "Dhokla", "Appam", "Khichdi"],
+        "answer": "Assamese Thali"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Assam?",
+        "options": ["Sivasagar", "Hampi", "Mandawa", "Konark"],
+        "answer": "Sivasagar"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Assam?",
+        "options": ["Ahom King Sukapha", "Akbar", "Harsha", "Krishnadevaraya"],
+        "answer": "Ahom King Sukapha"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Assam?",
+        "options": ["Bihu", "Onam", "Lohri", "Pongal"],
+        "answer": "Bihu"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Assam?",
+        "options": ["Brahmaputra", "Yamuna", "Narmada", "Kaveri"],
+        "answer": "Brahmaputra"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Assam?",
+        "options": [
+          "Talatal Ghar",
+          "Gwalior Fort",
+          "Chittorgarh Fort",
+          "Golconda Fort"
+        ],
+        "answer": "Talatal Ghar"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Assam?",
+        "options": ["Bihu Dance", "Kathak", "Ghoomar", "Garba"],
+        "answer": "Bihu Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Assam?",
+        "options": [
+          "Kaziranga National Park",
+          "Corbett National Park",
+          "Bandipur National Park",
+          "Ranthambore National Park"
+        ],
+        "answer": "Kaziranga National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Assam?",
+        "options": ["Muga Silk", "Pashmina", "Bandhani", "Ikat"],
+        "answer": "Muga Silk"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Assam?",
+        "options": ["Bodo", "Santhal", "Toda", "Bhil"],
+        "answer": "Bodo"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Assam?",
+        "options": [
+          "Kamakhya Temple",
+          "Somnath Temple",
+          "Badrinath Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Kamakhya Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Assam is known for its cultural importance?",
+        "options": ["Tezpur", "Panaji", "Udaipur", "Indore"],
+        "answer": "Tezpur"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Assam?",
+        "options": [
+          "Manas Wildlife Sanctuary",
+          "Periyar Sanctuary",
+          "Mudumalai Sanctuary",
+          "Gir Sanctuary"
+        ],
+        "answer": "Manas Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Bihar",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Bihar?",
+        "options": ["Gaur", "Tiger", "Elephant", "Blackbuck"],
+        "answer": "Gaur"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Bihar?",
+        "options": ["Patna", "Gaya", "Bhagalpur", "Muzaffarpur"],
+        "answer": "Patna"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Bihar?",
+        "options": ["Litti Chokha", "Dosa", "Rasgulla", "Poha"],
+        "answer": "Litti Chokha"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Bihar?",
+        "options": ["Nalanda University", "Red Fort", "Hampi", "Konark"],
+        "answer": "Nalanda University"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is closely associated with the history of Bihar?",
+        "options": [
+          "Ashoka",
+          "Krishnadevaraya",
+          "Tipu Sultan",
+          "Maharana Pratap"
+        ],
+        "answer": "Ashoka"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Bihar?",
+        "options": ["Chhath Puja", "Onam", "Lohri", "Bihu"],
+        "answer": "Chhath Puja"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently through Bihar?",
+        "options": ["Ganga", "Godavari", "Brahmaputra", "Narmada"],
+        "answer": "Ganga"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Bihar?",
+        "options": [
+          "Rohtas Fort",
+          "Golconda Fort",
+          "Gwalior Fort",
+          "Chittorgarh Fort"
+        ],
+        "answer": "Rohtas Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Bihar?",
+        "options": ["Bidesia", "Bihu", "Garba", "Kathakali"],
+        "answer": "Bidesia"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Bihar?",
+        "options": [
+          "Valmiki National Park",
+          "Jim Corbett National Park",
+          "Kaziranga National Park",
+          "Bandipur National Park"
+        ],
+        "answer": "Valmiki National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Bihar?",
+        "options": ["Madhubani Painting", "Phulkari", "Chikankari", "Pashmina"],
+        "answer": "Madhubani Painting"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Bihar?",
+        "options": ["Santhal", "Gond", "Bodo", "Bhutia"],
+        "answer": "Santhal"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Bihar?",
+        "options": [
+          "Mahabodhi Temple",
+          "Somnath Temple",
+          "Golden Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Mahabodhi Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Bihar is known for its cultural importance?",
+        "options": ["Gaya", "Udaipur", "Panaji", "Amritsar"],
+        "answer": "Gaya"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Bihar?",
+        "options": [
+          "Kaimur Wildlife Sanctuary",
+          "Gir Sanctuary",
+          "Periyar Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Kaimur Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Chhattisgarh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Chhattisgarh?",
+        "options": ["Wild Buffalo", "Tiger", "Leopard", "Barasingha"],
+        "answer": "Wild Buffalo"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Chhattisgarh?",
+        "options": ["Raipur", "Bilaspur", "Jagdalpur", "Korba"],
+        "answer": "Raipur"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Chhattisgarh?",
+        "options": ["Chila", "Dhokla", "Puran Poli", "Idli"],
+        "answer": "Chila"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Chhattisgarh?",
+        "options": ["Sirpur", "Red Fort", "Hampi", "Ajanta"],
+        "answer": "Sirpur"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Chhattisgarh?",
+        "options": [
+          "Kalachuri Dynasty",
+          "Maurya Empire",
+          "Chola Dynasty",
+          "Mughal Empire"
+        ],
+        "answer": "Kalachuri Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Chhattisgarh?",
+        "options": ["Bastar Dussehra", "Onam", "Lohri", "Pongal"],
+        "answer": "Bastar Dussehra"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Chhattisgarh?",
+        "options": ["Mahanadi", "Ganga", "Yamuna", "Narmada"],
+        "answer": "Mahanadi"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Chhattisgarh?",
+        "options": ["Ratanpur Fort", "Golconda Fort", "Red Fort", "Amber Fort"],
+        "answer": "Ratanpur Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Chhattisgarh?",
+        "options": ["Panthi", "Garba", "Lavani", "Bhangra"],
+        "answer": "Panthi"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Chhattisgarh?",
+        "options": [
+          "Indravati National Park",
+          "Gir National Park",
+          "Kaziranga National Park",
+          "Jim Corbett National Park"
+        ],
+        "answer": "Indravati National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Chhattisgarh?",
+        "options": [
+          "Bell Metal Craft",
+          "Madhubani Painting",
+          "Phulkari",
+          "Pashmina"
+        ],
+        "answer": "Bell Metal Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Chhattisgarh?",
+        "options": ["Gond Tribe", "Mizo Tribe", "Khasi Tribe", "Garo Tribe"],
+        "answer": "Gond Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Chhattisgarh?",
+        "options": [
+          "Danteshwari Temple",
+          "Somnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Danteshwari Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Chhattisgarh is known for its cultural importance?",
+        "options": ["Bilaspur", "Patna", "Srinagar", "Kochi"],
+        "answer": "Bilaspur"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Chhattisgarh?",
+        "options": [
+          "Kanger Valley National Park",
+          "Periyar Sanctuary",
+          "Kanha Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Kanger Valley National Park"
+      }
+    ]
+  },
+  {
+    "state": "Goa",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Goa?",
+        "options": ["Gaur", "Tiger", "Leopard", "Sambar"],
+        "answer": "Gaur"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Goa?",
+        "options": ["Panaji", "Margao", "Vasco da Gama", "Mapusa"],
+        "answer": "Panaji"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Goa?",
+        "options": ["Fish Curry", "Litti Chokha", "Idli", "Dhokla"],
+        "answer": "Fish Curry"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Goa?",
+        "options": [
+          "Basilica of Bom Jesus",
+          "Red Fort",
+          "Gateway of India",
+          "Hampi"
+        ],
+        "answer": "Basilica of Bom Jesus"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Goa?",
+        "options": ["Portuguese", "Marathas", "Mughals", "Cholas"],
+        "answer": "Portuguese"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Goa?",
+        "options": ["Carnival", "Bihu", "Onam", "Lohri"],
+        "answer": "Carnival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Goa?",
+        "options": ["Mandovi", "Ganga", "Krishna", "Godavari"],
+        "answer": "Mandovi"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Goa?",
+        "options": [
+          "Aguada Fort",
+          "Golconda Fort",
+          "Chittorgarh Fort",
+          "Amber Fort"
+        ],
+        "answer": "Aguada Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Goa?",
+        "options": ["Fugdi", "Bhangra", "Garba", "Yakshagana"],
+        "answer": "Fugdi"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Goa?",
+        "options": [
+          "Mollem National Park",
+          "Gir National Park",
+          "Periyar National Park",
+          "Kaziranga National Park"
+        ],
+        "answer": "Mollem National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Goa?",
+        "options": [
+          "Azulejos Tiles",
+          "Madhubani Art",
+          "Warli Painting",
+          "Pashmina"
+        ],
+        "answer": "Azulejos Tiles"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Goa?",
+        "options": ["Gawda Tribe", "Mizo Tribe", "Bodo Tribe", "Khasi Tribe"],
+        "answer": "Gawda Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Goa?",
+        "options": [
+          "Shantadurga Temple",
+          "Meenakshi Temple",
+          "Somnath Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Shantadurga Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Goa is known for its cultural importance?",
+        "options": ["Margao", "Panaji", "Kochi", "Indore"],
+        "answer": "Margao"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Goa?",
+        "options": [
+          "Bondla Wildlife Sanctuary",
+          "Periyar Sanctuary",
+          "Kanha Sanctuary",
+          "Ranthambore Sanctuary"
+        ],
+        "answer": "Bondla Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Gujarat",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Gujarat?",
+        "options": ["Asiatic Lion", "Blackbuck", "Nilgai", "Leopard"],
+        "answer": "Asiatic Lion"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Gujarat?",
+        "options": ["Surat", "Ahmedabad", "Gandhinagar", "Rajkot"],
+        "answer": "Gandhinagar"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Gujarat?",
+        "options": ["Dhokla", "Vada Pav", "Idli", "Pav Bhaji"],
+        "answer": "Dhokla"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Gujarat?",
+        "options": [
+          "Sabarmati Ashram",
+          "Gateway of India",
+          "Hawa Mahal",
+          "Mysore Palace"
+        ],
+        "answer": "Sabarmati Ashram"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with Gujarat’s history?",
+        "options": ["Mauryas", "Guptas", "Chaulukyas", "Mughals"],
+        "answer": "Chaulukyas"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Gujarat?",
+        "options": ["Onam", "Navratri", "Bihu", "Lohri"],
+        "answer": "Navratri"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Gujarat?",
+        "options": ["Sabarmati", "Ganga", "Godavari", "Yamuna"],
+        "answer": "Sabarmati"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Gujarat?",
+        "options": [
+          "Pavagadh Fort",
+          "Red Fort",
+          "Chittorgarh Fort",
+          "Golconda Fort"
+        ],
+        "answer": "Pavagadh Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Gujarat?",
+        "options": ["Bhangra", "Garba", "Lavani", "Kathakali"],
+        "answer": "Garba"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Gujarat?",
+        "options": ["Gir National Park", "Kaziranga", "Pench", "Sundarbans"],
+        "answer": "Gir National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Gujarat?",
+        "options": ["Bandhani", "Pashmina", "Phulkari", "Kasuti"],
+        "answer": "Bandhani"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Gujarat?",
+        "options": ["Bhil", "Santhal", "Garo", "Mizo"],
+        "answer": "Bhil"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Gujarat?",
+        "options": [
+          "Somnath Temple",
+          "Konark Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Somnath Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Gujarat is known for its cultural importance?",
+        "options": ["Vadodara", "Kochi", "Patna", "Indore"],
+        "answer": "Vadodara"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Gujarat?",
+        "options": [
+          "Velavadar Sanctuary",
+          "Periyar Sanctuary",
+          "Kanha Sanctuary",
+          "Nagarhole Sanctuary"
+        ],
+        "answer": "Velavadar Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Haryana",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Haryana?",
+        "options": ["Blackbuck", "Tiger", "Leopard", "Nilgai"],
+        "answer": "Blackbuck"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Haryana?",
+        "options": ["Gurugram", "Hisar", "Chandigarh", "Faridabad"],
+        "answer": "Chandigarh"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Haryana?",
+        "options": ["Bajra Khichdi", "Appam", "Dhokla", "Puran Poli"],
+        "answer": "Bajra Khichdi"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Haryana?",
+        "options": ["Kurukshetra", "Hampi", "Ajanta", "Chittorgarh"],
+        "answer": "Kurukshetra"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with Haryana’s history?",
+        "options": ["Harshavardhana", "Ashoka", "Tipu Sultan", "Ranjit Singh"],
+        "answer": "Harshavardhana"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Haryana?",
+        "options": ["Onam", "Lohri", "Bihu", "Pongal"],
+        "answer": "Lohri"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Haryana?",
+        "options": ["Yamuna", "Ganga", "Godavari", "Krishna"],
+        "answer": "Yamuna"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Haryana?",
+        "options": ["Asigarh Fort", "Red Fort", "Golconda Fort", "Amer Fort"],
+        "answer": "Asigarh Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Haryana?",
+        "options": ["Bhangra", "Ghoomar", "Dandiya", "Bamboo Dance"],
+        "answer": "Ghoomar"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Haryana?",
+        "options": [
+          "Sultanpur National Park",
+          "Corbett",
+          "Gir",
+          "Nagarjuna Sagar"
+        ],
+        "answer": "Sultanpur National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Haryana?",
+        "options": ["Phulkari", "Warli Art", "Pattachitra", "Bandhani"],
+        "answer": "Phulkari"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Haryana?",
+        "options": ["Gujjar", "Mizo", "Santhal", "Bodo"],
+        "answer": "Gujjar"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Haryana?",
+        "options": [
+          "Brahma Sarovar Temple",
+          "Kashi Vishwanath",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Brahma Sarovar Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Haryana is known for its cultural importance?",
+        "options": ["Hisar", "Kohima", "Jodhpur", "Patna"],
+        "answer": "Hisar"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Haryana?",
+        "options": ["Kalesar Sanctuary", "Ranthambore", "Mudumalai", "Periyar"],
+        "answer": "Kalesar Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Himachal Pradesh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Himachal Pradesh?",
+        "options": ["Snow Leopard", "Tiger", "Elephant", "Lion"],
+        "answer": "Snow Leopard"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Himachal Pradesh?",
+        "options": ["Shimla", "Dharamshala", "Manali", "Mandi"],
+        "answer": "Shimla"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Himachal Pradesh?",
+        "options": ["Dhaam", "Litti Chokha", "Dhokla", "Fish Curry"],
+        "answer": "Dhaam"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Himachal Pradesh?",
+        "options": ["Kangra Fort", "Golkonda Fort", "Red Fort", "Amber Fort"],
+        "answer": "Kangra Fort"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with Himachal’s history?",
+        "options": ["Katoch Dynasty", "Mauryas", "Mughals", "Cholas"],
+        "answer": "Katoch Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Himachal Pradesh?",
+        "options": ["Kullu Dussehra", "Onam", "Ugadi", "Bihu"],
+        "answer": "Kullu Dussehra"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Himachal Pradesh?",
+        "options": ["Beas", "Godavari", "Mahanadi", "Ganga"],
+        "answer": "Beas"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Himachal Pradesh?",
+        "options": ["Kangra Fort", "Jaigarh Fort", "Agra Fort", "Red Fort"],
+        "answer": "Kangra Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Himachal Pradesh?",
+        "options": ["Nati", "Garba", "Bhangra", "Lavani"],
+        "answer": "Nati"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Himachal Pradesh?",
+        "options": [
+          "Great Himalayan National Park",
+          "Jim Corbett",
+          "Kaziranga",
+          "Gir"
+        ],
+        "answer": "Great Himalayan National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Himachal Pradesh?",
+        "options": ["Kullu Shawls", "Phulkari", "Madhubani", "Bandhani"],
+        "answer": "Kullu Shawls"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Himachal Pradesh?",
+        "options": ["Gaddi", "Mizo", "Santhal", "Bodo"],
+        "answer": "Gaddi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Himachal Pradesh?",
+        "options": [
+          "Jwala Ji Temple",
+          "Somnath Temple",
+          "Jagannath Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Jwala Ji Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Himachal Pradesh is known for its cultural importance?",
+        "options": ["Dharamshala", "Jodhpur", "Patna", "Kohima"],
+        "answer": "Dharamshala"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Himachal Pradesh?",
+        "options": [
+          "Kalatop Wildlife Sanctuary",
+          "Periyar",
+          "Ranthambore",
+          "Mudumalai"
+        ],
+        "answer": "Kalatop Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Jharkhand",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Jharkhand?",
+        "options": ["Elephant", "Tiger", "Sloth Bear", "Leopard"],
+        "answer": "Elephant"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Jharkhand?",
+        "options": ["Ranchi", "Jamshedpur", "Dhanbad", "Hazaribagh"],
+        "answer": "Ranchi"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Jharkhand?",
+        "options": ["Thekua", "Puran Poli", "Dosa", "Khichdi"],
+        "answer": "Thekua"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Jharkhand?",
+        "options": [
+          "Jagannath Temple Ranchi",
+          "Hampi",
+          "Ajanta Caves",
+          "Mehrangarh Fort"
+        ],
+        "answer": "Jagannath Temple Ranchi"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Jharkhand?",
+        "options": ["Nagvanshi Kings", "Mauryas", "Guptas", "Cholas"],
+        "answer": "Nagvanshi Kings"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Jharkhand?",
+        "options": ["Sarhul", "Onam", "Lohri", "Hornbill"],
+        "answer": "Sarhul"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Jharkhand?",
+        "options": ["Subarnarekha", "Ganga", "Godavari", "Krishna"],
+        "answer": "Subarnarekha"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Jharkhand?",
+        "options": ["Rajrappa Fort", "Golconda Fort", "Red Fort", "Amber Fort"],
+        "answer": "Rajrappa Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Jharkhand?",
+        "options": ["Chhau", "Garba", "Ghoomar", "Lavani"],
+        "answer": "Chhau"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Jharkhand?",
+        "options": [
+          "Betla National Park",
+          "Kanha National Park",
+          "Kaziranga National Park",
+          "Sariska National Park"
+        ],
+        "answer": "Betla National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Jharkhand?",
+        "options": [
+          "Dokra Craft",
+          "Madhubani Painting",
+          "Pashmina Weaving",
+          "Warli Art"
+        ],
+        "answer": "Dokra Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Jharkhand?",
+        "options": ["Santhal Tribe", "Mizo Tribe", "Khasi Tribe", "Garo Tribe"],
+        "answer": "Santhal Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Jharkhand?",
+        "options": [
+          "Baidyanath Dham",
+          "Somnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Baidyanath Dham"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Jharkhand is known for its cultural importance?",
+        "options": ["Jamshedpur", "Kochi", "Indore", "Pune"],
+        "answer": "Jamshedpur"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Jharkhand?",
+        "options": [
+          "Dalma Wildlife Sanctuary",
+          "Kanha Sanctuary",
+          "Periyar Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Dalma Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Karnataka",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Karnataka?",
+        "options": ["Indian Elephant", "Lion", "Blackbuck", "Tiger"],
+        "answer": "Indian Elephant"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Karnataka?",
+        "options": ["Bengaluru", "Mysuru", "Hubli", "Mangaluru"],
+        "answer": "Bengaluru"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Karnataka?",
+        "options": ["Bisi Bele Bath", "Dhokla", "Idiyappam", "Poha"],
+        "answer": "Bisi Bele Bath"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Karnataka?",
+        "options": ["Hampi", "Ajanta Caves", "Kashi Vishwanath", "India Gate"],
+        "answer": "Hampi"
+      },
+      {
+        "id": 5,
+        "question": "Which rulers are associated with Karnataka?",
+        "options": ["Vijayanagara Empire", "Mughals", "Cholas", "Mauryas"],
+        "answer": "Vijayanagara Empire"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Karnataka?",
+        "options": ["Mysuru Dasara", "Bihu", "Onam", "Lohri"],
+        "answer": "Mysuru Dasara"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Karnataka?",
+        "options": ["Kaveri", "Ganga", "Godavari", "Sabarmati"],
+        "answer": "Kaveri"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Karnataka?",
+        "options": [
+          "Chitradurga Fort",
+          "Red Fort",
+          "Golconda Fort",
+          "Gwalior Fort"
+        ],
+        "answer": "Chitradurga Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Karnataka?",
+        "options": ["Yakshagana", "Garba", "Bhangra", "Ghoomar"],
+        "answer": "Yakshagana"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Karnataka?",
+        "options": ["Bandipur National Park", "Kaziranga", "Periyar", "Kanha"],
+        "answer": "Bandipur National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Karnataka?",
+        "options": ["Mysore Silk", "Pashmina", "Madhubani", "Warli Art"],
+        "answer": "Mysore Silk"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Karnataka?",
+        "options": [
+          "Kodava Tribe",
+          "Santhal Tribe",
+          "Garo Tribe",
+          "Bodo Tribe"
+        ],
+        "answer": "Kodava Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Karnataka?",
+        "options": [
+          "Vittala Temple",
+          "Somnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Vittala Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Karnataka is known for its cultural importance?",
+        "options": ["Mysuru", "Pune", "Indore", "Kochi"],
+        "answer": "Mysuru"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Karnataka?",
+        "options": [
+          "Nagarhole Wildlife Sanctuary",
+          "Ranthambore Sanctuary",
+          "Mudumalai Sanctuary",
+          "Sariska Sanctuary"
+        ],
+        "answer": "Nagarhole Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Kerala",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Kerala?",
+        "options": ["Elephant", "Tiger", "Nilgiri Tahr", "Lion"],
+        "answer": "Elephant"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Kerala?",
+        "options": ["Thiruvananthapuram", "Kochi", "Kozhikode", "Thrissur"],
+        "answer": "Thiruvananthapuram"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Kerala?",
+        "options": ["Puttu Kadala", "Pav Bhaji", "Khandvi", "Poha"],
+        "answer": "Puttu Kadala"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Kerala?",
+        "options": ["Padmanabhapuram Palace", "Red Fort", "Ajanta", "Hampi"],
+        "answer": "Padmanabhapuram Palace"
+      },
+      {
+        "id": 5,
+        "question": "Which rulers are associated with Kerala?",
+        "options": ["Cheras", "Mughals", "Cholas", "Guptas"],
+        "answer": "Cheras"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Kerala?",
+        "options": ["Onam", "Bihu", "Lohri", "Hornbill"],
+        "answer": "Onam"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Kerala?",
+        "options": ["Periyar", "Ganga", "Narmada", "Godavari"],
+        "answer": "Periyar"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Kerala?",
+        "options": ["Bekal Fort", "Red Fort", "Golconda Fort", "Amber Fort"],
+        "answer": "Bekal Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Kerala?",
+        "options": ["Kathakali", "Garba", "Lavani", "Bhangra"],
+        "answer": "Kathakali"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Kerala?",
+        "options": [
+          "Periyar National Park",
+          "Kaziranga",
+          "Kanha",
+          "Sundarbans"
+        ],
+        "answer": "Periyar National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Kerala?",
+        "options": [
+          "Coconut Shell Craft",
+          "Madhubani Painting",
+          "Warli Painting",
+          "Phulkari"
+        ],
+        "answer": "Coconut Shell Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Kerala?",
+        "options": [
+          "Kurichiya Tribe",
+          "Garo Tribe",
+          "Santhal Tribe",
+          "Mizo Tribe"
+        ],
+        "answer": "Kurichiya Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Kerala?",
+        "options": [
+          "Sabarimala Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Sabarimala Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Kerala is known for its cultural importance?",
+        "options": ["Kochi", "Jaipur", "Pune", "Indore"],
+        "answer": "Kochi"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Kerala?",
+        "options": [
+          "Wayanad Wildlife Sanctuary",
+          "Sariska Sanctuary",
+          "Ranthambore Sanctuary",
+          "Kanha Sanctuary"
+        ],
+        "answer": "Wayanad Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Madhya Pradesh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Madhya Pradesh?",
+        "options": ["Barasingha", "Tiger", "Lion", "Elephant"],
+        "answer": "Barasingha"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Madhya Pradesh?",
+        "options": ["Bhopal", "Indore", "Gwalior", "Jabalpur"],
+        "answer": "Bhopal"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Madhya Pradesh?",
+        "options": ["Poha Jalebi", "Vada Pav", "Sambar Rice", "Litti Chokha"],
+        "answer": "Poha Jalebi"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Madhya Pradesh?",
+        "options": ["Khajuraho", "Hampi", "Ajanta", "Jaisalmer Fort"],
+        "answer": "Khajuraho"
+      },
+      {
+        "id": 5,
+        "question": "Which rulers are associated with Madhya Pradesh?",
+        "options": ["Holkar Dynasty", "Mughals", "Cholas", "Guptas"],
+        "answer": "Holkar Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Madhya Pradesh?",
+        "options": ["Lokrang Festival", "Onam", "Bihu", "Hornbill"],
+        "answer": "Lokrang Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Madhya Pradesh?",
+        "options": ["Narmada", "Ganga", "Krishna", "Cauvery"],
+        "answer": "Narmada"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Madhya Pradesh?",
+        "options": ["Gwalior Fort", "Red Fort", "Golconda Fort", "Agra Fort"],
+        "answer": "Gwalior Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Madhya Pradesh?",
+        "options": ["Gaur Dance", "Garba", "Bhangra", "Lavani"],
+        "answer": "Gaur Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Madhya Pradesh?",
+        "options": [
+          "Kanha National Park",
+          "Kaziranga",
+          "Sunderbans",
+          "Periyar"
+        ],
+        "answer": "Kanha National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Madhya Pradesh?",
+        "options": ["Batik Printing", "Phulkari", "Warli Art", "Pashmina"],
+        "answer": "Batik Printing"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Madhya Pradesh?",
+        "options": ["Bhils", "Santhals", "Mizos", "Khasis"],
+        "answer": "Bhils"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Madhya Pradesh?",
+        "options": [
+          "Mahakaleshwar Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple",
+          "Somnath Temple"
+        ],
+        "answer": "Mahakaleshwar Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Madhya Pradesh is known for its cultural importance?",
+        "options": ["Indore", "Pune", "Lucknow", "Agra"],
+        "answer": "Indore"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Madhya Pradesh?",
+        "options": [
+          "Pench Wildlife Sanctuary",
+          "Ranthambore Sanctuary",
+          "Sariska Sanctuary",
+          "Periyar Sanctuary"
+        ],
+        "answer": "Pench Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Maharashtra",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Maharashtra?",
+        "options": ["Indian Giant Squirrel", "Tiger", "Lion", "Elephant"],
+        "answer": "Indian Giant Squirrel"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Maharashtra?",
+        "options": ["Mumbai", "Pune", "Nagpur", "Nashik"],
+        "answer": "Mumbai"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Maharashtra?",
+        "options": ["Puran Poli", "Dhokla", "Idiyappam", "Poha"],
+        "answer": "Puran Poli"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Maharashtra?",
+        "options": ["Ajanta Ellora Caves", "Hampi", "Khajuraho", "Red Fort"],
+        "answer": "Ajanta Ellora Caves"
+      },
+      {
+        "id": 5,
+        "question": "Which rulers are associated with the history of Maharashtra?",
+        "options": ["Maratha Empire", "Mughals", "Guptas", "Mauryas"],
+        "answer": "Maratha Empire"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Maharashtra?",
+        "options": ["Ganesh Chaturthi", "Onam", "Bihu", "Lohri"],
+        "answer": "Ganesh Chaturthi"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Maharashtra?",
+        "options": ["Godavari", "Ganga", "Yamuna", "Narmada"],
+        "answer": "Godavari"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Maharashtra?",
+        "options": ["Raigad Fort", "Golconda Fort", "Amber Fort", "Agra Fort"],
+        "answer": "Raigad Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Maharashtra?",
+        "options": ["Lavani", "Garba", "Bhangra", "Ghoomar"],
+        "answer": "Lavani"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Maharashtra?",
+        "options": ["Tadoba National Park", "Kanha", "Periyar", "Kaziranga"],
+        "answer": "Tadoba National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Maharashtra?",
+        "options": [
+          "Kolhapuri Chappals",
+          "Pashmina",
+          "Madhubani Painting",
+          "Phulkari"
+        ],
+        "answer": "Kolhapuri Chappals"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Maharashtra?",
+        "options": ["Warli Tribe", "Santhal Tribe", "Garo Tribe", "Bodo Tribe"],
+        "answer": "Warli Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Maharashtra?",
+        "options": [
+          "Trimbakeshwar Temple",
+          "Somnath Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Trimbakeshwar Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Maharashtra is known for its cultural importance?",
+        "options": ["Pune", "Indore", "Kochi", "Jaipur"],
+        "answer": "Pune"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Maharashtra?",
+        "options": [
+          "Bhigwan Bird Sanctuary",
+          "Sariska Sanctuary",
+          "Ranthambore Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Bhigwan Bird Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Manipur",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Manipur?",
+        "options": ["Sangai Deer", "Tiger", "Elephant", "Leopard"],
+        "answer": "Sangai Deer"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Manipur?",
+        "options": ["Imphal", "Shillong", "Aizawl", "Agartala"],
+        "answer": "Imphal"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Manipur?",
+        "options": ["Eromba", "Puttu", "Poha", "Vada"],
+        "answer": "Eromba"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Manipur?",
+        "options": ["Kangla Fort", "Red Fort", "Ajanta", "Hampi"],
+        "answer": "Kangla Fort"
+      },
+      {
+        "id": 5,
+        "question": "Which rulers are associated with the history of Manipur?",
+        "options": ["Ningthouja Dynasty", "Mauryas", "Cholas", "Mughals"],
+        "answer": "Ningthouja Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Manipur?",
+        "options": ["Lai Haraoba", "Onam", "Lohri", "Bihu"],
+        "answer": "Lai Haraoba"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Manipur?",
+        "options": ["Imphal River", "Ganga", "Brahmaputra", "Yamuna"],
+        "answer": "Imphal River"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Manipur?",
+        "options": [
+          "Kangla Fort",
+          "Golconda Fort",
+          "Gwalior Fort",
+          "Agra Fort"
+        ],
+        "answer": "Kangla Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Manipur?",
+        "options": ["Ras Lila", "Garba", "Lavani", "Ghoomar"],
+        "answer": "Ras Lila"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Manipur?",
+        "options": [
+          "Keibul Lamjao National Park",
+          "Kaziranga",
+          "Periyar",
+          "Kanha"
+        ],
+        "answer": "Keibul Lamjao National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Manipur?",
+        "options": [
+          "Kauna Craft",
+          "Pashmina",
+          "Warli Art",
+          "Madhubani Painting"
+        ],
+        "answer": "Kauna Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Manipur?",
+        "options": [
+          "Meitei Tribe",
+          "Santhal Tribe",
+          "Garo Tribe",
+          "Bodo Tribe"
+        ],
+        "answer": "Meitei Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Manipur?",
+        "options": [
+          "Shree Govindajee Temple",
+          "Somnath Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Shree Govindajee Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Manipur is known for its cultural importance?",
+        "options": ["Imphal", "Guwahati", "Pune", "Kochi"],
+        "answer": "Imphal"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Manipur?",
+        "options": [
+          "Zoological Garden Imphal",
+          "Balpakram Sanctuary",
+          "Sariska Sanctuary",
+          "Mudumalai Sanctuary"
+        ],
+        "answer": "Zoological Garden Imphal"
+      }
+    ]
+  },
+  {
+    "state": "Meghalaya",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Meghalaya?",
+        "options": ["Clouded Leopard", "Red Panda", "Mithun", "Hoolock Gibbon"],
+        "answer": "Clouded Leopard"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Meghalaya?",
+        "options": ["Shillong", "Aizawl", "Imphal", "Kohima"],
+        "answer": "Shillong"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Meghalaya?",
+        "options": ["Jadoh", "Bai", "Smoked Pork", "Fish Tenga"],
+        "answer": "Jadoh"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Meghalaya?",
+        "options": [
+          "Nartiang Monoliths",
+          "Kangla Fort",
+          "Rang Ghar",
+          "Dzükou Valley"
+        ],
+        "answer": "Nartiang Monoliths"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Meghalaya?",
+        "options": [
+          "Syiem of Khyrim",
+          "Ahom King Rudra Singha",
+          "Chogyal of Sikkim",
+          "Tipu Sultan"
+        ],
+        "answer": "Syiem of Khyrim"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Meghalaya?",
+        "options": ["Wangala", "Hornbill Festival", "Saga Dawa", "Moatsu"],
+        "answer": "Wangala"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Meghalaya?",
+        "options": ["Umiam", "Brahmaputra", "Tlawng", "Teesta"],
+        "answer": "Umiam"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Meghalaya?",
+        "options": [
+          "Nongkhnum Fort",
+          "Kangla Fort",
+          "Rengma Fort",
+          "Kachari Fort"
+        ],
+        "answer": "Nongkhnum Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Meghalaya?",
+        "options": ["Shad Suk Mynsiem", "Bihu", "Cheraw", "Thang Ta"],
+        "answer": "Shad Suk Mynsiem"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Meghalaya?",
+        "options": [
+          "Balphakram National Park",
+          "Kaziranga National Park",
+          "Ntangki National Park",
+          "Nokrek National Park"
+        ],
+        "answer": "Balphakram National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Meghalaya?",
+        "options": [
+          "Bamboo Craft",
+          "Pashmina Weaving",
+          "Chikankari",
+          "Kalamkari"
+        ],
+        "answer": "Bamboo Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Meghalaya?",
+        "options": ["Khasi", "Ao", "Mizo", "Angami"],
+        "answer": "Khasi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Meghalaya?",
+        "options": [
+          "Nartiang Durga Temple",
+          "Kamakhya Temple",
+          "Sri Govindajee Temple",
+          "Shree Jagannath Temple"
+        ],
+        "answer": "Nartiang Durga Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Meghalaya? is known for its cultural importance",
+        "options": ["Shillong", "Cherrapunji", "Tura", "Mawsynram"],
+        "answer": "Shillong"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Meghalaya?",
+        "options": [
+          "Nokrek Wildlife Sanctuary",
+          "Baghjan Wildlife Sanctuary",
+          "Khonoma Wildlife Sanctuary",
+          "Dampa Wildlife Sanctuary"
+        ],
+        "answer": "Nokrek Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Mizoram",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Mizoram?",
+        "options": ["Serow", "Mithun", "Sangai Deer", "Red Panda"],
+        "answer": "Serow"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Mizoram?",
+        "options": ["Aizawl", "Agartala", "Kohima", "Imphal"],
+        "answer": "Aizawl"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Mizoram?",
+        "options": ["Bai", "Jadoh", "Fish Tenga", "Pork Bharta"],
+        "answer": "Bai"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Mizoram?",
+        "options": [
+          "Solomon's Temple",
+          "Kohima Cemetery",
+          "Nartiang Monoliths",
+          "Ujjayanta Palace"
+        ],
+        "answer": "Solomon's Temple"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Mizoram?",
+        "options": [
+          "Mizo Chiefs",
+          "Ahom Kings",
+          "Tripuri Kings",
+          "Sikh Rulers"
+        ],
+        "answer": "Mizo Chiefs"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Mizoram?",
+        "options": ["Chapchar Kut", "Hornbill", "Moatsu", "Wangala"],
+        "answer": "Chapchar Kut"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Mizoram?",
+        "options": ["Tlawng", "Barak", "Teesta", "Brahmaputra"],
+        "answer": "Tlawng"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Mizoram?",
+        "options": [
+          "Aizawl Fort",
+          "Kangla Fort",
+          "Kachari Fort",
+          "Sindhu Fort"
+        ],
+        "answer": "Aizawl Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Mizoram?",
+        "options": ["Cheraw Dance", "Bihu", "Zeliang Dance", "Yakshagana"],
+        "answer": "Cheraw Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Mizoram?",
+        "options": [
+          "Murlen National Park",
+          "Ntangki National Park",
+          "Kaziranga National Park",
+          "Dampa National Park"
+        ],
+        "answer": "Murlen National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Mizoram?",
+        "options": [
+          "Handwoven Shawls",
+          "Bamboo Craft",
+          "Chikankari",
+          "Terracotta"
+        ],
+        "answer": "Handwoven Shawls"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Mizoram?",
+        "options": ["Mizo", "Khasi", "Ao", "Bodo"],
+        "answer": "Mizo"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Mizoram?",
+        "options": [
+          "Solomon's Temple",
+          "Kamakhya Temple",
+          "Nartiang Durga Temple",
+          "Govindajee Temple"
+        ],
+        "answer": "Solomon's Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Mizoram is known for its cultural importance?",
+        "options": ["Aizawl", "Lunglei", "Mamit", "Champhai"],
+        "answer": "Aizawl"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Mizoram?",
+        "options": [
+          "Dampa Wildlife Sanctuary",
+          "Pulie Badze Sanctuary",
+          "Nokrek Sanctuary",
+          "Baghjan Sanctuary"
+        ],
+        "answer": "Dampa Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Nagaland",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Nagaland?",
+        "options": ["Mithun", "Clouded Leopard", "Red Panda", "Sangai Deer"],
+        "answer": "Mithun"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Nagaland?",
+        "options": ["Kohima", "Imphal", "Aizawl", "Dimapur"],
+        "answer": "Kohima"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Nagaland?",
+        "options": [
+          "Smoked Pork with Bamboo Shoot",
+          "Jadoh",
+          "Nga Atoiba",
+          "Bai"
+        ],
+        "answer": "Smoked Pork with Bamboo Shoot"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Nagaland?",
+        "options": [
+          "Kohima War Cemetery",
+          "Nartiang Monoliths",
+          "Rang Ghar",
+          "Loktak Lake"
+        ],
+        "answer": "Kohima War Cemetery"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Nagaland?",
+        "options": [
+          "Angami Chiefs",
+          "Ahom Kings",
+          "Tripuri Kings",
+          "Chogyal Kings"
+        ],
+        "answer": "Angami Chiefs"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Nagaland?",
+        "options": ["Hornbill Festival", "Moatsu", "Wangala", "Chapchar Kut"],
+        "answer": "Hornbill Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Nagaland?",
+        "options": ["Doyang", "Umiam", "Teesta", "Barak"],
+        "answer": "Doyang"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Nagaland?",
+        "options": ["Kachari Fort", "Kangla Fort", "Sindhu Fort", "Birsa Fort"],
+        "answer": "Kachari Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Nagaland?",
+        "options": ["Zeliang Dance", "Bihu Dance", "Cheraw Dance", "Rouf"],
+        "answer": "Zeliang Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Nagaland?",
+        "options": [
+          "Ntangki National Park",
+          "Kaziranga National Park",
+          "Balphakram National Park",
+          "Dampa National Park"
+        ],
+        "answer": "Ntangki National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Nagaland?",
+        "options": ["Tribal Weaving", "Terracotta", "Chikankari", "Patola"],
+        "answer": "Tribal Weaving"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Nagaland?",
+        "options": ["Ao", "Khasi", "Mizo", "Bodo"],
+        "answer": "Ao"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Nagaland?",
+        "options": [
+          "Dimapur Kalibari Temple",
+          "Nartiang Durga Temple",
+          "Shiva Dol",
+          "Jagannath Temple"
+        ],
+        "answer": "Dimapur Kalibari Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Nagaland is known for its cultural importance?",
+        "options": ["Kohima", "Dimapur", "Mokokchung", "Mon"],
+        "answer": "Kohima"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Nagaland?",
+        "options": [
+          "Pulie Badze Wildlife Sanctuary",
+          "Nokrek Wildlife Sanctuary",
+          "Baghjan Sanctuary",
+          "Dampa Sanctuary"
+        ],
+        "answer": "Pulie Badze Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Odisha",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Odisha",
+        "options": ["Sambar Deer", "Blackbuck", "Wild Buffalo", "Barasingha"],
+        "answer": "Sambar Deer"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Odisha",
+        "options": ["Bhubaneswar", "Cuttack", "Puri", "Rourkela"],
+        "answer": "Bhubaneswar"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Odisha",
+        "options": ["Dalma", "Machher Jhol", "Pakhala", "Pitha"],
+        "answer": "Dalma"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Odisha",
+        "options": [
+          "Konark Sun Temple",
+          "Jagannath Temple",
+          "Lingaraja Temple",
+          "Udayagiri Caves"
+        ],
+        "answer": "Konark Sun Temple"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Odisha",
+        "options": ["Kharavela", "Ashoka", "Harsha", "Pulakeshin II"],
+        "answer": "Kharavela"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Odisha",
+        "options": ["Rath Yatra", "Baisakhi", "Onam", "Losoong"],
+        "answer": "Rath Yatra"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Odisha",
+        "options": ["Mahanadi", "Teesta", "Yamuna", "Son"],
+        "answer": "Mahanadi"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Odisha",
+        "options": [
+          "Barabati Fort",
+          "Raigad Fort",
+          "Chunar Fort",
+          "Golconda Fort"
+        ],
+        "answer": "Barabati Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Odisha",
+        "options": ["Odissi", "Kathak", "Mohiniyattam", "Cheraw"],
+        "answer": "Odissi"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Odisha",
+        "options": [
+          "Simlipal National Park",
+          "Kaziranga National Park",
+          "Ntangki National Park",
+          "Dampa National Park"
+        ],
+        "answer": "Simlipal National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Odisha",
+        "options": ["Pattachitra", "Zardozi", "Warli Art", "Pashmina"],
+        "answer": "Pattachitra"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Odisha",
+        "options": ["Santhal", "Mizo", "Ao", "Angami"],
+        "answer": "Santhal"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Odisha",
+        "options": [
+          "Jagannath Temple",
+          "Kamakhya Temple",
+          "Govindajee Temple",
+          "Somnath Temple"
+        ],
+        "answer": "Jagannath Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Odisha is known for its cultural importance",
+        "options": ["Puri", "Cuttack", "Rourkela", "Sambalpur"],
+        "answer": "Puri"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Odisha",
+        "options": [
+          "Chilika Wildlife Sanctuary",
+          "Baghjan Sanctuary",
+          "Dampa Sanctuary",
+          "Nokrek Sanctuary"
+        ],
+        "answer": "Chilika Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Punjab",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Punjab",
+        "options": ["Blackbuck", "Lion", "Chinkara", "Nilgai"],
+        "answer": "Blackbuck"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Punjab",
+        "options": ["Chandigarh", "Amritsar", "Ludhiana", "Patiala"],
+        "answer": "Chandigarh"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Punjab",
+        "options": ["Sarson da Saag", "Litti Chokha", "Pakhala", "Fish Curry"],
+        "answer": "Sarson da Saag"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Punjab",
+        "options": ["Golden Temple", "Qutub Minar", "Charminar", "Hawa Mahal"],
+        "answer": "Golden Temple"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Punjab",
+        "options": [
+          "Maharaja Ranjit Singh",
+          "Tipu Sultan",
+          "Krishnadevaraya",
+          "Porus"
+        ],
+        "answer": "Maharaja Ranjit Singh"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Punjab",
+        "options": ["Baisakhi", "Onam", "Rath Yatra", "Losar"],
+        "answer": "Baisakhi"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Punjab",
+        "options": ["Sutlej", "Brahmaputra", "Ganga", "Teesta"],
+        "answer": "Sutlej"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Punjab",
+        "options": [
+          "Gobindgarh Fort",
+          "Golconda Fort",
+          "Agra Fort",
+          "Mehrangarh Fort"
+        ],
+        "answer": "Gobindgarh Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Punjab",
+        "options": ["Bhangra", "Odissi", "Cheraw", "Bihu"],
+        "answer": "Bhangra"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Punjab",
+        "options": [
+          "Harike Wetland National Park",
+          "Kaziranga National Park",
+          "Simlipal National Park",
+          "Ntangki National Park"
+        ],
+        "answer": "Harike Wetland National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Punjab",
+        "options": ["Phulkari", "Pattachitra", "Batik", "Kalamkari"],
+        "answer": "Phulkari"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Punjab",
+        "options": ["Jat Sikh", "Santhal", "Ao", "Khasi"],
+        "answer": "Jat Sikh"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Punjab",
+        "options": [
+          "Golden Temple",
+          "Somnath Temple",
+          "Govindajee Temple",
+          "Lingaraja Temple"
+        ],
+        "answer": "Golden Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Punjab is known for its cultural importance",
+        "options": ["Amritsar", "Jalandhar", "Ludhiana", "Mohali"],
+        "answer": "Amritsar"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Punjab",
+        "options": [
+          "Abohar Wildlife Sanctuary",
+          "Dampa Sanctuary",
+          "Baghjan Sanctuary",
+          "Pulie Badze Sanctuary"
+        ],
+        "answer": "Abohar Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Rajasthan",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Rajasthan",
+        "options": ["Camel", "Elephant", "Tiger", "Nilgai"],
+        "answer": "Camel"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Rajasthan",
+        "options": ["Udaipur", "Jodhpur", "Jaipur", "Ajmer"],
+        "answer": "Jaipur"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Rajasthan",
+        "options": ["Dhokla", "Dal Baati Churma", "Pongal", "Litti Chokha"],
+        "answer": "Dal Baati Churma"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Rajasthan",
+        "options": ["Hawa Mahal", "Charminar", "Konark Temple", "Rang Ghar"],
+        "answer": "Hawa Mahal"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Rajasthan",
+        "options": [
+          "Maharana Pratap",
+          "Raja Raja Chola",
+          "Tipu Sultan",
+          "Lachit Borphukan"
+        ],
+        "answer": "Maharana Pratap"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Rajasthan",
+        "options": ["Pushkar Fair", "Hornbill Festival", "Onam", "Losar"],
+        "answer": "Pushkar Fair"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Rajasthan",
+        "options": ["Chambal", "Yamuna", "Krishna", "Kaveri"],
+        "answer": "Chambal"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Rajasthan",
+        "options": [
+          "Mehrangarh Fort",
+          "Red Fort",
+          "Golconda Fort",
+          "Agra Fort"
+        ],
+        "answer": "Mehrangarh Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Rajasthan",
+        "options": ["Ghoomar", "Bihu", "Lavani", "Yakshagana"],
+        "answer": "Ghoomar"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Rajasthan",
+        "options": ["Ranthambore", "Kaziranga", "Gir", "Periyar"],
+        "answer": "Ranthambore"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Rajasthan",
+        "options": ["Bandhani", "Chikankari", "Kanjeevaram", "Banarasi"],
+        "answer": "Bandhani"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Rajasthan",
+        "options": ["Bishnoi", "Garo", "Khasi", "Mizo"],
+        "answer": "Bishnoi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Rajasthan",
+        "options": ["Dilwara Temples", "Badrinath", "Jagannath", "Meenakshi"],
+        "answer": "Dilwara Temples"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Rajasthan is known for its cultural importance",
+        "options": ["Udaipur", "Panaji", "Shillong", "Chennai"],
+        "answer": "Udaipur"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Rajasthan",
+        "options": ["Sariska", "Nagarhole", "Silent Valley", "Mollem"],
+        "answer": "Sariska"
+      }
+    ]
+  },
+  {
+    "state": "Sikkim",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Sikkim",
+        "options": ["Red Panda", "Snow Leopard", "Mithun", "Clouded Leopard"],
+        "answer": "Red Panda"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Sikkim",
+        "options": ["Gangtok", "Aizawl", "Imphal", "Kohima"],
+        "answer": "Gangtok"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Sikkim",
+        "options": ["Momos", "Dhokla", "Pitha", "Appam"],
+        "answer": "Momos"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Sikkim",
+        "options": [
+          "Rumtek Monastery",
+          "Amber Fort",
+          "Sanchi Stupa",
+          "Konark Temple"
+        ],
+        "answer": "Rumtek Monastery"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Sikkim",
+        "options": ["Chogyal Dynasty", "Ahom Kings", "Maratha Kings", "Nizams"],
+        "answer": "Chogyal Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Sikkim",
+        "options": ["Losar", "Bihu", "Onam", "Lohri"],
+        "answer": "Losar"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Sikkim",
+        "options": ["Teesta", "Ganga", "Yamuna", "Godavari"],
+        "answer": "Teesta"
+      },
+      {
+        "id": 8,
+        "question": "Which fort or monastery is a major heritage site in Sikkim",
+        "options": [
+          "Pemayangtse Monastery",
+          "Golconda",
+          "Jaisalmer Fort",
+          "Agra Fort"
+        ],
+        "answer": "Pemayangtse Monastery"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Sikkim",
+        "options": ["Mask Dance", "Ghoomar", "Kathakali", "Bihu"],
+        "answer": "Mask Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Sikkim",
+        "options": ["Khangchendzonga", "Kaziranga", "Ranthambore", "Gir"],
+        "answer": "Khangchendzonga"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Sikkim",
+        "options": ["Thangka Painting", "Bandhani", "Chikankari", "Kalamkari"],
+        "answer": "Thangka Painting"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Sikkim",
+        "options": ["Lepcha", "Garo", "Bodo", "Munda"],
+        "answer": "Lepcha"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple or monastery is located in Sikkim",
+        "options": [
+          "Kirateshwar Temple",
+          "Somnath Temple",
+          "Padmanabhaswamy",
+          "Jagannath"
+        ],
+        "answer": "Kirateshwar Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Sikkim is known for its cultural importance",
+        "options": ["Namchi", "Panaji", "Aizawl", "Chennai"],
+        "answer": "Namchi"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Sikkim",
+        "options": ["Fambong Lho Sanctuary", "Mollem", "Sariska", "Nagarhole"],
+        "answer": "Fambong Lho Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Tamil Nadu",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Tamil Nadu",
+        "options": ["Nilgiri Tahr", "Elephant", "Tiger", "Barasingha"],
+        "answer": "Nilgiri Tahr"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Tamil Nadu",
+        "options": ["Chennai", "Madurai", "Coimbatore", "Salem"],
+        "answer": "Chennai"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Tamil Nadu",
+        "options": ["Idli Sambar", "Dhokla", "Kosha Mangsho", "Petha"],
+        "answer": "Idli Sambar"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Tamil Nadu",
+        "options": [
+          "Brihadeeswarar Temple",
+          "Red Fort",
+          "Amber Fort",
+          "Konark Temple"
+        ],
+        "answer": "Brihadeeswarar Temple"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Tamil Nadu",
+        "options": [
+          "Raja Raja Chola",
+          "Shivaji",
+          "Tipu Sultan",
+          "Krishnadevaraya"
+        ],
+        "answer": "Raja Raja Chola"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Tamil Nadu",
+        "options": ["Pongal", "Bihu", "Holi", "Losar"],
+        "answer": "Pongal"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Tamil Nadu",
+        "options": ["Kaveri", "Ganga", "Godavari", "Krishna"],
+        "answer": "Kaveri"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Tamil Nadu",
+        "options": [
+          "Fort St George",
+          "Golconda Fort",
+          "Red Fort",
+          "Jaisalmer Fort"
+        ],
+        "answer": "Fort St George"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Tamil Nadu",
+        "options": ["Bharatanatyam", "Kathak", "Ghoomar", "Bihu"],
+        "answer": "Bharatanatyam"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Tamil Nadu",
+        "options": ["Mudumalai", "Gir", "Khangchendzonga", "Kaziranga"],
+        "answer": "Mudumalai"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Tamil Nadu",
+        "options": [
+          "Kanchipuram Silk",
+          "Bandhani",
+          "Kalamkari",
+          "Banarasi Weave"
+        ],
+        "answer": "Kanchipuram Silk"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Tamil Nadu",
+        "options": ["Toda", "Garo", "Mizo", "Bodo"],
+        "answer": "Toda"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Tamil Nadu",
+        "options": [
+          "Meenakshi Temple",
+          "Jagannath Temple",
+          "Badrinath",
+          "Somnath"
+        ],
+        "answer": "Meenakshi Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Tamil Nadu is known for its cultural importance",
+        "options": ["Madurai", "Shillong", "Panaji", "Kochi"],
+        "answer": "Madurai"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Tamil Nadu",
+        "options": [
+          "Indira Gandhi Wildlife Sanctuary",
+          "Mollem",
+          "Sariska",
+          "Borail"
+        ],
+        "answer": "Indira Gandhi Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Telangana",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Telangana",
+        "options": ["Deer", "Spotted Deer", "Blackbuck", "Nilgiri Tahr"],
+        "answer": "Spotted Deer"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Telangana",
+        "options": ["Hyderabad", "Warangal", "Nizamabad", "Karimnagar"],
+        "answer": "Hyderabad"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Telangana",
+        "options": [
+          "Hyderabadi Biryani",
+          "Litti Chokha",
+          "Momos",
+          "Puran Poli"
+        ],
+        "answer": "Hyderabadi Biryani"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Telangana",
+        "options": ["Charminar", "Amber Fort", "Konark Temple", "Somnath"],
+        "answer": "Charminar"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Telangana",
+        "options": ["Nizams of Hyderabad", "Cholas", "Rajputs", "Ahoms"],
+        "answer": "Nizams of Hyderabad"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Telangana",
+        "options": ["Bathukamma", "Pongal", "Onam", "Hornbill"],
+        "answer": "Bathukamma"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Telangana",
+        "options": ["Godavari", "Ganga", "Yamuna", "Teesta"],
+        "answer": "Godavari"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Telangana",
+        "options": [
+          "Golconda Fort",
+          "Red Fort",
+          "Mehrangarh Fort",
+          "Agra Fort"
+        ],
+        "answer": "Golconda Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Telangana",
+        "options": ["Perini Shiva Tandavam", "Kathakali", "Lavani", "Ghoomar"],
+        "answer": "Perini Shiva Tandavam"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Telangana",
+        "options": ["Kawal Tiger Reserve", "Kaziranga", "Gir", "Periyar"],
+        "answer": "Kawal Tiger Reserve"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Telangana",
+        "options": [
+          "Nirmal Paintings",
+          "Bandhani",
+          "Banarasi Weaving",
+          "Kanchipuram Silk"
+        ],
+        "answer": "Nirmal Paintings"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Telangana",
+        "options": ["Lambadi", "Bodo", "Mizo", "Khasi"],
+        "answer": "Lambadi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Telangana",
+        "options": ["Yadadri Temple", "Kamakhya", "Somnath", "Meenakshi"],
+        "answer": "Yadadri Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Telangana is known for its cultural importance",
+        "options": ["Warangal", "Panaji", "Imphal", "Kolkata"],
+        "answer": "Warangal"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Telangana",
+        "options": ["Amrabad Tiger Reserve", "Mollem", "Sariska", "Palamau"],
+        "answer": "Amrabad Tiger Reserve"
+      }
+    ]
+  },
+  {
+    "state": "Tripura",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Tripura",
+        "options": ["Phayre's Langur", "Red Panda", "Mithun", "Blackbuck"],
+        "answer": "Phayre's Langur"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Tripura",
+        "options": ["Agartala", "Aizawl", "Shillong", "Kohima"],
+        "answer": "Agartala"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Tripura",
+        "options": ["Mui Borok", "Momos", "Idli", "Pitha"],
+        "answer": "Mui Borok"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Tripura",
+        "options": [
+          "Ujjayanta Palace",
+          "Jaisalmer Fort",
+          "Amber Fort",
+          "Konark Temple"
+        ],
+        "answer": "Ujjayanta Palace"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Tripura",
+        "options": ["Manikya Dynasty", "Ahoms", "Rajputs", "Nizams"],
+        "answer": "Manikya Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Tripura",
+        "options": ["Kharchi Puja", "Onam", "Hornbill", "Pongal"],
+        "answer": "Kharchi Puja"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Tripura",
+        "options": ["Gomati", "Ganga", "Yamuna", "Teesta"],
+        "answer": "Gomati"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Tripura",
+        "options": [
+          "Neermahal Palace",
+          "Golconda",
+          "Jaisalmer Fort",
+          "Agra Fort"
+        ],
+        "answer": "Neermahal Palace"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Tripura",
+        "options": ["Hojagiri", "Kathak", "Ghoomar", "Bihu"],
+        "answer": "Hojagiri"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Tripura",
+        "options": [
+          "Sepahijala Wildlife Sanctuary",
+          "Kaziranga",
+          "Gir",
+          "Periyar"
+        ],
+        "answer": "Sepahijala Wildlife Sanctuary"
+      },
+      {
+        "id": 11,
+        "question": "Which craft is famous in Tripura",
+        "options": [
+          "Cane and Bamboo Craft",
+          "Bandhani",
+          "Kanchipuram Silk",
+          "Banarasi"
+        ],
+        "answer": "Cane and Bamboo Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Tripura",
+        "options": ["Tripuri", "Garo", "Mizo", "Santal"],
+        "answer": "Tripuri"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Tripura",
+        "options": [
+          "Tripura Sundari Temple",
+          "Meenakshi",
+          "Jagannath",
+          "Badrinath"
+        ],
+        "answer": "Tripura Sundari Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Tripura is known for its cultural importance",
+        "options": ["Agartala", "Imphal", "Shillong", "Aizawl"],
+        "answer": "Agartala"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Tripura",
+        "options": ["Gumti Wildlife Sanctuary", "Mollem", "Sariska", "Dampa"],
+        "answer": "Gumti Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Uttar Pradesh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Uttar Pradesh",
+        "options": ["Swamp Deer", "Blackbuck", "Barasingha", "Nilgai"],
+        "answer": "Swamp Deer"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Uttar Pradesh",
+        "options": ["Lucknow", "Varanasi", "Prayagraj", "Kanpur"],
+        "answer": "Lucknow"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Uttar Pradesh",
+        "options": [
+          "Tunday Kababi",
+          "Dhokla",
+          "Litti Chokha",
+          "Sarson da Saag"
+        ],
+        "answer": "Tunday Kababi"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Uttar Pradesh",
+        "options": ["Taj Mahal", "Hampi", "Konark Sun Temple", "Red Fort"],
+        "answer": "Taj Mahal"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Uttar Pradesh",
+        "options": ["Ashoka", "Akbar", "Sher Shah Suri", "Krishnadevaraya"],
+        "answer": "Akbar"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Uttar Pradesh",
+        "options": ["Chhath Puja", "Bihu", "Lohri", "Pongal"],
+        "answer": "Chhath Puja"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Uttar Pradesh",
+        "options": ["Ganga", "Godavari", "Kaveri", "Narmada"],
+        "answer": "Ganga"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Uttar Pradesh",
+        "options": [
+          "Agra Fort",
+          "Chittorgarh Fort",
+          "Golconda Fort",
+          "Jaigarh Fort"
+        ],
+        "answer": "Agra Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Uttar Pradesh",
+        "options": ["Nautanki", "Garba", "Bihu Dance", "Lavani"],
+        "answer": "Nautanki"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Uttar Pradesh",
+        "options": [
+          "Dudhwa National Park",
+          "Kaziranga National Park",
+          "Bandipur National Park",
+          "Ranthambore National Park"
+        ],
+        "answer": "Dudhwa National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Uttar Pradesh",
+        "options": ["Chikankari", "Pashmina", "Phulkari", "Kanchipuram Silk"],
+        "answer": "Chikankari"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Uttar Pradesh",
+        "options": ["Tharu Tribe", "Gond Tribe", "Apatani Tribe", "Kuki Tribe"],
+        "answer": "Tharu Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Uttar Pradesh",
+        "options": [
+          "Kashi Vishwanath Temple",
+          "Meenakshi Temple",
+          "Somnath Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Kashi Vishwanath Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Uttar Pradesh is known for its cultural importance",
+        "options": ["Varanasi", "Bhopal", "Amritsar", "Guwahati"],
+        "answer": "Varanasi"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Uttar Pradesh",
+        "options": [
+          "Katarniaghat Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Manas Wildlife Sanctuary"
+        ],
+        "answer": "Katarniaghat Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Uttarakhand",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Uttarakhand?",
+        "options": ["Snow Leopard", "Musk Deer", "Red Panda", "Blackbuck"],
+        "answer": "Musk Deer"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Uttarakhand?",
+        "options": ["Dehradun", "Haridwar", "Nainital", "Rishikesh"],
+        "answer": "Dehradun"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Uttarakhand?",
+        "options": ["Kafuli", "Dhokla", "Litti Chokha", "Dal Bafla"],
+        "answer": "Kafuli"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Uttarakhand?",
+        "options": [
+          "Jageshwar Temples",
+          "Golconda Fort",
+          "Chittorgarh Fort",
+          "Amber Fort"
+        ],
+        "answer": "Jageshwar Temples"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Uttarakhand?",
+        "options": ["Katyuri Kings", "Mauryan Empire", "Marathas", "Cholas"],
+        "answer": "Katyuri Kings"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Uttarakhand?",
+        "options": ["Harela", "Pongal", "Onam", "Baisakhi"],
+        "answer": "Harela"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Uttarakhand?",
+        "options": ["Ganga", "Krishna", "Godavari", "Brahmaputra"],
+        "answer": "Ganga"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Uttarakhand?",
+        "options": [
+          "Rajbari Fort",
+          "Agra Fort",
+          "Srirangapatna Fort",
+          "Jaigarh Fort"
+        ],
+        "answer": "Rajbari Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Uttarakhand?",
+        "options": ["Langvir Nritya", "Garba", "Bhangra", "Lavani"],
+        "answer": "Langvir Nritya"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Uttarakhand?",
+        "options": [
+          "Jim Corbett National Park",
+          "Kaziranga National Park",
+          "Silent Valley National Park",
+          "Gir National Park"
+        ],
+        "answer": "Jim Corbett National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Uttarakhand?",
+        "options": [
+          "Woollen Handicrafts",
+          "Banarasi Weaving",
+          "Pashmina Shawls",
+          "Metal Bidri Work"
+        ],
+        "answer": "Woollen Handicrafts"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Uttarakhand?",
+        "options": [
+          "Bhotia Tribe",
+          "Gond Tribe",
+          "Santhal Tribe",
+          "Mizo Tribe"
+        ],
+        "answer": "Bhotia Tribe"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Uttarakhand?",
+        "options": [
+          "Kedarnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple",
+          "Somnath Temple"
+        ],
+        "answer": "Kedarnath Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Uttarakhand is known for its cultural importance?",
+        "options": ["Haridwar", "Jodhpur", "Patna", "Kochi"],
+        "answer": "Haridwar"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Uttarakhand?",
+        "options": [
+          "Binsar Wildlife Sanctuary",
+          "Mudumalai Wildlife Sanctuary",
+          "Kawal Wildlife Sanctuary",
+          "Manas Wildlife Sanctuary"
+        ],
+        "answer": "Binsar Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "West Bengal",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of West Bengal?",
+        "options": [
+          "Fishing Cat",
+          "Bengal Tiger",
+          "Indian Elephant",
+          "Peacock"
+        ],
+        "answer": "Fishing Cat"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of West Bengal?",
+        "options": ["Kolkata", "Darjeeling", "Siliguri", "Howrah"],
+        "answer": "Kolkata"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in West Bengal?",
+        "options": ["Rasgulla", "Dhokla", "Sambar", "Pongal"],
+        "answer": "Rasgulla"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in West Bengal?",
+        "options": [
+          "Victoria Memorial",
+          "Red Fort",
+          "Konark Sun Temple",
+          "Charminar"
+        ],
+        "answer": "Victoria Memorial"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of West Bengal?",
+        "options": [
+          "Nawab of Bengal",
+          "Mughal Empire",
+          "Chola Dynasty",
+          "Marathas"
+        ],
+        "answer": "Nawab of Bengal"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in West Bengal?",
+        "options": ["Durga Puja", "Diwali", "Onam", "Baisakhi"],
+        "answer": "Durga Puja"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in West Bengal?",
+        "options": ["Ganga", "Brahmaputra", "Godavari", "Narmada"],
+        "answer": "Ganga"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in West Bengal?",
+        "options": [
+          "Fort William",
+          "Agra Fort",
+          "Jaipur Fort",
+          "Srirangapatna Fort"
+        ],
+        "answer": "Fort William"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to West Bengal?",
+        "options": ["Chhau", "Garba", "Bhangra", "Lavani"],
+        "answer": "Chhau"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in West Bengal?",
+        "options": [
+          "Sundarbans National Park",
+          "Kaziranga National Park",
+          "Jim Corbett National Park",
+          "Gir National Park"
+        ],
+        "answer": "Sundarbans National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in West Bengal?",
+        "options": [
+          "Kantha Embroidery",
+          "Pashmina Shawls",
+          "Banarasi Sarees",
+          "Bidri Work"
+        ],
+        "answer": "Kantha Embroidery"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to West Bengal?",
+        "options": ["Santhal", "Bhotia", "Mizo", "Bhutia"],
+        "answer": "Santhal"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in West Bengal?",
+        "options": [
+          "Dakshineswar Kali Temple",
+          "Kedarnath Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Dakshineswar Kali Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in West Bengal is known for its cultural importance?",
+        "options": ["Kolkata", "Darjeeling", "Asansol", "Siliguri"],
+        "answer": "Kolkata"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in West Bengal?",
+        "options": [
+          "Buxa Tiger Reserve",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Manas Wildlife Sanctuary"
+        ],
+        "answer": "Buxa Tiger Reserve"
+      }
+    ]
+  },
+  {
+    "state": "Andaman and Nicobar",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Andaman and Nicobar?",
+        "options": ["Saltwater Crocodile", "Dugong", "Elephant", "Tiger"],
+        "answer": "Saltwater Crocodile"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Andaman and Nicobar?",
+        "options": ["Port Blair", "Havelock", "Nicobar", "Rangat"],
+        "answer": "Port Blair"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Andaman and Nicobar?",
+        "options": ["Fish Curry", "Biryani", "Dhokla", "Pakhala"],
+        "answer": "Fish Curry"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Andaman and Nicobar?",
+        "options": [
+          "Cellular Jail",
+          "Red Fort",
+          "Golconda Fort",
+          "Chittorgarh Fort"
+        ],
+        "answer": "Cellular Jail"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Andaman and Nicobar?",
+        "options": [
+          "British Colonialists",
+          "Mauryan Empire",
+          "Cholas",
+          "Mughals"
+        ],
+        "answer": "British Colonialists"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Andaman and Nicobar?",
+        "options": ["Island Tourism Festival", "Diwali", "Holi", "Onam"],
+        "answer": "Island Tourism Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Andaman and Nicobar?",
+        "options": ["None", "Ganga", "Brahmaputra", "Godavari"],
+        "answer": "None"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Andaman and Nicobar?",
+        "options": [
+          "Ross Island Fort",
+          "Agra Fort",
+          "Jaigarh Fort",
+          "Srirangapatna Fort"
+        ],
+        "answer": "Ross Island Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Andaman and Nicobar?",
+        "options": ["Tribal Folk Dance", "Bhangra", "Garba", "Lavani"],
+        "answer": "Tribal Folk Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Andaman and Nicobar?",
+        "options": [
+          "Radhanagar Beach and Mahatma Gandhi Marine National Park",
+          "Kaziranga",
+          "Jim Corbett",
+          "Sundarbans"
+        ],
+        "answer": "Mahatma Gandhi Marine National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Andaman and Nicobar?",
+        "options": [
+          "Cane and Bamboo Craft",
+          "Kantha Embroidery",
+          "Pashmina Shawls",
+          "Bidri Work"
+        ],
+        "answer": "Cane and Bamboo Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Andaman and Nicobar?",
+        "options": ["Nicobarese", "Santhal", "Bhotia", "Mizo"],
+        "answer": "Nicobarese"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Andaman and Nicobar?",
+        "options": [
+          "Shri Vighneshwar Mahadev Temple",
+          "Kedarnath Temple",
+          "Meenakshi Temple",
+          "Jagannath Temple"
+        ],
+        "answer": "Shri Vighneshwar Mahadev Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Andaman and Nicobar is known for its cultural importance?",
+        "options": ["Port Blair", "Havelock", "Nicobar", "Rangat"],
+        "answer": "Port Blair"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Andaman and Nicobar?",
+        "options": [
+          "North and Middle Andaman Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "North and Middle Andaman Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Chandigarh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Chandigarh?",
+        "options": ["Indian Grey Mongoose", "Peacock", "Tiger", "Elephant"],
+        "answer": "Indian Grey Mongoose"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Chandigarh?",
+        "options": ["Chandigarh", "Chennai", "Mumbai", "Kolkata"],
+        "answer": "Chandigarh"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Chandigarh?",
+        "options": ["Chole Bhature", "Dhokla", "Sambar", "Pongal"],
+        "answer": "Chole Bhature"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Chandigarh?",
+        "options": ["Rock Garden", "Red Fort", "Jaigarh Fort", "Golconda Fort"],
+        "answer": "Rock Garden"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Chandigarh?",
+        "options": [
+          "Le Corbusier",
+          "Mughal Empire",
+          "Mauryan Empire",
+          "Chola Dynasty"
+        ],
+        "answer": "Le Corbusier"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Chandigarh?",
+        "options": ["Rose Festival", "Diwali", "Onam", "Baisakhi"],
+        "answer": "Rose Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Chandigarh?",
+        "options": ["Sutlej", "Ganga", "Yamuna", "Brahmaputra"],
+        "answer": "Sutlej"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Chandigarh?",
+        "options": ["None", "Agra Fort", "Jaigarh Fort", "Red Fort"],
+        "answer": "None"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Chandigarh?",
+        "options": ["Bhangra", "Garba", "Chhau", "Lavani"],
+        "answer": "Bhangra"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Chandigarh?",
+        "options": [
+          "Sukhna Wildlife Sanctuary",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Sukhna Wildlife Sanctuary"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Chandigarh?",
+        "options": [
+          "Phulkari Embroidery",
+          "Kantha Embroidery",
+          "Bidri Work",
+          "Pashmina Shawls"
+        ],
+        "answer": "Phulkari Embroidery"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Chandigarh?",
+        "options": ["Punjabi", "Santhal", "Bhotia", "Mizo"],
+        "answer": "Punjabi"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Chandigarh?",
+        "options": [
+          "Mata Mansa Devi Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Mata Mansa Devi Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Chandigarh is known for its cultural importance?",
+        "options": ["Chandigarh", "Mohali", "Panchkula", "Ambala"],
+        "answer": "Chandigarh"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Chandigarh?",
+        "options": [
+          "Sukhna Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Sukhna Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Indian Cobra", "Peacock", "Tiger", "Elephant"],
+        "answer": "Indian Cobra"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Daman", "Silvassa", "Diu", "Panaji"],
+        "answer": "Daman"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Patra", "Fish Curry", "Dhokla", "Biryani"],
+        "answer": "Patra"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Diu Fort", "Red Fort", "Jaigarh Fort", "Agra Fort"],
+        "answer": "Diu Fort"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Portuguese", "British", "Mughal Empire", "Mauryan Empire"],
+        "answer": "Portuguese"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Diwali", "Christmas", "Holi", "Bihu"],
+        "answer": "Diwali"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Dadra River", "Narmada", "Ganga", "Mandovi"],
+        "answer": "Dadra River"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Daman Fort", "Red Fort", "Jaigarh Fort", "Agra Fort"],
+        "answer": "Daman Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Dadra", "Garba", "Bhangra", "Rouf"],
+        "answer": "Dadra"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": [
+          "Van Vihar National Park",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Van Vihar National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": [
+          "Terracotta Art",
+          "Kantha Embroidery",
+          "Bidri Work",
+          "Pashmina Shawls"
+        ],
+        "answer": "Terracotta Art"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Dadra and Nagar Haveli and Daman and Diu?",
+        "options": ["Warli", "Santhal", "Bhutia", "Mizo"],
+        "answer": "Warli"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": [
+          "Shri Kapileshwar Mahadev Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Shri Kapileshwar Mahadev Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Dadra and Nagar Haveli and Daman and Diu is known for its cultural importance?",
+        "options": ["Silvassa", "Daman", "Diu", "Vapi"],
+        "answer": "Silvassa"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Dadra and Nagar Haveli and Daman and Diu?",
+        "options": [
+          "Vansda National Park",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Vansda National Park"
+      }
+    ]
+  },
+  {
+    "state": "Delhi",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Delhi?",
+        "options": ["Lion", "Tiger", "Nilgai", "Elephant"],
+        "answer": "Nilgai"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Delhi?",
+        "options": ["New Delhi", "Delhi City", "Gurgaon", "Noida"],
+        "answer": "New Delhi"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Delhi?",
+        "options": ["Butter Chicken", "Chole Bhature", "Rogan Josh", "Dhokla"],
+        "answer": "Chole Bhature"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Delhi?",
+        "options": ["Red Fort", "Qutub Minar", "India Gate", "Lotus Temple"],
+        "answer": "Red Fort"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Delhi?",
+        "options": ["Shah Jahan", "Akbar", "Ashoka", "Aurangzeb"],
+        "answer": "Shah Jahan"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Delhi?",
+        "options": ["Diwali", "Eid", "Christmas", "Baisakhi"],
+        "answer": "Diwali"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Delhi?",
+        "options": ["Yamuna", "Ganga", "Saraswati", "Godavari"],
+        "answer": "Yamuna"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Delhi?",
+        "options": ["Red Fort", "Agra Fort", "Jaipur Fort", "Mehrangarh Fort"],
+        "answer": "Red Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Delhi?",
+        "options": ["Kathak", "Bharatanatyam", "Garba", "Bhangra"],
+        "answer": "Kathak"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Delhi?",
+        "options": [
+          "Asola Bhatti Wildlife Sanctuary",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Asola Bhatti Wildlife Sanctuary"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Delhi?",
+        "options": ["Phulkari", "Zardozi", "Kantha", "Pashmina"],
+        "answer": "Zardozi"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Delhi?",
+        "options": ["Gujjars", "Santhals", "Bhils", "Warli"],
+        "answer": "Gujjars"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Delhi?",
+        "options": [
+          "Akshardham Temple",
+          "Kedarnath Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Akshardham Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Delhi is known for its cultural importance?",
+        "options": ["New Delhi", "Old Delhi", "Gurgaon", "Noida"],
+        "answer": "Old Delhi"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Delhi?",
+        "options": [
+          "National Zoological Park",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "National Zoological Park"
+      }
+    ]
+  },
+  {
+    "state": "Jammu & Kashmir",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Jammu & Kashmir?",
+        "options": ["Hangul", "Snow Leopard", "Musk Deer", "Yak"],
+        "answer": "Hangul"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Jammu & Kashmir?",
+        "options": ["Srinagar", "Jammu", "Leh", "Kargil"],
+        "answer": "Srinagar"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Jammu & Kashmir?",
+        "options": ["Rogan Josh", "Biryani", "Thukpa", "Dhokla"],
+        "answer": "Rogan Josh"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Jammu & Kashmir?",
+        "options": [
+          "Shankaracharya Temple",
+          "Red Fort",
+          "Golconda Fort",
+          "Leh Palace"
+        ],
+        "answer": "Shankaracharya Temple"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Jammu & Kashmir?",
+        "options": [
+          "Mughal Empire",
+          "Dogra Dynasty",
+          "Mauryan Empire",
+          "Chola Dynasty"
+        ],
+        "answer": "Dogra Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Jammu & Kashmir?",
+        "options": ["Navreh", "Diwali", "Durga Puja", "Baisakhi"],
+        "answer": "Navreh"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Jammu & Kashmir?",
+        "options": ["Jhelum", "Indus", "Ganga", "Yamuna"],
+        "answer": "Jhelum"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Jammu & Kashmir?",
+        "options": [
+          "Bahu Fort",
+          "Agra Fort",
+          "Jaigarh Fort",
+          "Srirangapatna Fort"
+        ],
+        "answer": "Bahu Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Jammu & Kashmir?",
+        "options": ["Rouf", "Bhangra", "Garba", "Chhau"],
+        "answer": "Rouf"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Jammu & Kashmir?",
+        "options": [
+          "Hemis National Park",
+          "Kaziranga",
+          "Jim Corbett",
+          "Sundarbans"
+        ],
+        "answer": "Hemis National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Jammu & Kashmir?",
+        "options": [
+          "Pashmina Shawls",
+          "Kantha Embroidery",
+          "Bidri Work",
+          "Banarasi Weaving"
+        ],
+        "answer": "Pashmina Shawls"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Jammu & Kashmir?",
+        "options": ["Bakarwal", "Santhal", "Mizo", "Bhutia"],
+        "answer": "Bakarwal"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Jammu & Kashmir?",
+        "options": [
+          "Vaishno Devi Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Vaishno Devi Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Jammu & Kashmir is known for its cultural importance?",
+        "options": ["Srinagar", "Jammu", "Leh", "Kargil"],
+        "answer": "Srinagar"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Jammu & Kashmir?",
+        "options": [
+          "Kishtwar National Park",
+          "Gir Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Kishtwar National Park"
+      }
+    ]
+  },
+  {
+    "state": "Ladakh",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Ladakh?",
+        "options": ["Snow Leopard", "Yak", "Musk Deer", "Himalayan Ibex"],
+        "answer": "Snow Leopard"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Ladakh?",
+        "options": ["Leh", "Kargil", "Srinagar", "Shimla"],
+        "answer": "Leh"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Ladakh?",
+        "options": ["Thukpa", "Dhokla", "Rogan Josh", "Pakhala"],
+        "answer": "Thukpa"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Ladakh?",
+        "options": [
+          "Leh Palace",
+          "Golconda Fort",
+          "Amber Fort",
+          "Chittorgarh Fort"
+        ],
+        "answer": "Leh Palace"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Ladakh?",
+        "options": [
+          "Namgyal Dynasty",
+          "Mauryan Empire",
+          "Mughal Empire",
+          "Chola Dynasty"
+        ],
+        "answer": "Namgyal Dynasty"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Ladakh?",
+        "options": ["Hemis Festival", "Diwali", "Pongal", "Baisakhi"],
+        "answer": "Hemis Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Ladakh?",
+        "options": ["Indus", "Ganga", "Yamuna", "Brahmaputra"],
+        "answer": "Indus"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Ladakh?",
+        "options": [
+          "Leh Fort",
+          "Agra Fort",
+          "Jaigarh Fort",
+          "Srirangapatna Fort"
+        ],
+        "answer": "Leh Fort"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Ladakh?",
+        "options": ["Cham Dance", "Garba", "Bhangra", "Lavani"],
+        "answer": "Cham Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Ladakh?",
+        "options": [
+          "Hemis National Park",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Hemis National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Ladakh?",
+        "options": [
+          "Pashmina Shawls",
+          "Kantha Embroidery",
+          "Bidri Work",
+          "Banarasi Weaving"
+        ],
+        "answer": "Pashmina Shawls"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Ladakh?",
+        "options": ["Buddhist Tribes", "Bhotia", "Santhal", "Mizo"],
+        "answer": "Buddhist Tribes"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Ladakh?",
+        "options": [
+          "Thiksey Monastery",
+          "Kedarnath Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Thiksey Monastery"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Ladakh is known for its cultural importance?",
+        "options": ["Leh", "Kargil", "Srinagar", "Shimla"],
+        "answer": "Leh"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Ladakh?",
+        "options": [
+          "Changthang Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Changthang Wildlife Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Lakshadweep",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Lakshadweep?",
+        "options": ["Dugong", "Saltwater Crocodile", "Elephant", "Tiger"],
+        "answer": "Dugong"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Lakshadweep?",
+        "options": ["Kavaratti", "Agatti", "Minicoy", "Amini"],
+        "answer": "Kavaratti"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Lakshadweep?",
+        "options": ["Fish Curry", "Biryani", "Dhokla", "Sambar"],
+        "answer": "Fish Curry"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Lakshadweep?",
+        "options": ["Ujra Mosque", "Red Fort", "Jaigarh Fort", "Golconda Fort"],
+        "answer": "Ujra Mosque"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Lakshadweep?",
+        "options": [
+          "Ali Rajah",
+          "British Colonialists",
+          "Mughal Empire",
+          "Mauryan Empire"
+        ],
+        "answer": "Ali Rajah"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Lakshadweep?",
+        "options": ["Eid", "Diwali", "Onam", "Baisakhi"],
+        "answer": "Eid"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Lakshadweep?",
+        "options": ["None", "Ganga", "Yamuna", "Brahmaputra"],
+        "answer": "None"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Lakshadweep?",
+        "options": ["None", "Agra Fort", "Jaigarh Fort", "Red Fort"],
+        "answer": "None"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Lakshadweep?",
+        "options": ["Lava Dance", "Garba", "Bhangra", "Chhau"],
+        "answer": "Lava Dance"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Lakshadweep?",
+        "options": [
+          "Bangaram Atoll Marine Sanctuary",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Bangaram Atoll Marine Sanctuary"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Lakshadweep?",
+        "options": [
+          "Coir Craft",
+          "Kantha Embroidery",
+          "Bidri Work",
+          "Pashmina Shawls"
+        ],
+        "answer": "Coir Craft"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Lakshadweep?",
+        "options": ["Malayali Islanders", "Santhal", "Bhotia", "Mizo"],
+        "answer": "Malayali Islanders"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Lakshadweep?",
+        "options": [
+          "Ujra Mosque",
+          "Jagannath Temple",
+          "Kedarnath Temple",
+          "Meenakshi Temple"
+        ],
+        "answer": "Ujra Mosque"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Lakshadweep is known for its cultural importance?",
+        "options": ["Kavaratti", "Agatti", "Minicoy", "Amini"],
+        "answer": "Kavaratti"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Lakshadweep?",
+        "options": [
+          "Pitti Bird Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Periyar Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Pitti Bird Sanctuary"
+      }
+    ]
+  },
+  {
+    "state": "Puducherry",
+    "questions": [
+      {
+        "id": 1,
+        "question": "What is the state animal of Puducherry?",
+        "options": ["Indian Cobra", "Elephant", "Tiger", "Peacock"],
+        "answer": "Indian Cobra"
+      },
+      {
+        "id": 2,
+        "question": "What is the capital of Puducherry?",
+        "options": ["Puducherry City", "Cuddalore", "Chennai", "Mahe"],
+        "answer": "Puducherry City"
+      },
+      {
+        "id": 3,
+        "question": "Which traditional dish is famous in Puducherry?",
+        "options": ["Prawn Curry", "Dhokla", "Biryani", "Idli Sambhar"],
+        "answer": "Prawn Curry"
+      },
+      {
+        "id": 4,
+        "question": "Which historical place is most well known in Puducherry?",
+        "options": [
+          "French Quarter",
+          "Red Fort",
+          "Qutub Minar",
+          "Gateway of India"
+        ],
+        "answer": "French Quarter"
+      },
+      {
+        "id": 5,
+        "question": "Which ruler is associated with the history of Puducherry?",
+        "options": [
+          "French Colonial Rulers",
+          "British",
+          "Portuguese",
+          "Mughals"
+        ],
+        "answer": "French Colonial Rulers"
+      },
+      {
+        "id": 6,
+        "question": "Which festival is majorly celebrated in Puducherry?",
+        "options": [
+          "Puducherry Tourism Festival",
+          "Diwali",
+          "Holi",
+          "Christmas"
+        ],
+        "answer": "Puducherry Tourism Festival"
+      },
+      {
+        "id": 7,
+        "question": "Which river flows prominently in Puducherry?",
+        "options": ["Ponnaiyar River", "Ganga", "Cauvery", "Godavari"],
+        "answer": "Ponnaiyar River"
+      },
+      {
+        "id": 8,
+        "question": "Which fort is a major heritage site in Puducherry?",
+        "options": ["Fort St. Louis", "Red Fort", "Jaipur Fort", "Agra Fort"],
+        "answer": "Fort St. Louis"
+      },
+      {
+        "id": 9,
+        "question": "Which traditional dance belongs to Puducherry?",
+        "options": ["Bharatanatyam", "Kathak", "Bhangra", "Garba"],
+        "answer": "Bharatanatyam"
+      },
+      {
+        "id": 10,
+        "question": "Which national park is located in Puducherry?",
+        "options": [
+          "Gulf of Mannar Marine National Park",
+          "Jim Corbett",
+          "Kaziranga",
+          "Sundarbans"
+        ],
+        "answer": "Gulf of Mannar Marine National Park"
+      },
+      {
+        "id": 11,
+        "question": "Which craft or handloom is famous in Puducherry?",
+        "options": ["Terracotta", "Zardozi", "Kantha", "Pashmina"],
+        "answer": "Terracotta"
+      },
+      {
+        "id": 12,
+        "question": "Which tribe is native to Puducherry?",
+        "options": ["Paravas", "Santhals", "Bhils", "Warli"],
+        "answer": "Paravas"
+      },
+      {
+        "id": 13,
+        "question": "Which major temple is located in Puducherry?",
+        "options": [
+          "Manakula Vinayagar Temple",
+          "Jagannath Temple",
+          "Meenakshi Temple",
+          "Kedarnath Temple"
+        ],
+        "answer": "Manakula Vinayagar Temple"
+      },
+      {
+        "id": 14,
+        "question": "Which city in Puducherry is known for its cultural importance?",
+        "options": ["Puducherry City", "Mahe", "Yanam", "Karaikal"],
+        "answer": "Puducherry City"
+      },
+      {
+        "id": 15,
+        "question": "Which wildlife sanctuary is located in Puducherry?",
+        "options": [
+          "Ousteri Wetland",
+          "Periyar Wildlife Sanctuary",
+          "Gir Wildlife Sanctuary",
+          "Jim Corbett"
+        ],
+        "answer": "Ousteri Wetland"
+      }
+    ]
+  }
+]
