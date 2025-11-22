@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Sitar",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Sitar_%28lute._North_India._before_1963%29%2C_Surbahar_%28lute._Mumbai%2C_India._before_1963%29_-_MIM_Brussels_%282018-05-26_10.43.51_by_Miguel_Discart_%40Flickr_44507206330%29.jpg/640px-thumbnail.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tabla",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sitar_%28by_Jim_Hutcheson%29.jpg/640px-Sitar_%28by_Jim_Hutcheson%29.jpg     "
+  },
+  {
+    "id": 3,
+    "name": "Veena",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Sitar%2C_late_19th_Century.jpg/640px-Sitar%2C_late_19th_Century.jpg   "
+  },
+  {
+    "id": 4,
+    "name": "Sarod",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/2024-03-22_Sarod_in_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg/640px-2024-03-22_Sarod_in_Raja_Dinkar_Kelkar_Museum%2C_Pune.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Harmonium",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Harmonium_20151009_%2823914086965%29.jpg/640px-Harmonium_20151009_%2823914086965%29.jpg "
+  },
+  {
+    "id": 6,
+    "name": "Bansuri",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mark_Seelig_Bansuri_Flute_Indian_wind_instruments_music.jpg/640px-Mark_Seelig_Bansuri_Flute_Indian_wind_instruments_music.jpg  "
+  },
+  {
+    "id": 7,
+    "name": "Shehnai",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/A_closeup_of_Shenay.JPG/640px-A_closeup_of_Shenay.JPG "
+  },
+  {
+    "id": 8,
+    "name": "Mridangam",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Music_instrument_gs.jpg/640px-Music_instrument_gs.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Tanpura",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Male_vocal_Tanpura%2C_Miraj_1963.JPG/640px-Male_vocal_Tanpura%2C_Miraj_1963.JPG   "
+  },
+  {
+    "id": 10,
+    "name": "Pakhawaj",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Pakhawaj_instrument.jpg/640px-Pakhawaj_instrument.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Sarangi",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/String_instrument_%28Sarangi%29_from_Ahmedabad.jpg/640px-String_instrument_%28Sarangi%29_from_Ahmedabad.jpg  "
+  },
+  {
+    "id": 12,
+    "name": "Santoor",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Sandouri_Gr%C3%A8cia_1940-60.jpg/640px-Sandouri_Gr%C3%A8cia_1940-60.jpg "
+  },
+  {
+    "id": 13,
+    "name": "Nadaswaram",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Nadaswaram_%28also_nagaswaram_or_nagasuram%29.jpg/640px-Nadaswaram_%28also_nagaswaram_or_nagasuram%29.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Ghatam",
+    "image": "   https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Clay_Drum_MIM_Museum_Phoenix_AZ_125905_%2840263494092%29.jpg/640px-Clay_Drum_MIM_Museum_Phoenix_AZ_125905_%2840263494092%29.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Kanjira",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Kanjira_2025.jpg/640px-Kanjira_2025.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Rudra Veena",
+    "image": "   https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rudra_Veena_instrument.jpg/640px-Rudra_Veena_instrument.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Esraj",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Esraj_musical_instrument.jpg/640px-Esraj_musical_instrument.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Dilruba",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Instrument_img4.jpg/640px-Instrument_img4.jpg "
+  },
+  {
+    "id": 19,
+    "name": "Taus",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Trompette_-_corps.JPG/640px-Trompette_-_corps.JPG  "
+  },
+  {
+    "id": 20,
+    "name": "Morchang",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Morsing1.jpg/640px-Morsing1.jpg "
+  },
+  {
+    "id": 21,
+    "name": "Thavil",
+    "image": "  https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Thavil-DSC_3864.jpg/640px-Thavil-DSC_3864.jpg "
+  },
+  {
+    "id": 22,
+    "name": "Khol",
+    "image": " https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Mridanga_2.jpg/640px-Mridanga_2.jpg"
+  }
+]
