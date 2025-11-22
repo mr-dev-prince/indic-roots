@@ -15,14 +15,37 @@ export default function QuizPage() {
   const [playerName, setPlayerName] = useState("");
   const [currentQIndex, setCurrentQIndex] = useState(0);
   const [score, setScore] = useState(0);
-  const [scores, setScores] = useState([]); // new
 
-  const questions =
-    states.find((s) => s.state === selectedState)?.questions || [];
+  const goToNext = async () => {
+    if (currentQIndex < questions.length - 1) {
+      setCurrentQIndex((prev) => prev + 1);
+    } else {
+      fetch("/api/games/quiz", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: playerName,
+          score,
+          state: selectedState,
+        }),
+      })
+        .then(() => {
+          alert(`Quiz finished! Your score: ${score}/${questions.length}`);
+          // Reset or show results page
+          setSelectedState(null);
+          setPlayerName("");
+          setCurrentQIndex(0);
+          setScore(0);
+        })
+        .catch((err) => console.error("Failed to save score:", err));
+    }
+  };
 
-  const handleAnswer = (answer) => {
-    if (answer === questions[currentQIndex].answer) setScore(score + 1);
-    setCurrentQIndex((prev) => prev + 1);
+  const questions = selectedState?.questions || [];
+
+  const handleAnswer = (isCorrect) => {
+    if (isCorrect) setScore((prev) => prev + 1); // use functional update
+    // do NOT advance currentQIndex here
   };
 
   // TODO: add slider to simulate steps -> instead of conditional component rendering
@@ -40,11 +63,14 @@ export default function QuizPage() {
             Select a state and test your knowledge. Let’s see how much you
             really know!
           </p>
-          <div className="flex justify-end items-center gap-10">
+          <div className="flex justify-end items-center gap-16">
             <StateSelector
               states={states}
               selectedState={selectedState}
-              onSelect={(state) => setSelectedState(state)}
+              onSelect={(stateName) => {
+                const fullStateObj = states.find((s) => s.state === stateName);
+                setSelectedState(fullStateObj);
+              }}
               layout="grid"
             />
             <div className="w-1/2">
@@ -64,7 +90,12 @@ export default function QuizPage() {
 
   // Step 2: Player name input
   if (selectedState && !playerName) {
-    return <PlayerForm onSubmit={(name) => setPlayerName(name)} />;
+    return (
+      <PlayerForm
+        state={selectedState}
+        onSubmit={(name) => setPlayerName(name)}
+      />
+    );
   }
 
   // Step 3: Quiz finished
@@ -73,7 +104,7 @@ export default function QuizPage() {
       fetch("/api/games/quiz", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: playerName, score, state: selectedState }),
+        body: JSON.stringify({ name: playerName, score, state: selectedState.state }),
       }).catch((err) => console.error("Failed to save score:", err));
     }
 
@@ -92,30 +123,16 @@ export default function QuizPage() {
     );
   }
 
-  // Step 4: Quiz in progress
   return (
-    <div className="py-28 flex min-h-screen bg-linear-to-r from-yellow-100 to-red-100 p-6">
-      <div className="w-1/2">
-        <QuestionSection
-          question={questions[currentQIndex]}
-          currentQIndex={currentQIndex}
-          totalQuestions={questions.length}
-          onAnswer={handleAnswer}
-          playerName={playerName}
-        />
-        <Leaderboard state={selectedState} />
-      </div>
-
-      <StateSelector
-        states={states}
-        selectedState={selectedState}
-        onSelect={(state) => {
-          setSelectedState(state);
-          setPlayerName("");
-          setCurrentQIndex(0);
-          setScore(0);
-        }}
-        layout="vertical"
+    <div className=" flex min-h-screen items-center justify-center bg-gray-900">
+      <QuestionSection
+        bgImage={selectedState.image}
+        question={questions[currentQIndex]}
+        currentQIndex={currentQIndex}
+        totalQuestions={questions.length}
+        onAnswer={handleAnswer}
+        playerName={playerName}
+        goToNext={goToNext}
       />
     </div>
   );

@@ -12,9 +12,9 @@ export const games = [
     icon: <Brain size={32} />,
     color: "bg-purple-100 text-purple-600",
     image:
-      "https://images.unsplash.com/photo-1532375810709-75b1da00537c?q=80&w=600&auto=format&fit=crop", // Generic quiz/thoughtful image
+      "https://images.unsplash.com/photo-1532375810709-75b1da00537c?q=80&w=600&auto=format&fit=crop",
     cta: "Start Quiz",
-    link:"/games/guess-state"
+    link: "/games/quiz",
   },
   {
     id: 2,
@@ -29,7 +29,7 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop", // Taj Mahal
     cta: "Solve Puzzle",
-    link:"/games/quiz"
+    link: "/games/quiz",
   },
   {
     id: 3,
@@ -44,7 +44,7 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=600&auto=format&fit=crop", // Instruments/Music
     cta: "Play Music",
-    link:"/games/guess-state"
+    link: "/games/guess-state",
   },
   {
     id: 4,
@@ -59,6 +59,6 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=600&auto=format&fit=crop", // Old paper/scrolls
     cta: "Begin Journey",
-    link:"/games/quiz"
+    link: "/games/quiz",
   },
 ];
