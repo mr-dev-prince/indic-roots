@@ -1,0 +1,65 @@
+{
+  "January": [
+    { "state": "Tamil Nadu", "festival": "Pongal" },
+    { "state": "Andhra Pradesh", "festival": "Makar Sankranti" },
+    { "state": "Punjab", "festival": "Lohri" },
+    { "state": "Assam", "festival": "Bihu" },
+    { "state": "All", "festival": "Republic Day" }
+  ],
+  "February": [
+    { "state": "Maharashtra", "festival": "Maha Shivaratri" },
+    { "state": "Sikkim", "festival": "Losar" },
+    { "state": "Arunachal Pradesh", "festival": "Losar" }
+  ],
+  "March": [
+    { "state": "Uttar Pradesh", "festival": "Holi" },
+    { "state": "Rajasthan", "festival": "Holi" },
+    { "state": "Karnataka", "festival": "Ugadi" },
+    { "state": "Andhra Pradesh", "festival": "Ugadi" },
+    { "state": "Maharashtra", "festival": "Gudi Padwa" }
+  ],
+  "April": [
+    { "state": "Punjab", "festival": "Baisakhi" },
+    { "state": "Kerala", "festival": "Vishu" },
+    { "state": "Odisha", "festival": "Rath Yatra" }
+  ],
+  "May": [
+    { "state": "Maharashtra", "festival": "Buddha Purnima" },
+    { "state": "Bihar", "festival": "Buddha Purnima" },
+    { "state": "Tamil Nadu", "festival": "Chithirai Festival" }
+  ],
+  "June": [{ "state": "Karnataka", "festival": "Yakshagana Performances" }],
+  "July": [
+    { "state": "Odisha", "festival": "Rath Yatra continuation" },
+    { "state": "Rajasthan", "festival": "Summer fairs" },
+    { "state": "Uttar Pradesh", "festival": "Teej" }
+  ],
+  "August": [
+    { "state": "All", "festival": "Raksha Bandhan" },
+    { "state": "Maharashtra", "festival": "Ganesh Chaturthi" },
+    { "state": "Kerala", "festival": "Onam" },
+    { "state": "All", "festival": "Independence Day" }
+  ],
+  "September": [
+    { "state": "Gujarat", "festival": "Navratri" },
+    { "state": "West Bengal", "festival": "Navratri" },
+    { "state": "Maharashtra", "festival": "Ganesh Visarjan" }
+  ],
+  "October": [
+    { "state": "West Bengal", "festival": "Durga Puja" },
+    { "state": "Assam", "festival": "Durga Puja" },
+    { "state": "Karnataka", "festival": "Dussehra" },
+    { "state": "Tamil Nadu", "festival": "Dussehra" },
+    { "state": "Maharashtra", "festival": "Diwali" }
+  ],
+  "November": [
+    { "state": "Bihar", "festival": "Chhath Puja" },
+    { "state": "Punjab", "festival": "Guru Nanak Jayanti" },
+    { "state": "All", "festival": "Diwali" }
+  ],
+  "December": [
+    { "state": "Kerala", "festival": "Christmas" },
+    { "state": "Goa", "festival": "Christmas" },
+    { "state": "Nagaland", "festival": "Hornbill Festival" }
+  ]
+}

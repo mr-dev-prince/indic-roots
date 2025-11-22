@@ -15,14 +15,42 @@ export default function QuizPage() {
   const [playerName, setPlayerName] = useState("");
   const [currentQIndex, setCurrentQIndex] = useState(0);
   const [score, setScore] = useState(0);
-  const [scores, setScores] = useState([]); // new
 
-  const questions =
-    states.find((s) => s.state === selectedState)?.questions || [];
+  const goToNext = async () => {
+    const isLastQuestion = currentQIndex === questions.length - 1;
 
-  const handleAnswer = (answer) => {
-    if (answer === questions[currentQIndex].answer) setScore(score + 1);
+    if (!isLastQuestion) {
+      setCurrentQIndex((prev) => prev + 1);
+      return;
+    }
+
+
+    if (playerName) {
+      try {
+        await fetch("/api/games/quiz", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: playerName,
+            score, // correct final score
+            state: selectedState.state,
+          }),
+        });
+        console.log("posted");
+      } catch (err) {
+        console.error("Failed to save score:", err);
+      }
+    }
+
+    // Move to result screen
     setCurrentQIndex((prev) => prev + 1);
+  };
+
+  const questions = selectedState?.questions || [];
+
+  const handleAnswer = (isCorrect) => {
+    if (isCorrect) setScore((prev) => prev + 1); // use functional update
+    // do NOT advance currentQIndex here
   };
 
   // TODO: add slider to simulate steps -> instead of conditional component rendering
@@ -64,7 +92,12 @@ export default function QuizPage() {
 
   // Step 2: Player name input
   if (selectedState && !playerName) {
-    return <PlayerForm onSubmit={(name) => setPlayerName(name)} />;
+    return (
+      <PlayerForm
+        state={selectedState}
+        onSubmit={(name) => setPlayerName(name)}
+      />
+    );
   }
 
   // Step 3: Quiz finished
@@ -92,30 +125,16 @@ export default function QuizPage() {
     );
   }
 
-  // Step 4: Quiz in progress
   return (
-    <div className="py-28 flex min-h-screen bg-linear-to-r from-yellow-100 to-red-100 p-6">
-      <div className="w-1/2">
-        <QuestionSection
-          question={questions[currentQIndex]}
-          currentQIndex={currentQIndex}
-          totalQuestions={questions.length}
-          onAnswer={handleAnswer}
-          playerName={playerName}
-        />
-        <Leaderboard state={selectedState} />
-      </div>
-
-      <StateSelector
-        states={states}
-        selectedState={selectedState}
-        onSelect={(state) => {
-          setSelectedState(state);
-          setPlayerName("");
-          setCurrentQIndex(0);
-          setScore(0);
-        }}
-        layout="vertical"
+    <div className=" flex min-h-screen items-center justify-center bg-gray-900">
+      <QuestionSection
+        bgImage={selectedState.image}
+        question={questions[currentQIndex]}
+        currentQIndex={currentQIndex}
+        totalQuestions={questions.length}
+        onAnswer={handleAnswer}
+        playerName={playerName}
+        goToNext={goToNext}
       />
     </div>
   );

@@ -44,7 +44,7 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=600&auto=format&fit=crop", // Instruments/Music
     cta: "Play Music",
-    link:"/games/guess-state"
+    link:"/games/guess-the-instrument"
   },
   {
     id: 4,
