@@ -13,6 +13,7 @@ export default function Leaderboard({ state }) {
       try {
         const res = await fetch(`/api/games/quiz?state=${state}`);
         const data = await res.json();
+        console.log(data)
         setScores(data.leaderboard || []);
       } catch (err) {
         console.error("Failed to fetch leaderboard:", err);

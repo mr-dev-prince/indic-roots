@@ -17,28 +17,35 @@ export default function QuizPage() {
   const [score, setScore] = useState(0);
 
   const goToNext = async () => {
-    if (currentQIndex < questions.length - 1) {
+    const isLastQuestion = currentQIndex === questions.length - 1;
+
+    if (!isLastQuestion) {
       setCurrentQIndex((prev) => prev + 1);
-    } else {
-      fetch("/api/games/quiz", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: playerName,
-          score,
-          state: selectedState,
-        }),
-      })
-        .then(() => {
-          alert(`Quiz finished! Your score: ${score}/${questions.length}`);
-          // Reset or show results page
-          setSelectedState(null);
-          setPlayerName("");
-          setCurrentQIndex(0);
-          setScore(0);
-        })
-        .catch((err) => console.error("Failed to save score:", err));
+      return;
     }
+
+    // Handle last question here
+    console.log(playerName, "posting");
+
+    if (playerName) {
+      try {
+        await fetch("/api/games/quiz", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: playerName,
+            score, // correct final score
+            state: selectedState.state,
+          }),
+        });
+        console.log("posted");
+      } catch (err) {
+        console.error("Failed to save score:", err);
+      }
+    }
+
+    // Move to result screen
+    setCurrentQIndex((prev) => prev + 1);
   };
 
   const questions = selectedState?.questions || [];
@@ -100,14 +107,6 @@ export default function QuizPage() {
 
   // Step 3: Quiz finished
   if (currentQIndex >= questions.length) {
-    if (playerName) {
-      fetch("/api/games/quiz", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: playerName, score, state: selectedState.state }),
-      }).catch((err) => console.error("Failed to save score:", err));
-    }
-
     return (
       <Result
         score={score}
