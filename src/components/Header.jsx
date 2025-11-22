@@ -26,10 +26,9 @@ const Header = () => {
     { name: "History", href: "/history" },
     { name: "Culture", href: "/culture" },
     { name: "Monuments", href: "/monuments" },
-    { name: "Chat", href: "/chat" },
-    { name: "Gallery", href: "/gallery" },
     { name: "VR", href: "/vr" },
     { name: "Games", href: "/games" },
+    { name: "Gallery", href: "/gallery" },
   ];
 
   return (
