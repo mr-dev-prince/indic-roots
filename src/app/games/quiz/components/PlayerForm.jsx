@@ -65,7 +65,7 @@ export default function PlayerForm({ state, onSubmit }) {
 
         {/* Leaderboard Section */}
         <div className="w-full flex items-center justify-center max-w-5xl">
-          <Leaderboard state={state.name} />
+          <Leaderboard state={state.state} />
         </div>
       </div>
     </div>

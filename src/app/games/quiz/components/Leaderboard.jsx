@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 export default function Leaderboard({ state }) {
   const [scores, setScores] = useState([]);
 
+  console.log(state)
+
   useEffect(() => {
     if (!state) return;
 
