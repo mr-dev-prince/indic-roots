@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import { Scroll, Flag, Anchor } from "lucide-react";
 import { timelineEvents } from "@/constants/TimeLine";
+import HistoryHero from "./HistoryHero";
 
 const HistoryLanding = () => {
   return (
@@ -9,31 +10,7 @@ const HistoryLanding = () => {
       id="history"
       className="bg-amber-50 min-h-screen font-sans text-gray-800 pb-20"
     >
-      <div className="relative h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-black/50 z-10"></div>
-        <Image
-          src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1920&auto=format&fit=crop"
-          alt="Ancient India"
-          height={600}
-          width={800}
-          className="absolute inset-0 w-full h-full object-cover sepia-[.3]"
-        />
-
-        <div className="relative z-20 text-center text-white px-4">
-          <div className="flex justify-center mb-4">
-            <Scroll size={48} className="text-orange-500" />
-          </div>
-          <h1 className="text-5xl md:text-7xl font-serif font-bold mb-4 tracking-wide">
-            Walk Through Time
-          </h1>
-          <p className="text-xl md:text-2xl font-light max-w-2xl mx-auto text-gray-200">
-            5,000 years of resilience, wisdom, and glory.
-          </p>
-          <div className="mt-8 animate-bounce">
-            <Anchor size={32} className="mx-auto text-orange-500 opacity-80" />
-          </div>
-        </div>
-      </div>
+      <HistoryHero />
       <div className="container mx-auto px-6 py-16 text-center max-w-4xl">
         <h2 className="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-6">
           The Chronicles of Bharat

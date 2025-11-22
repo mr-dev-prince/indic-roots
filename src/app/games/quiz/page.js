@@ -68,14 +68,11 @@ export default function QuizPage() {
             Select a state and test your knowledge. Let’s see how much you
             really know!
           </p>
-          <div className="flex justify-end items-center gap-16">
+          <div className="flex justify-end items-center gap-10">
             <StateSelector
               states={states}
               selectedState={selectedState}
-              onSelect={(stateName) => {
-                const fullStateObj = states.find((s) => s.state === stateName);
-                setSelectedState(fullStateObj);
-              }}
+              onSelect={(state) => setSelectedState(state)}
               layout="grid"
             />
             <div className="w-1/2">
@@ -105,6 +102,14 @@ export default function QuizPage() {
 
   // Step 3: Quiz finished
   if (currentQIndex >= questions.length) {
+    if (playerName) {
+      fetch("/api/games/quiz", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: playerName, score, state: selectedState }),
+      }).catch((err) => console.error("Failed to save score:", err));
+    }
+
     return (
       <Result
         score={score}

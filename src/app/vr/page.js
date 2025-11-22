@@ -1,7 +1,364 @@
-import React from "react";
+"use client";
 
-const VR = () => {
-  return <div className="h-screen bg-gray-600">VR</div>;
+import React, { useRef } from "react";
+import {
+  Glasses,
+  Play,
+  ChevronLeft,
+  ChevronRight,
+  Move3d,
+  Map,
+  Landmark,
+  Music,
+  Cast,
+  Maximize2,
+} from "lucide-react";
+import Image from "next/image";
+
+const VRLanding = () => {
+  // --- Mock Data for Categories ---
+  const categories = [
+    {
+      title: "Step Inside Monuments",
+      icon: <Landmark size={20} />,
+      items: [
+        {
+          id: 1,
+          title: "Taj Mahal 360°",
+          duration: "5:30",
+          views: "1.2M",
+          img: "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 2,
+          title: "Ajanta Caves Walk",
+          duration: "8:45",
+          views: "850k",
+          img: "https://images.unsplash.com/photo-1555893675-124846a04f6f?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 3,
+          title: "Hampi Ruins",
+          duration: "6:15",
+          views: "600k",
+          img: "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 4,
+          title: "Sun Temple Konark",
+          duration: "4:20",
+          views: "450k",
+          img: "https://images.unsplash.com/photo-1627894483216-2138af692e32?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 5,
+          title: "Mysore Palace",
+          duration: "7:10",
+          views: "900k",
+          img: "https://images.unsplash.com/photo-1590050752117-238cb0fb5689?q=80&w=600&auto=format&fit=crop",
+        },
+      ],
+    },
+    {
+      title: "Cultural Immersion",
+      icon: <Music size={20} />,
+      items: [
+        {
+          id: 6,
+          title: "Ganga Aarti Live",
+          duration: "12:00",
+          views: "2M",
+          img: "https://images.unsplash.com/photo-1561361058-c24cecef13b1?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 7,
+          title: "Kathakali Backstage",
+          duration: "9:30",
+          views: "300k",
+          img: "https://images.unsplash.com/photo-1628083594880-5412658ba8d6?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 8,
+          title: "Holi in Vrindavan",
+          duration: "3:45",
+          views: "5M",
+          img: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 9,
+          title: "Durga Puja Pandal",
+          duration: "6:50",
+          views: "1.1M",
+          img: "https://images.unsplash.com/photo-1570108328531-5650ce0f9e5d?q=80&w=600&auto=format&fit=crop",
+        },
+      ],
+    },
+    {
+      title: "Nature & Spirituality",
+      icon: <Map size={20} />,
+      items: [
+        {
+          id: 10,
+          title: "Valley of Flowers",
+          duration: "10:15",
+          views: "750k",
+          img: "https://images.unsplash.com/photo-1566837458045-03fb00703b24?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 11,
+          title: "Rishikesh Yoga",
+          duration: "15:00",
+          views: "1.5M",
+          img: "https://images.unsplash.com/photo-1599447292180-45fd84092ef0?q=80&w=600&auto=format&fit=crop",
+        },
+        {
+          id: 12,
+          title: "Kerala Backwaters",
+          duration: "8:20",
+          views: "2.1M",
+          img: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=600&auto=format&fit=crop",
+        },
+      ],
+    },
+  ];
+
+  // Scroll handler for sliders
+  const scrollRefs = useRef([]);
+  const scroll = (index, direction) => {
+    if (scrollRefs.current[index]) {
+      const { current } = scrollRefs.current[index];
+      const scrollAmount = 300; // Adjust based on card width
+      current.scrollBy({
+        left: direction === "left" ? -scrollAmount : scrollAmount,
+        behavior: "smooth",
+      });
+    }
+  };
+
+  return (
+    <div className="font-sans bg-slate-950 min-h-screen text-white">
+      {/* ==================================================================
+          1. HERO SECTION (Full Screen Height, Cyan/Teal Theme)
+         ================================================================== */}
+      <section className="relative min-h-screen flex items-center overflow-hidden pt-20">
+        {/* Background Blobs */}
+        <div className="absolute top-0 right-0 w-2/3 h-full bg-cyan-600/10 blur-[120px] rounded-l-full pointer-events-none"></div>
+        <div className="absolute bottom-0 left-0 w-1/2 h-1/2 bg-emerald-600/10 blur-[100px] rounded-tr-full pointer-events-none"></div>
+
+        <div className="container mx-auto px-6 md:px-12 relative z-10">
+          <div className="flex flex-col lg:flex-row items-center gap-16">
+            {/* --- Left Content: Text & CTA --- */}
+            <div className="lg:w-1/2 space-y-8 text-center lg:text-left animate-in slide-in-from-left duration-700">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-cyan-800 text-cyan-400 text-sm font-semibold uppercase tracking-wider shadow-[0_0_15px_rgba(34,211,238,0.2)]">
+                <Glasses size={18} className="animate-pulse" />
+                <span>Immersive Reality</span>
+              </div>
+
+              <h1 className="text-3xl md:text-6xl font-serif font-bold text-white leading-tight">
+                Travel India <br />
+                <span className="text-transparent bg-clip-text bg-linear-to-r from-cyan-400 via-emerald-400 to-cyan-400">
+                  From Your Room
+                </span>
+              </h1>
+
+              <p className="text-lg text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
+                Put on your headset and step into the sanctum of ancient
+                temples, fly over the Himalayas, or walk the bustling streets of
+                Varanasi. No ticket required.
+              </p>
+
+              <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <button className="px-8 py-4 bg-linear-to-r from-cyan-600 to-emerald-600 hover:from-cyan-500 hover:to-emerald-500 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg shadow-cyan-900/50 flex items-center gap-3 hover:-translate-y-1">
+                  <Move3d size={20} /> Enter VR Mode
+                </button>
+                <button className="px-8 py-4 bg-transparent border border-slate-600 hover:border-cyan-500 text-slate-400 hover:text-cyan-400 text-lg font-medium rounded-full transition-all duration-300 flex items-center gap-2">
+                  Watch Demo
+                </button>
+              </div>
+
+              {/* Compatibility Icons */}
+              <div className="pt-8 flex items-center justify-center lg:justify-start gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+                <div className="text-xs flex flex-col items-center gap-1">
+                  <Cast size={24} />
+                  <span>Cast</span>
+                </div>
+                <div className="w-px h-8 bg-slate-700"></div>
+                <div className="text-xs flex flex-col items-center gap-1">
+                  <Glasses size={24} />
+                  <span>Cardboard</span>
+                </div>
+                <div className="w-px h-8 bg-slate-700"></div>
+                <div className="text-xs flex flex-col items-center gap-1">
+                  <Maximize2 size={24} />
+                  <span>360° Web</span>
+                </div>
+              </div>
+            </div>
+
+            {/* --- Right Content: VR Mockup Card --- */}
+            <div className="lg:w-1/2 w-full flex justify-center lg:justify-end perspective-1000 animate-in slide-in-from-right duration-700 delay-200">
+              <div className="relative w-full max-w-md group">
+                {/* Glow Effect behind card */}
+                <div className="absolute -inset-1 bg-linear-to-r from-cyan-500 to-emerald-500 rounded-3xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+
+                <div className="relative bg-slate-900 border border-slate-700 rounded-3xl overflow-hidden shadow-2xl transform transition-transform hover:scale-[1.01] duration-500">
+                  {/* Mock VR Viewport */}
+                  <div className="relative h-64 w-full overflow-hidden">
+                    <Image
+                      height={600}
+                      width={600}
+                      src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=800&auto=format&fit=crop"
+                      alt="VR View"
+                      className="w-full h-full object-cover opacity-80"
+                    />
+                    {/* Overlay Grid lines for "VR" effect */}
+                    <div className="absolute inset-0 bg-[linear-gradient(rgba(6,182,212,0.1)_1px,transparent_1px),linear-gradient(90deg,rgba(6,182,212,0.1)_1px,transparent_1px)] bg-position-[40px_40px] pointer-events-none"></div>
+                    <div className="absolute inset-0 bg-linear-to-t from-slate-900 via-transparent to-transparent"></div>
+
+                    {/* Center Play Button */}
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="w-16 h-16 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white cursor-pointer hover:scale-110 transition-transform">
+                        <Move3d size={32} />
+                      </div>
+                    </div>
+
+                    {/* VR UI Elements */}
+                    <div className="absolute top-4 left-4 px-3 py-1 bg-black/60 rounded-md text-xs font-mono text-cyan-400 border border-cyan-500/30">
+                      LIVE 360°
+                    </div>
+                    <div className="absolute top-4 right-4 flex gap-1">
+                      <div className="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                      <span className="text-xs text-white font-mono">REC</span>
+                    </div>
+                  </div>
+
+                  {/* Card Body */}
+                  <div className="p-6 bg-slate-900">
+                    <div className="flex justify-between items-end mb-2">
+                      <div>
+                        <h3 className="text-white font-bold text-xl">
+                          The Golden Temple
+                        </h3>
+                        <p className="text-cyan-400 text-sm">
+                          Amritsar, Punjab
+                        </p>
+                      </div>
+                      <div className="text-slate-400 text-xs">
+                        4K • Spatial Audio
+                      </div>
+                    </div>
+
+                    {/* Progress Bar */}
+                    <div className="w-full h-1 bg-slate-800 rounded-full mt-4 overflow-hidden">
+                      <div className="w-1/3 h-full bg-linear-to-r from-cyan-500 to-emerald-500"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ==================================================================
+          2. CONTENT SECTION (Vertical List of Carousels)
+         ================================================================== */}
+      <section className="py-20 bg-slate-950 relative z-10">
+        <div className="container mx-auto px-6 md:px-12 space-y-16">
+          {categories.map((category, catIndex) => (
+            <div
+              key={catIndex}
+              className="space-y-6 animate-in fade-in slide-in-from-bottom-4 duration-1000"
+              style={{ animationDelay: `${catIndex * 200}ms` }}
+            >
+              {/* Category Header */}
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="p-2 bg-cyan-900/30 rounded-lg text-cyan-400">
+                    {category.icon}
+                  </div>
+                  <h2 className="text-2xl font-serif font-bold text-white">
+                    {category.title}
+                  </h2>
+                </div>
+
+                {/* Navigation Controls */}
+                <div className="flex gap-2">
+                  <button
+                    onClick={() => scroll(catIndex, "left")}
+                    className="p-2 rounded-full bg-slate-800 text-slate-300 hover:bg-cyan-600 hover:text-white transition-colors"
+                  >
+                    <ChevronLeft size={20} />
+                  </button>
+                  <button
+                    onClick={() => scroll(catIndex, "right")}
+                    className="p-2 rounded-full bg-slate-800 text-slate-300 hover:bg-cyan-600 hover:text-white transition-colors"
+                  >
+                    <ChevronRight size={20} />
+                  </button>
+                </div>
+              </div>
+
+              {/* Horizontal Slider */}
+              <div
+                ref={(el) => (scrollRefs.current[catIndex] = el)}
+                className="flex gap-6 overflow-x-auto pb-8 no-scrollbar scroll-smooth snap-x snap-mandatory"
+                style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+              >
+                {category.items.map((item) => (
+                  <div
+                    key={item.id}
+                    className="shrink-0 w-72 md:w-80 snap-start bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-cyan-500/50 transition-all duration-300 group cursor-pointer"
+                  >
+                    {/* Thumbnail */}
+                    <div className="relative h-48 overflow-hidden">
+                      <Image
+                        height={600}
+                        width={600}
+                        src={item.img}
+                        alt={item.title}
+                        className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                      />
+                      <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+
+                      {/* Center Icon */}
+                      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <div className="w-12 h-12 bg-cyan-600/90 rounded-full flex items-center justify-center text-white shadow-lg transform scale-50 group-hover:scale-100 transition-transform">
+                          <Play
+                            size={20}
+                            fill="currentColor"
+                            className="ml-1"
+                          />
+                        </div>
+                      </div>
+
+                      {/* Duration Badge */}
+                      <div className="absolute bottom-2 right-2 px-2 py-1 bg-black/70 rounded text-xs font-medium text-white">
+                        {item.duration}
+                      </div>
+                    </div>
+
+                    {/* Content */}
+                    <div className="p-5">
+                      <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-cyan-400 transition-colors line-clamp-1">
+                        {item.title}
+                      </h3>
+                      <div className="flex items-center justify-between text-sm text-slate-400">
+                        <span>{item.views} views</span>
+                        <span className="flex items-center gap-1 text-emerald-400 text-xs border border-emerald-500/30 px-2 py-0.5 rounded-full">
+                          Free
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
 };
 
-export default VR;
+export default VRLanding;

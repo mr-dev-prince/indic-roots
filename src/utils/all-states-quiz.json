@@ -1081,8 +1081,8 @@
       {
         "id": 3,
         "question": "Which traditional dish is famous in Jharkhand?",
-        "options": ["Thekua", "Puran Poli", "Dosa", "Khichdi"],
-        "answer": "Thekua"
+        "options": ["Dal-Chawal", "Dhuska", "Litti-chokha", "Khichdi"],
+        "answer": "Dhuska"
       },
       {
         "id": 4,
@@ -1167,8 +1167,8 @@
       {
         "id": 14,
         "question": "Which city in Jharkhand is known for its cultural importance?",
-        "options": ["Jamshedpur", "Kochi", "Indore", "Pune"],
-        "answer": "Jamshedpur"
+        "options": ["Jamshedpur", "Deoghar", "Indore", "Pune"],
+        "answer": "Deoghar"
       },
       {
         "id": 15,
