@@ -24,8 +24,6 @@ export default function QuizPage() {
       return;
     }
 
-    // Handle last question here
-    console.log(playerName, "posting");
 
     if (playerName) {
       try {
