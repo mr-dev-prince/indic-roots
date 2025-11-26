@@ -1,4 +1,4 @@
-import HistoryLanding from "@/app/history/HistoryHero.jsx/HistoryLanding";
+import HistoryLanding from "@/app/history/components/HistoryLanding";
 import React from "react";
 
 const History = () => {

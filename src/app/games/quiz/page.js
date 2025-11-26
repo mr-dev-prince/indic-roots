@@ -5,7 +5,6 @@ import QuestionSection from "./components/QuestionCard";
 import StateSelector from "./components/StateSelector";
 import Result from "./components/Result";
 import PlayerForm from "./components/PlayerForm";
-import Leaderboard from "./components/Leaderboard";
 import Indianstate from "@/assets/Indian-state.jpg";
 import Image from "next/image";
 import QuizLandingHero from "@/app/games/quiz/components/QuizLanding";
@@ -32,7 +31,7 @@ export default function QuizPage() {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             name: playerName,
-            score, // correct final score
+            score, 
             state: selectedState.state,
           }),
         });
@@ -42,20 +41,16 @@ export default function QuizPage() {
       }
     }
 
-    // Move to result screen
     setCurrentQIndex((prev) => prev + 1);
   };
 
   const questions = selectedState?.questions || [];
 
   const handleAnswer = (isCorrect) => {
-    if (isCorrect) setScore((prev) => prev + 1); // use functional update
-    // do NOT advance currentQIndex here
+    if (isCorrect) setScore((prev) => prev + 1); 
   };
 
-  // TODO: add slider to simulate steps -> instead of conditional component rendering
 
-  // Step 1: State selection
   if (!selectedState) {
     return (
       <div>
@@ -68,11 +63,14 @@ export default function QuizPage() {
             Select a state and test your knowledge. Let’s see how much you
             really know!
           </p>
-          <div className="flex justify-end items-center gap-10">
+          <div className="flex justify-end items-center gap-16">
             <StateSelector
               states={states}
               selectedState={selectedState}
-              onSelect={(state) => setSelectedState(state)}
+              onSelect={(stateName) => {
+                const fullStateObj = states.find((s) => s.state === stateName);
+                setSelectedState(fullStateObj);
+              }}
               layout="grid"
             />
             <div className="w-1/2">
@@ -90,7 +88,6 @@ export default function QuizPage() {
     );
   }
 
-  // Step 2: Player name input
   if (selectedState && !playerName) {
     return (
       <PlayerForm
@@ -100,16 +97,7 @@ export default function QuizPage() {
     );
   }
 
-  // Step 3: Quiz finished
   if (currentQIndex >= questions.length) {
-    if (playerName) {
-      fetch("/api/games/quiz", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: playerName, score, state: selectedState }),
-      }).catch((err) => console.error("Failed to save score:", err));
-    }
-
     return (
       <Result
         score={score}
