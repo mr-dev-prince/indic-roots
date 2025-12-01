@@ -1,4 +1,5 @@
 "use client";
+export const dynamic = "force-dynamic";
 
 import React from "react";
 import { Image, Lock } from "lucide-react";
@@ -39,12 +40,14 @@ const GalleryLanding = () => {
                   <SignInButton className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300" />
                 </SignedOut>
                 <SignedIn>
-                  <Link
-                    className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300"
-                    href={`/gallery/${user.id}`}
-                  >
-                    Go to Gallery
-                  </Link>
+                  {user && (
+                    <Link
+                      href={`/gallery/${user.id}`}
+                      className="px-8 py-4 ..."
+                    >
+                      Go to Gallery
+                    </Link>
+                  )}
                 </SignedIn>
                 <button className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300">
                   View Sample Gallery
