@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight, MapPin, ArrowRight } from "lucide-react";
 import Image from "next/image";
-import { slides } from "@/constants/StatesData";
+import { slides } from "../constants/StatesData";
 
 const HomeSlider = () => {
   const [current, setCurrent] = useState(0);

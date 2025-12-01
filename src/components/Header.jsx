@@ -1,11 +1,13 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Menu, X, Search, Globe } from "lucide-react";
+import { Menu, X, Globe } from "lucide-react";
 import Link from "next/link";
-import icon from "@/assets/india-icon.svg";
+import icon from "../assets/india-icon.svg";
 import Image from "next/image";
+import { SignedIn, SignedOut, SignUpButton, UserButton } from "@clerk/nextjs";
 import { navLinks } from "@/constants/Navbar";
+import DesktopNav from "./DesktopNav";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -19,14 +21,6 @@ const Header = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
-  const navLinks = [
-    { name: "History", href: "/history" },
-    { name: "Culture", href: "/culture" },
-    { name: "Monuments", href: "/monuments" },
-    { name: "VR", href: "/vr" },
-    { name: "Games", href: "/games" },
-  ];
 
   return (
     <header
@@ -52,71 +46,16 @@ const Header = () => {
             Indic Roots
           </span>
         </Link>
-        <nav className="hidden md:flex items-center space-x-8 relative">
-          {navLinks.map((link) =>
-            link.type === "dropdown" ? (
-              <div
-                key={link.name}
-                className="relative"
-                onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-              >
-                <button
-                  className={`text-sm font-medium uppercase tracking-wider hover:text-orange-500 transition-colors flex items-center gap-1 ${
-                    isScrolled ? "text-gray-600" : "text-gray-200"
-                  }`}
-                >
-                  {link.name}
-                </button>
-
-                <div
-                  className={`absolute left-0 mt-3 bg-white shadow-lg rounded-lg py-3 px-4 transition-all duration-200 ${
-                    isDropdownOpen
-                      ? "opacity-100 translate-y-0"
-                      : "opacity-0 -translate-y-2 pointer-events-none"
-                  }`}
-                >
-                  {link.children.map((child) => (
-                    <Link
-                      key={child.name}
-                      href={child.href}
-                      className="block text-gray-700 py-1 text-sm hover:text-orange-600 whitespace-nowrap"
-                    >
-                      {child.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ) : (
-              <Link
-                key={link.name}
-                href={link.href}
-                className={`text-sm font-medium uppercase tracking-wider hover:text-orange-500 transition-colors ${
-                  isScrolled ? "text-gray-600" : "text-gray-200"
-                }`}
-              >
-                {link.name}
-              </Link>
-            )
-          )}
-        </nav>
+        <DesktopNav isScrolled={isScrolled} navLinks={navLinks} />
         <div className="hidden md:flex items-center space-x-4">
-          <button
-            className={`p-2 rounded-full hover:bg-orange-100 hover:text-orange-600 transition ${
-              isScrolled ? "text-gray-600" : "text-white hover:text-orange-600"
-            }`}
-          >
-            <Search size={20} />
-          </button>
-          <button
-            className={`flex items-center gap-1 px-4 py-2 rounded-full font-semibold text-sm transition-transform hover:scale-105 ${
-              isScrolled
-                ? "bg-orange-600 text-white"
-                : "bg-white text-orange-600"
-            }`}
-          >
-            <Globe size={16} />
-            <span>EN</span>
-          </button>
+          <SignedIn>
+            <div className="flex justify-center items-center border-2 border-orange-600 rounded-full p-1">
+              <UserButton />
+            </div>
+          </SignedIn>
+          <SignedOut className="fixed">
+            <SignUpButton />
+          </SignedOut>
         </div>
         <div className="md:hidden">
           <button

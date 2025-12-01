@@ -5,19 +5,16 @@ import {
   Landmark,
   MapPin,
   Calendar,
-  Info,
   ArrowRight,
   Compass,
   Camera,
   ChevronRight,
-  Building2,
 } from "lucide-react";
 import Image from "next/image";
 
 const MonumentsLanding = () => {
   const [activeState, setActiveState] = useState("Delhi");
 
-  // --- Data: Famous Monuments (Section 2) ---
   const famousFacts = [
     {
       id: 1,
@@ -31,14 +28,14 @@ const MonumentsLanding = () => {
       name: "Kailasa Temple",
       location: "Maharashtra",
       fact: "The largest monolithic structure in the world, carved vertically top-down from a single rock. No stones were added; only removed.",
-      img: "https://images.unsplash.com/photo-1626114105073-28967810c873?q=80&w=600&auto=format&fit=crop",
+      img: "https://images.unsplash.com/photo-1609151745346-c624e507baa2?w=900&auto=format&fit=crop",
     },
     {
       id: 3,
       name: "Hawa Mahal",
       location: "Rajasthan",
       fact: "Built with 953 small windows (Jharokhas) to allow royal ladies to observe street festivals without being seen, while keeping the palace cool.",
-      img: "https://images.unsplash.com/photo-1610189012906-47e601b84394?q=80&w=600&auto=format&fit=crop",
+      img: "https://images.unsplash.com/photo-1695395550316-8995ae9d35ff?w=900&auto=format&fit=crop",
     },
     {
       id: 4,
@@ -49,7 +46,6 @@ const MonumentsLanding = () => {
     },
   ];
 
-  // --- Data: State Monuments (Section 3) ---
   const stateMonuments = {
     Delhi: [
       {
@@ -242,10 +238,6 @@ const MonumentsLanding = () => {
           </div>
         </div>
       </section>
-
-      {/* ==================================================================
-          2. FAMOUS MARVELS (Facts Grid)
-         ================================================================== */}
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6 md:px-12">
           <div className="text-center mb-16">
@@ -256,7 +248,6 @@ const MonumentsLanding = () => {
               Did You Know?
             </h3>
           </div>
-
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {famousFacts.map((item) => (
               <div
