@@ -30,6 +30,22 @@ const nextConfig = {
         protocol: "https",
         hostname: "dicebear.com",
       },
+      {
+        protocol: "https",
+        hostname: "encrypted-tbn3.gstatic.com",
+      },
+      {
+        protocol: "https",
+        hostname: "imgstaticcontent.lbb.in",
+      },
+      {
+        protocol: "https",
+        hostname: "clothsvilla.com",
+      },
+      {
+        protocol: "https",
+        hostname: "www.kidsgen.com",
+      },
     ],
   },
 };
