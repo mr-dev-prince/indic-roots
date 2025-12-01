@@ -17,8 +17,6 @@ const UserSpace = () => {
 
   const { isSignedIn, user, isLoaded } = useUser();
 
-  console.log("isLoaded--> ", isLoaded);
-
   const userMemories = [
     {
       id: 1,
