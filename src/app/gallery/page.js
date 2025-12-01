@@ -1,10 +1,13 @@
 "use client";
 
-import React, { useState } from "react";
-import { Image, Lock, LogIn } from "lucide-react";
+import React from "react";
+import { Image, Lock } from "lucide-react";
+import { SignedIn, SignedOut, SignInButton, useUser } from "@clerk/nextjs";
 import Link from "next/link";
 
 const GalleryLanding = () => {
+  const { user } = useUser();
+
   return (
     <div className="font-sans bg-slate-50 min-h-screen">
       <section className="relative min-h-screen bg-slate-950 flex items-center overflow-hidden pt-20">
@@ -32,17 +35,21 @@ const GalleryLanding = () => {
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                <Link
-                  href={`/gallery/abc`}
-                  className="px-8 py-4 bg-indigo-600 hover:bg-indigo-700 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg shadow-indigo-900/50 flex items-center gap-3 hover:-translate-y-1 border border-indigo-500"
-                >
-                  <LogIn size={20} /> Login / Sign Up
-                </Link>
+                <SignedOut>
+                  <SignInButton className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300" />
+                </SignedOut>
+                <SignedIn>
+                  <Link
+                    className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300"
+                    href={`/gallery/${user.id}`}
+                  >
+                    Go to Gallery
+                  </Link>
+                </SignedIn>
                 <button className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300">
                   View Sample Gallery
                 </button>
               </div>
-
               <div className="pt-8 flex items-center justify-center lg:justify-start gap-4 text-xs text-slate-500 font-mono">
                 <span>🔒 End-to-End Encrypted</span>
                 <span>•</span>

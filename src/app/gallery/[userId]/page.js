@@ -10,9 +10,14 @@ import {
   Camera,
   PenTool,
 } from "lucide-react";
+import { useUser } from "@clerk/nextjs";
 
 const UserSpace = () => {
   const [activeFilter, setActiveFilter] = useState("All");
+
+  const { isSignedIn, user, isLoaded } = useUser();
+
+  console.log("isLoaded--> ", isLoaded);
 
   const userMemories = [
     {
@@ -72,6 +77,14 @@ const UserSpace = () => {
             m.type.toLowerCase() === activeFilter.toLowerCase().slice(0, -1)
         );
 
+  if (!isLoaded) {
+    return null;
+  }
+
+  if (!isSignedIn) {
+    return;
+  }
+
   return (
     <div>
       <section className="min-h-screen bg-linear-180 from-sky-600 pt-24 pb-20">
@@ -79,12 +92,14 @@ const UserSpace = () => {
           <div className="flex bg-[#CA3500] flex-col md:flex-row justify-between items-end mb-12 gap-6 p-4 rounded-xl text-white">
             <div>
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-white">
-                Prince&apos;s Gallery
+                {user?.fullName}
               </h2>
               <p className="mt-2">
                 Welcome back,{" "}
-                <span className="text-indigo-600 font-semibold">Explorer</span>.
-                You have 12 new memories.
+                <span className="text-indigo-600 font-semibold">
+                  {user?.firstName}
+                </span>
+                . You have 12 new memories.
               </p>
             </div>
 

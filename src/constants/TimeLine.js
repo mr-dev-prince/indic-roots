@@ -18,7 +18,7 @@ export const timelineEvents = [
       "One of the world's three early civilizations. Known for advanced urban planning, baked brick houses, elaborate drainage systems, water supply systems, and clusters of large non-residential buildings.",
     icon: <Landmark size={24} />,
     image:
-      "https://images.unsplash.com/photo-1615838458967-2529c1d25556?q=80&w=600&auto=format&fit=crop", // Mohenjo-daro/Ruins vibe
+      "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=900&auto=format&fit=crop",
   },
   {
     year: "1500 BCE - 500 BCE",
@@ -28,7 +28,7 @@ export const timelineEvents = [
       "The period when the Vedas were composed. This era laid the foundations of Hindu philosophy, social structure, and Sanskrit literature. The epics Ramayana and Mahabharata took shape.",
     icon: <BookOpen size={24} />,
     image:
-      "https://images.unsplash.com/photo-1570165301856-618f1a76c3c2?q=80&w=600&auto=format&fit=crop", // Ancient text/Scripture vibe
+      "https://images.unsplash.com/photo-1522442676585-c751dab71864?w=900&auto=format&fit=crop",
   },
   {
     year: "321 BCE - 185 BCE",
@@ -38,7 +38,7 @@ export const timelineEvents = [
       "Founded by Chandragupta Maurya with Chanakya's aid. Under Emperor Ashoka, the empire reached its zenith, spreading Buddhism and peace (Dhamma) across Asia after the Kalinga War.",
     icon: <Crown size={24} />,
     image:
-      "https://images.unsplash.com/photo-1560100160-6a487aa5f479?q=80&w=600&auto=format&fit=crop", // Ashoka Pillar/Stupa
+      "https://images.unsplash.com/photo-1760795300857-49102c116ae3?w=900&auto=format&fit=crop",
   },
   {
     year: "319 CE - 543 CE",
@@ -48,7 +48,7 @@ export const timelineEvents = [
       "A period of immense progress in science, mathematics, astronomy, and arts. Aryabhatta invented Zero, and Kalidasa wrote his masterpieces. The temple architecture styles began to evolve.",
     icon: <Feather size={24} />,
     image:
-      "https://images.unsplash.com/photo-1626114105073-28967810c873?q=80&w=600&auto=format&fit=crop", // Ancient Coin/Art
+      "https://images.unsplash.com/photo-1663888674098-38c8d5bcca28?w=900&auto=format&fit=crop", // Ancient Coin/Art
   },
   {
     year: "1526 CE - 1857 CE",
@@ -68,6 +68,6 @@ export const timelineEvents = [
       "From the Revolt of 1857 to the non-violent movements led by Mahatma Gandhi. A time of great struggle, sacrifice, and the eventual birth of the world's largest democracy.",
     icon: <Flag size={24} />,
     image:
-      "https://images.unsplash.com/photo-1566743822591-891c3f0e9228?q=80&w=600&auto=format&fit=crop", // Colonial India/Gateway of India
+      "https://images.unsplash.com/photo-1580581096469-8afb38d3dbd5?w=900&auto=format&fit=crop", // Colonial India/Gateway of India
   },
 ];

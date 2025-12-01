@@ -1,5 +1,5 @@
 import React from "react";
-import { facts } from "@/constants/HeritageFacts";
+import { facts } from "../constants/HeritageFacts";
 
 const HeritageFacts = () => {
   return (
