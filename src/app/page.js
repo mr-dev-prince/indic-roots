@@ -1,6 +1,6 @@
-import AIHeritageGuide from "@/components/AIHeritageGuide";
-import HeritageFacts from "@/components/HeritageFacts";
-import HomeSlider from "@/components/HomeSlider";
+import AIHeritageGuide from "../components/AIHeritageGuide";
+import HeritageFacts from "../components/HeritageFacts";
+import HomeSlider from "../components/HomeSlider";
 
 export default function Home() {
   return (
