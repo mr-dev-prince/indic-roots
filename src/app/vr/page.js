@@ -89,7 +89,7 @@ const VRLanding = () => {
           title: "Durga Puja Pandal",
           duration: "6:50",
           views: "1.1M",
-          img: "https://images.unsplash.com/photo-1570108328531-5650ce0f9e5d?q=80&w=600&auto=format&fit=crop",
+          img: "https://images.unsplash.com/photo-1616074385287-67f6fb9e9eb8?w=900&auto=format&fit=crop",
         },
       ],
     },

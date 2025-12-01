@@ -1,7 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: false,
-
   images: {
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
@@ -45,6 +44,7 @@ const nextConfig = {
       {
         protocol: "https",
         hostname: "www.kidsgen.com",
+        hostname: "images.pexels.com",
       },
     ],
   },
