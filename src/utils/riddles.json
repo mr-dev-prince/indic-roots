@@ -1,0 +1,127 @@
+{
+  "monuments": [
+    {
+      "id": 1,
+      "riddle": "I stand by the Yamuna, a promise carved in white. Love gave me life and moonlight makes me glow. What am I?",
+      "answer": "Taj Mahal",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg",
+      "hints": [
+        "Built by a Mughal emperor",
+        "Made of white marble",
+        "Symbol of eternal love"
+      ]
+    },
+    {
+      "id": 2,
+      "riddle": "I rise high in Delhi’s sky, built brick by brick centuries ago. What am I?",
+      "answer": "Qutub Minar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Qutb_Minar_in_2014.jpg",
+      "hints": [
+        "UNESCO World Heritage Site",
+        "Started by Qutb-ud-din Aibak",
+        "Tallest brick minaret in the world"
+      ]
+    },
+    {
+      "id": 3,
+      "riddle": "My red walls have seen empires rise and fall. India’s independence echoes from my ramparts. What am I?",
+      "answer": "Red Fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Red_Fort_in_Delhi_03-2016_img3.jpg",
+      "hints": [
+        "Located in Old Delhi",
+        "Built by Shah Jahan",
+        "Named for its sandstone walls"
+      ]
+    },
+    {
+      "id": 4,
+      "riddle": "Across the desert sands I rise, A fortress touching open skies. Rajput courage in every wall—I show India never fears a fall. Which golden fort am I?",
+      "answer": "Jaisalmer Fort",
+      "image": "https://cdn.shopify.com/s/files/1/0806/3439/files/jaisalmer_fort_large.bmp?8733316565460957787",
+      "hints": [
+        "Golden-hued fort in Rajasthan near the Thar desert",
+        "Famous for yellow sandstone that glows at sunset"
+      ]
+    },
+    {
+      "id": 5,
+      "riddle": "A canyon deep, a river flows, Nature’s pride the people chose. Walls and temples built with might—India’s engineers shaped this site. Which natural + historical site am I?",
+      "answer": "Gandhikota (Canyon + Fort)",
+      "image": "https://webtravelindia.com/wp-content/uploads/2025/04/Gandikota-feature.png",
+      "hints": [
+        "Called the “Grand Canyon of India”",
+        "Fort structures, temples, and the Pennar river complete the view"
+      ]
+    }
+  ],
+  "festivals": [
+    {
+      "id": 1,
+      "riddle": "Lamps of hope in every home, Goodness wins wherever they roam. Shadows fade, the night turns bright—India shines in pure delight. Which festival am I?",
+      "answer": "Diwali",
+      "image": "https://www.kidsgen.com/events/diwali/images/rama-return-ayodhya-diwali-history.webp",
+      "hints": [
+        "We light diyas everywhere",
+        "Marks the return of Lord Rama after 14 years"
+      ]
+    },
+    {
+      "id": 2,
+      "riddle": "I come to show that victory stays, When truth walks in honest ways. Green fields wave in humble cheer—India welcomes a bright new year. Which festival am I?",
+      "answer": "Pongal",
+      "image": "https://cdn.shopify.com/s/files/1/0630/4628/7536/files/image1_d41154ec-29a6-49bb-8a35-f7c3cc08c959.png?v=1736624711",
+      "hints": [
+        "Famous in Tamil Nadu as a Harvest Festival",
+        "Celebrated with Kolam, sugarcane, and bull-taming traditions"
+      ]
+    },
+    {
+      "id": 3,
+      "riddle": "A sacred thread tied with care, Love between siblings everywhere. India smiles as bonds grow strong—A promise kept lifelong. Which festival am I?",
+      "answer": "Raksha-Bandhan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Rakhi_1.JPG/960px-Rakhi_1.JPG",
+      "hints": [
+        "A festival of love where sisters tie a thread on their brothers"
+      ]
+    },
+    {
+      "id": 4,
+      "riddle": "Flags rise high in morning air, Voices echo everywhere. Courage of people fills the sky—India salutes the brave who die. Which national festival am I?",
+      "answer": "Independence Day",
+      "image": "https://risingkashmir.blr1.digitaloceanspaces.com/wp-content/uploads/2024/08/Image-View-1-1-860x598.png",
+      "hints": ["15 August, marks the end of Colonial Rule"]
+    },
+    {
+      "id": 5,
+      "riddle": "I bring nine days of song and grace, Women dance with shining face. Shakti’s power fills the land—India prays with glowing hand. Which festival am I?",
+      "answer": "Navratri",
+      "image": "https://www.poojn.in/wp-content/uploads/2025/02/Navratri-Significance-Colors-and-Durga-Puja-Traditions.jpeg.jpg",
+      "hints": [
+        "Celebrated with Dandiya",
+        "Dedicated to the Nine forms of Goddess Durga"
+      ]
+    }
+  ],
+  "dance": [
+    {
+      "id": 1,
+      "riddle": "I tell old stories with eyes that speak, My hands carve verses, my feet click and seek. Temples once watched my dancers glow—Grace in every strike and bow.",
+      "answer": "Bharatnatyam",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Murugashankari_Leo.jpg/500px-Murugashankari_Leo.jpg",
+      "hints": [
+        "Tamil Nadu's Classical Stage",
+        "Emphasis on Abhinaya (expression) or Angular Torso"
+      ]
+    },
+    {
+      "id": 2,
+      "riddle": "Born in a village, a dancer-priest’s art, A Brahmin boy’s village stage gave start. Costume light, natya and drama blend—Words and music in a scholar’s trend.",
+      "answer": "Kuchipudi",
+      "image": "https://cdn.vectorstock.com/i/1000v/79/98/woman-performing-kuchipudi-dance-traditional-folk-vector-40977998.avif",
+      "hints": [
+        "From Andhra / Krishna district",
+        "Famous for dance-drama and sometimes balancing a pot/plate"
+      ]
+    }
+  ]
+}

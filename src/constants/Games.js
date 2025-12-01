@@ -14,7 +14,7 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1532375810709-75b1da00537c?q=80&w=600&auto=format&fit=crop", // Generic quiz/thoughtful image
     cta: "Start Quiz",
-    link:"/games/guess-state"
+    link:"/games/quiz"
   },
   {
     id: 2,
@@ -59,6 +59,6 @@ export const games = [
     image:
       "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?q=80&w=600&auto=format&fit=crop", // Old paper/scrolls
     cta: "Begin Journey",
-    link:"/games/quiz"
+    link:"/games/riddles"
   },
 ];
