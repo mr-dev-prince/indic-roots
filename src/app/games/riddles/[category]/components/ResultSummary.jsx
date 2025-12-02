@@ -27,24 +27,24 @@ const ResultSummary = ({ score, restart }) => {
   };
 
   return (
-    <div className="min-h-screen bg-gray-900 flex items-center justify-center px-6">
-      <div className="bg-white max-w-md w-full rounded-2xl shadow-2xl p-8 text-center">
-        <h1 className="text-3xl font-bold text-gray-800 mb-4">
+    <div className="min-h-screen bg-linear-to-br from-gray-800 via-black to-gray-800 flex items-center justify-center px-6">
+      <div className="bg-gray-800/90 backdrop-blur-xl max-w-md w-full rounded-2xl shadow-xl p-8 text-center border border-gray-700">
+        <h1 className="text-3xl font-bold text-white mb-4">
           Game Completed
         </h1>
 
-        <div className="bg-green-100 text-green-700 rounded-xl py-6 text-4xl font-bold mb-6">
+        <div className="bg-green-600/20 text-green-300 rounded-xl py-6 text-4xl font-bold mb-6 border border-green-500/30 shadow-inner">
           {score}/250
         </div>
 
-        <p className="text-gray-700 mb-4">
+        <p className="text-gray-300 mb-4">
           Great attempt. Save your score on the leaderboard.
         </p>
 
         <input
           type="text"
           placeholder="Enter your name"
-          className="w-full border border-gray-300 rounded-lg px-4 py-3 mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full bg-black/30 text-gray-100 border border-gray-600 rounded-lg px-4 py-3 mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400"
           value={name}
           onChange={(e) => setName(e.target.value)}
           disabled={saving || saved}
@@ -59,14 +59,14 @@ const ResultSummary = ({ score, restart }) => {
             {saving ? "Saving..." : "Save Score"}
           </button>
         ) : (
-          <p className="text-green-600 font-semibold mb-4">
+          <p className="text-green-400 font-semibold mb-4">
             Score saved successfully
           </p>
         )}
 
         <button
           onClick={restart}
-          className="mt-4 w-full border border-gray-500 text-gray-800 py-3 rounded-lg hover:bg-gray-200 transition-all"
+          className="mt-4 w-full border border-gray-500 text-gray-200 py-3 rounded-lg hover:bg-gray-700 transition-all"
         >
           Play Again
         </button>
