@@ -47,6 +47,108 @@ const MonumentsLanding = () => {
     },
   ];
 
+  const stateMonuments = {
+    Delhi: [
+      {
+        name: "Red Fort",
+        year: "1648 AD",
+        history:
+          "The main residence of the Mughal Emperors. Constructed by Shah Jahan using red sandstone.",
+        img: "https://images.unsplash.com/photo-1585506942812-e72b29cef752?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Qutub Minar",
+        year: "1193 AD",
+        history:
+          "The tallest brick minaret in the world. Built by Qutb-ud-din Aibak to celebrate Muslim dominance in Delhi.",
+        img: "https://images.unsplash.com/photo-1555662847-476472569c3e?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Humayun's Tomb",
+        year: "1572 AD",
+        history:
+          "The first garden-tomb in India. It inspired the construction of the Taj Mahal.",
+        img: "https://images.unsplash.com/photo-1566552881560-0be862a7c445?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "India Gate",
+        year: "1931 AD",
+        history:
+          "A war memorial dedicated to 70,000 soldiers of the British Indian Army who died in WWI.",
+        img: "https://images.unsplash.com/photo-1587474262715-9aa03234e568?q=80&w=600&auto=format&fit=crop",
+      },
+    ],
+    Karnataka: [
+      {
+        name: "Hampi (Virupaksha)",
+        year: "7th Century",
+        history:
+          "The capital of the Vijayanagara Empire. A sprawling complex of ruins, temples, and boulders.",
+        img: "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Mysore Palace",
+        year: "1912 AD",
+        history:
+          "The official residence of the Wadiyar dynasty. Known for its Indo-Saracenic style.",
+        img: "https://images.unsplash.com/photo-1590050752117-238cb0fb5689?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Gol Gumbaz",
+        year: "1656 AD",
+        history:
+          "The mausoleum of King Mohammed Adil Shah. Famous for its whispering gallery.",
+        img: "https://images.unsplash.com/photo-1629217349966-337642502d53?q=80&w=600&auto=format&fit=crop",
+      },
+    ],
+    "Uttar Pradesh": [
+      {
+        name: "Taj Mahal",
+        year: "1632 AD",
+        history:
+          "An ivory-white marble mausoleum. A symbol of eternal love built by Shah Jahan.",
+        img: "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Fatehpur Sikri",
+        year: "1571 AD",
+        history:
+          "The short-lived capital of the Mughal Empire, built by Emperor Akbar.",
+        img: "https://images.unsplash.com/photo-1600670011467-e8e4e086f6a7?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Bara Imambara",
+        year: "1784 AD",
+        history:
+          "A large complex in Lucknow, famous for its gravity-defying central hall and Bhulbhulaiya (maze).",
+        img: "https://images.unsplash.com/photo-1586863390262-863940565f02?q=80&w=600&auto=format&fit=crop",
+      },
+    ],
+    "Madhya Pradesh": [
+      {
+        name: "Khajuraho Temples",
+        year: "950 AD",
+        history:
+          "Famous for their nagara-style architectural symbolism and erotic sculptures.",
+        img: "https://images.unsplash.com/photo-1605213493515-442a18c8717d?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Sanchi Stupa",
+        year: "3rd Century BCE",
+        history:
+          "One of the oldest stone structures in India, commissioned by Emperor Ashoka.",
+        img: "https://images.unsplash.com/photo-1560100160-6a487aa5f479?q=80&w=600&auto=format&fit=crop",
+      },
+      {
+        name: "Gwalior Fort",
+        year: "10th Century",
+        history:
+          "Described as 'the pearl amongst fortresses in India' by Babur.",
+        img: "https://images.unsplash.com/photo-1625208617675-42da749900df?q=80&w=600&auto=format&fit=crop",
+      },
+    ],
+  };
+
   return (
     <div className="font-sans bg-stone-50 min-h-screen text-gray-800">
       {/* ==================================================================
