@@ -11,6 +11,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import Image from "next/image";
+import { stateMonuments } from "@/constants/StateMonuments";
 
 const MonumentsLanding = () => {
   const [activeState, setActiveState] = useState("Delhi");
@@ -345,27 +346,41 @@ const MonumentsLanding = () => {
                     className="bg-white p-4 md:p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col md:flex-row gap-6 border border-stone-100 group animate-in fade-in slide-in-from-bottom-4"
                     style={{ animationDelay: `${idx * 100}ms` }}
                   >
-                    {/* Image */}
-                    <div className="w-full md:w-48 h-48 md:h-40 rounded-xl overflow-hidden shrink-0 relative">
-                      <Image
-                        height={600}
-                        width={600}
-                        src={monument.img}
-                        alt={monument.name}
-                        className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
-                      />
+                    {/* Image + Built in year */}
+                    <div className="flex flex-col items-start w-full md:w-48 shrink-0">
+                      <div className="w-full h-48 md:h-40 rounded-xl overflow-hidden">
+                        <Image
+                          height={600}
+                          width={600}
+                          src={monument.img}
+                          alt={monument.name}
+                          className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        />
+                      </div>
+                      <div className="mt-4 flex items-center gap-2 text-amber-600 font-bold uppercase text-xs tracking-wider">
+                        <Calendar size={12} /> Built in {monument.year}
+                      </div>
                     </div>
 
                     {/* Content */}
                     <div className="flex-1 flex flex-col justify-center">
-                      <div className="flex items-center gap-2 text-amber-600 text-xs font-bold uppercase tracking-wider mb-2">
-                        <Calendar size={12} /> Built in {monument.year}
-                      </div>
                       <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-amber-700 transition-colors">
                         {monument.name}
                       </h3>
-                      <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                      <p className="text-gray-600 text-sm leading-relaxed mb-2">
                         {monument.history}
+                      </p>
+
+                      {/* Travel Details */}
+                      <p className="text-gray-600 text-sm leading-relaxed mb-1">
+                        <b>Nearest Airport:</b> {monument.nearest_airport}
+                      </p>
+                      <p className="text-gray-600 text-sm leading-relaxed mb-1">
+                        <b>Nearest Railway Station:</b>{" "}
+                        {monument.nearest_railway_station}
+                      </p>
+                      <p className="text-gray-600 text-sm leading-relaxed mb-2">
+                        <b>How to reach:</b> {monument.how_to_reach}
                       </p>
 
                       <button className="self-start text-sm font-semibold text-stone-900 hover:text-amber-600 flex items-center gap-1 transition-colors border-b-2 border-transparent hover:border-amber-600 pb-0.5">

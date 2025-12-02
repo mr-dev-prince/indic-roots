@@ -16,7 +16,7 @@ import Image from "next/image";
 import { stateCulture } from "@/constants/Culture";
 
 const CultureLanding = () => {
-  const [activeState, setActiveState] = useState("Rajasthan");
+  const [activeState, setActiveState] = useState("Andhra Pradesh");
 
   const currentData = stateCulture[activeState];
 
@@ -155,7 +155,7 @@ const CultureLanding = () => {
               <h3 className="text-3xl font-serif font-bold text-gray-900 mb-8">
                 Explore by Region
               </h3>
-              <div className="space-y-2">
+              <div className="space-y-2 h-96 overflow-y-auto pr-2">
                 {Object.keys(stateCulture).map((state) => (
                   <button
                     key={state}

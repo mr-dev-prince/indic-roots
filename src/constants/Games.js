@@ -16,21 +16,21 @@ export const games = [
     cta: "Start Quiz",
     link:"/games/quiz"
   },
-  {
-    id: 2,
-    title: "Monument Constructor",
-    category: "Puzzle",
-    difficulty: "Hard",
-    players: "8k+ Players",
-    description:
-      "Piece together the architectural marvels of India. Rebuild the Taj Mahal, Hampi Chariot, and Konark Wheel.",
-    icon: <Puzzle size={32} />,
-    color: "bg-orange-100 text-orange-600",
-    image:
-      "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop", // Taj Mahal
-    cta: "Solve Puzzle",
-    link:"/games/quiz"
-  },
+  // {
+  //   id: 2,
+  //   title: "Monument Constructor",
+  //   category: "Puzzle",
+  //   difficulty: "Hard",
+  //   players: "8k+ Players",
+  //   description:
+  //     "Piece together the architectural marvels of India. Rebuild the Taj Mahal, Hampi Chariot, and Konark Wheel.",
+  //   icon: <Puzzle size={32} />,
+  //   color: "bg-orange-100 text-orange-600",
+  //   image:
+  //     "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop", // Taj Mahal
+  //   cta: "Solve Puzzle",
+  //   link:"/games/quiz"
+  // },
   {
     id: 3,
     title: "Raga & Rhythm",
