@@ -10,10 +10,12 @@ import {
   History,
   Palette,
   RefreshCw,
-  X,
 } from "lucide-react";
+import { parseTextToHTML } from "@/utils/commonUtils";
 
 const AIChatPage = () => {
+  const sessionId = "demo-session-001";
+
   const [messages, setMessages] = useState([
     {
       id: 1,
@@ -21,10 +23,9 @@ const AIChatPage = () => {
       text: "Namaste! 🙏 I am your Virasat AI companion. I can tell you about India's ancient history, vibrant culture, or guide you through majestic monuments. What would you like to explore today?",
     },
   ]);
+
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);
-  const messagesEndRef = useRef(null);
-
   const chatContainerRef = useRef(null);
 
   const scrollToBottom = () => {
@@ -38,41 +39,83 @@ const AIChatPage = () => {
 
   useEffect(() => {
     scrollToBottom();
-  }, [messages]);
+  }, [messages, isTyping]);
+
+  const streamAIResponse = async (userMessage) => {
+    try {
+      setIsTyping(true);
+
+      const res = await fetch("/api/ai", {
+        method: "POST",
+        body: JSON.stringify({ sessionId, content: userMessage }),
+        headers: { "Content-Type": "application/json" },
+      });
+
+      if (!res.body) {
+        throw new Error("ReadableStream not supported");
+      }
+
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+
+      let partial = "";
+
+      while (true) {
+        const { value, done } = await reader.read();
+        if (done) break;
+
+        const chunk = decoder.decode(value);
+        partial += chunk;
+
+        setMessages((prev) => {
+          const lastMsg = prev[prev.length - 1];
+
+          if (lastMsg?.type === "bot-temp") {
+            return [...prev.slice(0, -1), { ...lastMsg, text: partial }];
+          }
+
+          return [
+            ...prev,
+            {
+              id: Date.now(),
+              type: "bot-temp",
+              text: partial,
+            },
+          ];
+        });
+      }
+
+      setMessages((prev) => {
+        const updated = [...prev];
+        updated[updated.length - 1].type = "bot";
+        return updated;
+      });
+    } catch (err) {
+      console.error("Streaming error:", err);
+      setMessages((prev) => [
+        ...prev,
+        {
+          id: Date.now(),
+          type: "bot",
+          text: "⚠️ There was a problem fetching the response.",
+        },
+      ]);
+    } finally {
+      setIsTyping(false);
+    }
+  };
 
   const handleSend = (e) => {
     e.preventDefault();
     if (!input.trim()) return;
 
-    // 1. Add User Message
-    const userMsg = { id: "ababad", type: "user", text: input };
-    setMessages((prev) => [...prev, userMsg]);
+    const text = input.trim();
+
+    setMessages((prev) => [...prev, { id: Date.now(), type: "user", text }]);
+
     setInput("");
-    setIsTyping(true);
 
-    // 2. Simulate AI Delay & Response
-    setTimeout(() => {
-      const botResponse = {
-        id: Date.now() + 1,
-        type: "bot",
-        text: generateMockResponse(input),
-      };
-      setMessages((prev) => [...prev, botResponse]);
-      setIsTyping(false);
-    }, 1500);
-  };
-
-  const generateMockResponse = (query) => {
-    const lowerQ = query.toLowerCase();
-    if (lowerQ.includes("taj mahal"))
-      return "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra. It was commissioned in 1632 by the Mughal emperor Shah Jahan to house the tomb of his favourite wife, Mumtaz Mahal.";
-    if (lowerQ.includes("yoga"))
-      return "Yoga originated in ancient India over 5,000 years ago. The word 'Yoga' comes from the Sanskrit word 'Yuj', meaning to join or unite, symbolizing the union of body and consciousness.";
-    if (lowerQ.includes("kerala"))
-      return "Kerala, known as 'God's Own Country', is famous for its backwaters, Ayurvedic treatments, and spices. It has a rich tradition of performing arts like Kathakali and Mohiniyattam.";
-    if (lowerQ.includes("food") || lowerQ.includes("cuisine"))
-      return "Indian cuisine is as diverse as its culture! From the rich gravies of the North to the fermented rice dishes of the South, every region has unique spices. Did you know India is the 'Spice Bowl of the World'?";
-    return "That is a fascinating topic! India's heritage is vast. Could you be more specific? I can tell you about specific monuments, festivals, art forms, or historical periods.";
+    streamAIResponse(text);
   };
 
   const suggestions = [
@@ -81,13 +124,13 @@ const AIChatPage = () => {
     { icon: <MapPin size={16} />, text: "Best time to visit Ladakh" },
     { icon: <Sparkles size={16} />, text: "Significance of Diwali" },
   ];
-  // TODO: Break into components - make it work better
+
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 font-sans flex flex-col pt-20">
+    <div className="min-h-screen bg-gray-950 text-gray-100 flex flex-col pt-20">
       <header className="bg-gray-900/50 backdrop-blur-md border-b border-gray-800 px-6 py-4 sticky top-0 z-20">
         <div className="container mx-auto max-w-4xl flex items-center justify-between">
           <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-full bg-linear-to-br from-orange-500 to-orange-700 flex items-center justify-center shadow-lg shadow-orange-900/20">
+            <div className="w-10 h-10 rounded-full bg-linear-to-br from-orange-500 to-orange-700 flex items-center justify-center shadow-lg">
               <Bot size={24} className="text-white" />
             </div>
             <div>
@@ -110,8 +153,7 @@ const AIChatPage = () => {
                 },
               ])
             }
-            className="p-2 hover:bg-gray-800 rounded-full text-gray-400 hover:text-white transition-colors"
-            title="Clear Chat"
+            className="p-2 hover:bg-gray-800 rounded-full text-gray-400 hover:text-white"
           >
             <RefreshCw size={20} />
           </button>
@@ -130,28 +172,29 @@ const AIChatPage = () => {
               } animate-in fade-in slide-in-from-bottom-2 duration-300`}
             >
               <div
-                className={`flex gap-3 max-w-[85%] md:max-w-[75%] ${
+                className={`flex gap-3 max-w-[85%] ${
                   msg.type === "user" ? "flex-row-reverse" : "flex-row"
                 }`}
               >
                 <div
-                  className={`w-8 h-8 rounded-full shrink-0 flex items-center justify-center mt-1 ${
+                  className={`w-8 h-8 rounded-full flex items-center justify-center ${
                     msg.type === "user"
                       ? "bg-gray-700 text-gray-300"
-                      : "bg-linear-to-br from-orange-500 to-orange-700 text-white shadow-md"
+                      : "bg-linear-to-br from-orange-500 to-orange-700 text-white"
                   }`}
                 >
                   {msg.type === "user" ? <User size={16} /> : <Bot size={16} />}
                 </div>
                 <div
-                  className={`p-4 rounded-2xl text-sm md:text-base leading-relaxed shadow-sm ${
+                  className={`p-4 rounded-2xl text-sm leading-relaxed shadow-sm whitespace-pre-wrap ${
                     msg.type === "user"
                       ? "bg-orange-600 text-white rounded-tr-none"
                       : "bg-gray-800 border border-gray-700 text-gray-100 rounded-tl-none"
                   }`}
-                >
-                  {msg.text}
-                </div>
+                  dangerouslySetInnerHTML={{
+                    __html: parseTextToHTML(msg.text),
+                  }}
+                ></div>
               </div>
             </div>
           ))}
@@ -169,41 +212,37 @@ const AIChatPage = () => {
               </div>
             </div>
           )}
-          <div ref={messagesEndRef} />
         </div>
       </main>
       <footer className="sticky bottom-0 bg-gray-900/80 backdrop-blur-lg border-t border-gray-800 px-4 py-4">
         <div className="container mx-auto max-w-4xl">
           {messages.length < 3 && (
-            <div className="flex gap-2 overflow-x-auto pb-4 no-scrollbar mb-2">
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-2">
               {suggestions.map((s, i) => (
                 <button
                   key={i}
                   onClick={() => setInput(s.text)}
-                  className="flex items-center gap-2 px-4 py-2 bg-gray-800 hover:bg-gray-700 border border-gray-700 rounded-full text-xs md:text-sm text-gray-300 hover:text-white whitespace-nowrap transition-all"
+                  className="flex items-center gap-2 px-4 py-2 bg-gray-800 border border-gray-700 rounded-full text-sm"
                 >
                   {s.icon} {s.text}
                 </button>
               ))}
             </div>
           )}
-          <form
-            onSubmit={handleSend}
-            className="relative flex items-center gap-2"
-          >
+          <form onSubmit={handleSend} className="relative flex items-center">
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask about monuments, history, or culture..."
-              className="w-full bg-gray-950 text-white placeholder-gray-500 border border-gray-700 rounded-full pl-6 pr-14 py-4 focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all shadow-inner"
+              className="w-full bg-gray-950 text-white border border-gray-700 rounded-full pl-6 pr-14 py-4"
             />
             <button
               type="submit"
               disabled={!input.trim()}
-              className="absolute right-2 p-2 bg-orange-600 hover:bg-orange-500 text-white rounded-full disabled:opacity-50 disabled:hover:bg-orange-600 transition-colors shadow-lg"
+              className="absolute right-2 p-2 bg-orange-600 hover:bg-orange-500 text-white rounded-full disabled:opacity-50"
             >
-              <Send size={20} className={input.trim() ? "ml-0.5" : ""} />
+              <Send size={20} />
             </button>
           </form>
 
