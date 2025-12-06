@@ -32,7 +32,7 @@ export const products = [
     category: "Art",
     price: "₹4,200",
     rating: 4.7,
-    img: "https://images.unsplash.com/photo-1582560475093-451c02085e51?q=80&w=600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1745195734388-db01e755ebb6?w=900&auto=format&fit=crop",
     tag: "Original",
   },
   {
@@ -50,7 +50,7 @@ export const products = [
     category: "Wellness",
     price: "₹450",
     rating: 4.6,
-    img: "https://images.unsplash.com/photo-1611094625244-a95782c9f50e?q=80&w=600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1541795083-1b160cf4f3d7?w=900&auto=format&fit=crop",
     tag: "Aromatic",
   },
   {
@@ -68,7 +68,7 @@ export const products = [
     category: "Textiles",
     price: "₹15,000",
     rating: 4.9,
-    img: "https://images.unsplash.com/photo-1610189012906-47e601b84394?q=80&w=600&auto=format&fit=crop",
+    img: "https://images.unsplash.com/photo-1641699862936-be9f49b1c38d?w=900&auto=format&fit=crop",
     tag: "Banarasi",
   },
 ];
