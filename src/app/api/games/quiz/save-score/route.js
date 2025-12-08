@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { connectDb } from "@/app/db/connectDb";
-import Leaderboard from "@/app/model/Leaderboard";
+import { Leaderboard } from "@/app/model/Leaderboard";
+
 
 export const POST = async (request) => {
   try {

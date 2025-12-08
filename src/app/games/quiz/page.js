@@ -26,7 +26,7 @@ export default function QuizPage() {
 
     if (playerName) {
       try {
-        await fetch("/api/games/quiz", {
+        await fetch("/api/games/quiz/save-score", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({

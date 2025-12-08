@@ -1,15 +1,23 @@
 "use client";
 import { Award, User } from "lucide-react";
-import React from "react";
+import React, { useEffect, useState } from "react";
 
 const LeaderBoard = () => {
-  const leaderboardData = [
-    { name: "Aryan Mishra", score: 500, title: "Veda Explorer" },
-    { name: "Isha Verma", score: 470, title: "Ancient Scholar" },
-    { name: "Kabir Khan", score: 450, title: "Script Decoder" },
-    { name: "Riya Das", score: 420, title: "Riddle Master" },
-    { name: "Aditi Rao", score: 400, title: "Knowledge Seeker" },
-  ];
+  const [leaderboardData, setLeaderboardData] = useState([]);
+
+  useEffect(() => {
+    const fetchLeaderboard = async () => {
+      try {
+        const response = await fetch("/api/games/riddles/fetch-leaderboard");
+        const data = await response.json();
+        setLeaderboardData(data.leaderboard);
+      } catch (error) {
+        console.error("Error fetching leaderboard:", error);
+      }
+    };
+
+    fetchLeaderboard();
+  }, []);
 
   return (
     <section className=" py-28 bg-gray-900 w-full flex flex-col items-center pt-24 text-gray-900">

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import {
   Glasses,
   Play,
@@ -16,6 +16,8 @@ import {
 import Image from "next/image";
 
 const VRLanding = () => {
+  const [active3D, setActive3D] = useState(null);
+  const [activeVR, setActiveVR] = useState(null);
   // --- Mock Data for Categories ---
   const categories = [
     {
@@ -27,35 +29,50 @@ const VRLanding = () => {
           title: "Taj Mahal 360°",
           duration: "5:30",
           views: "1.2M",
-          img: "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop",
+          img: "https://images.unsplash.com/photo-1564507592333-c60657eea523?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGFqJTIwbWFoYWx8ZW58MHx8MHx8fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+          sketchfab:
+            "https://sketchfab.com/models/7b43e635cbfb47719d5a124302b78579/embed",
+          url: "https://www.youtube.com/embed/8HV1JVgqPM0?si=4drhsqYkeuI8Lqs3",
         },
         {
           id: 2,
           title: "Ajanta Caves Walk",
           duration: "8:45",
           views: "850k",
-          img: "https://images.unsplash.com/photo-1555893675-124846a04f6f?q=80&w=600&auto=format&fit=crop",
+          img: "https://images.unsplash.com/photo-1620558601903-9f2441730121?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWphbnRhJTIwY2F2ZXN8ZW58MHx8MHx8fDA%3D&ixlib=rb-4.1.0&q=60&w=3000",
+          sketchfab:
+            "https://sketchfab.com/models/0e0aa7dd247d4d818c9ecb1e7be3bcc6/embed",
+          url: "https://www.youtube.com/embed/wQXJyuYEJ2k?si=FEfY6Ug3mkx5rVw7",
         },
         {
           id: 3,
           title: "Hampi Ruins",
           duration: "6:15",
           views: "600k",
-          img: "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?q=80&w=600&auto=format&fit=crop",
+          img: "https://indiaholidaymall.com/images/blog/Exploring-the-Enchanting-Ruins-of-Hampi.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/dfaf413f0ce845a3b798b0bb4079962a/embed",
+          url: "https://www.youtube.com/embed/ODVOtV0TnL4?si=EtLX6qV8NDP_P59C",
         },
         {
           id: 4,
           title: "Sun Temple Konark",
           duration: "4:20",
           views: "450k",
-          img: "https://images.unsplash.com/photo-1627894483216-2138af692e32?q=80&w=600&auto=format&fit=crop",
+          img: "https://cdn1.tripoto.com/media/filter/nl/img/2380291/Image/1698312984_konark_sun_temple_13e71cbb6e.jpg.webp",
+          sketchfab:
+            "https://sketchfab.com/models/0cb5cd137b414bd3a721123d1d9a622d/embed",
+          url: "https://www.youtube.com/embed/OZTYRGotrsk?si=8bqsyHtPzdYQRc3q",
         },
         {
           id: 5,
           title: "Mysore Palace",
           duration: "7:10",
           views: "900k",
-          img: "https://images.unsplash.com/photo-1590050752117-238cb0fb5689?q=80&w=600&auto=format&fit=crop",
+          img: "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mysore_Palace_Morning.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/0439ee6964c94a10bf9767088469bb94/embed",
+          url: "https://www.youtube.com/embed/4BPHj3k76C4?si=R583_Ys7G9sMCel4",
         },
       ],
     },
@@ -65,31 +82,34 @@ const VRLanding = () => {
       items: [
         {
           id: 6,
-          title: "Ganga Aarti Live",
-          duration: "12:00",
-          views: "2M",
-          img: "https://images.unsplash.com/photo-1561361058-c24cecef13b1?q=80&w=600&auto=format&fit=crop",
+          title: "Theyyam Ritual Performance",
+          duration: "11:20",
+          views: "1.8M",
+          img: "https://www.keralatourism.org/images/festivals/description/20190221052802_350_1.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/bde3ad1aef2a420298f60ce880e46b37/embed",
+          url: "https://www.youtube.com/embed/lCYKRwz0WA8?si=3Lx6Vb5zQ8d4U0uA",
         },
         {
           id: 7,
           title: "Kathakali Backstage",
           duration: "9:30",
           views: "300k",
-          img: "https://images.unsplash.com/photo-1628083594880-5412658ba8d6?q=80&w=600&auto=format&fit=crop",
+          img: "https://mediaim.expedia.com/localexpert/213788/532e75b6-04d7-4b01-9a0c-0a41fcd3094c.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/97c98ccf81bf46c9b1424f1dea88bfd5/embed",
+          url: "https://www.youtube.com/embed/gjvJIffzzrs?si=oumTbVfVnHhs08tr",
         },
+
         {
           id: 8,
-          title: "Holi in Vrindavan",
-          duration: "3:45",
-          views: "5M",
-          img: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=600&auto=format&fit=crop",
-        },
-        {
-          id: 9,
           title: "Durga Puja Pandal",
           duration: "6:50",
           views: "1.1M",
-          img: "https://images.unsplash.com/photo-1616074385287-67f6fb9e9eb8?w=900&auto=format&fit=crop",
+          img: "https://mapacademy.io/wp-content/uploads/2025/04/Hero-Image-1m.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/a901a68921f04420bc811a80f0c73b4d/embed",
+          url: "https://www.youtube.com/embed/y_tvmIwzJwk?si=LdstdVa6Unz-BkZZ",
         },
       ],
     },
@@ -98,25 +118,34 @@ const VRLanding = () => {
       icon: <Map size={20} />,
       items: [
         {
-          id: 10,
+          id: 9,
           title: "Valley of Flowers",
           duration: "10:15",
           views: "750k",
-          img: "https://images.unsplash.com/photo-1566837458045-03fb00703b24?q=80&w=600&auto=format&fit=crop",
+          img: "https://upload.wikimedia.org/wikipedia/commons/2/21/%28A%29_Valley_of_flowers%2C_Garhwal_Uttarakhand_India.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/f681c065c46d46598718d963524c5d83/embed",
+          url: "https://www.youtube.com/embed/_Ilg8akuTws?si=jc1dWhlvvNPAgOPW",
         },
         {
-          id: 11,
+          id: 10,
           title: "Rishikesh Yoga",
           duration: "15:00",
           views: "1.5M",
-          img: "https://images.unsplash.com/photo-1599447292180-45fd84092ef0?q=80&w=600&auto=format&fit=crop",
+          img: "https://campinginrishikesh.in/wp-content/uploads/2017/02/200-hours-hatha-yoga-teacher-trainin-india.jpg",
+          sketchfab:
+            "https://sketchfab.com/models/c764eec29f54472e8b4dacafd0d52bf2/embed",
+          url: "https://www.youtube.com/embed/WtsVV5c46Ow?si=WAPBXowNOAeilX45",
         },
         {
-          id: 12,
+          id: 11,
           title: "Kerala Backwaters",
           duration: "8:20",
           views: "2.1M",
-          img: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=600&auto=format&fit=crop",
+          img: "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a2VyYWxhJTIwYmFja3dhdGVyc3xlbnwwfHwwfHx8MA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000",
+          sketchfab:
+            "https://sketchfab.com/models/1a0602b03cf6464eb4ffcb864f4f9dbf/embed",
+          url: "https://www.youtube.com/embed/z-NyfX_1epQ?si=wzKhzYKBTFoibVmx",
         },
       ],
     },
@@ -302,13 +331,12 @@ const VRLanding = () => {
               {/* Horizontal Slider */}
               <div
                 ref={(el) => (scrollRefs.current[catIndex] = el)}
-                className="flex gap-6 overflow-x-auto pb-8 no-scrollbar scroll-smooth snap-x snap-mandatory"
-                style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
+                className="flex gap-6 overflow-x-auto pb-8 no-scrollbar scroll-smooth"
               >
                 {category.items.map((item) => (
                   <div
                     key={item.id}
-                    className="shrink-0 w-72 md:w-80 snap-start bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 hover:border-cyan-500/50 transition-all duration-300 group cursor-pointer"
+                    className="shrink-0 w-72 md:w-80 snap-start bg-slate-900 rounded-2xl overflow-hidden border border-slate-800"
                   >
                     {/* Thumbnail */}
                     <div className="relative h-48 overflow-hidden">
@@ -317,38 +345,48 @@ const VRLanding = () => {
                         width={600}
                         src={item.img}
                         alt={item.title}
-                        className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                        className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
-
-                      {/* Center Icon */}
-                      <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                        <div className="w-12 h-12 bg-cyan-600/90 rounded-full flex items-center justify-center text-white shadow-lg transform scale-50 group-hover:scale-100 transition-transform">
-                          <Play
-                            size={20}
-                            fill="currentColor"
-                            className="ml-1"
-                          />
-                        </div>
-                      </div>
-
-                      {/* Duration Badge */}
-                      <div className="absolute bottom-2 right-2 px-2 py-1 bg-black/70 rounded text-xs font-medium text-white">
-                        {item.duration}
-                      </div>
                     </div>
 
                     {/* Content */}
                     <div className="p-5">
-                      <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-cyan-400 transition-colors line-clamp-1">
-                        {item.title}
-                      </h3>
+                      <h3 className="text-lg font-semibold">{item.title}</h3>
                       <div className="flex items-center justify-between text-sm text-slate-400">
                         <span>{item.views} views</span>
-                        <span className="flex items-center gap-1 text-emerald-400 text-xs border border-emerald-500/30 px-2 py-0.5 rounded-full">
-                          Free
-                        </span>
+                        <div className="flex items-center gap-2">
+                          <button
+                            className="flex items-center gap-1 text-emerald-400 text-xs border border-emerald-500/30 px-2 py-1 rounded-full"
+                            onClick={() =>
+                              setActive3D(active3D === item.id ? null : item.id)
+                            }
+                          >
+                            3D view
+                          </button>
+                          <button
+                            onClick={() =>
+                              setActiveVR(activeVR === item.id ? null : item.id)
+                            }
+                            className="flex items-center gap-1 text-emerald-400 text-xs border border-emerald-500/30 px-2 py-1 rounded-full"
+                          >
+                            VR
+                          </button>
+                        </div>
                       </div>
+
+                      {/* Conditional Sketchfab Embed */}
+                      {/* {active3D === item.id && item.sketchfab && (
+                        <div className="mt-4 w-full aspect-video">
+                          <iframe
+                            title={item.title}
+                            frameBorder="0"
+                            allowFullScreen
+                            allow="autoplay; fullscreen; xr-spatial-tracking"
+                            src={item.sketchfab}
+                            className="w-full h-full rounded-lg"
+                          ></iframe>
+                        </div>
+                      )} */}
                     </div>
                   </div>
                 ))}
@@ -357,6 +395,53 @@ const VRLanding = () => {
           ))}
         </div>
       </section>
+      {active3D && (
+        <div className="fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+          <div className="relative w-11/12 md:w-3/4 lg:w-3/4 bg-slate-900 rounded-xl overflow-hidden">
+            <button
+              onClick={() => setActive3D(null)}
+              className="absolute top-3 right-3 text-white text-xl font-bold z-10"
+            >
+              ×
+            </button>
+            <iframe
+              title="3D Model"
+              src={
+                categories
+                  .flatMap((cat) => cat.items)
+                  .find((i) => i.id === active3D)?.sketchfab
+              }
+              frameBorder="0"
+              allowFullScreen
+              allow="autoplay; fullscreen; xr-spatial-tracking"
+              className="w-full h-[80vh]"
+            ></iframe>
+          </div>
+        </div>
+      )}
+      {activeVR && (
+        <div className="fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+          <div className="relative w-11/12 md:w-3/4 lg:w-3/4 bg-slate-900 rounded-xl overflow-hidden">
+            <button
+              onClick={() => setActiveVR(null)}
+              className="absolute top-3 right-3 text-white text-xl font-bold z-10"
+            >
+              ×
+            </button>
+            <iframe
+              title="VR Video"
+              src={
+                categories
+                  .flatMap((cat) => cat.items)
+                  .find((i) => i.id === activeVR)?.url
+              }
+              frameBorder="0"
+              allowFullScreen
+              className="w-full h-[80vh]"
+            ></iframe>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

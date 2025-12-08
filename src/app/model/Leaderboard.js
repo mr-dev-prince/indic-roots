@@ -9,5 +9,6 @@ const LeaderboardSchema = new Schema(
   { timestamps: true }
 );
 
-export default mongoose.models.Leaderboard ||
+export const Leaderboard =
+  mongoose.models.Leaderboard ||
   mongoose.model("Leaderboard", LeaderboardSchema);
