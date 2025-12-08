@@ -4,48 +4,89 @@ export const stateMonuments = {
       name: "Red Fort",
       year: "1648 AD",
       history:
-        "The main residence of the Mughal Emperors. Constructed by Shah Jahan using red sandstone.",
+        "The Red Fort was the main residence of the Mughal emperors for nearly 200 years. Built by Emperor Shah Jahan using red sandstone, it symbolized Mughal power and architectural brilliance. It became the ceremonial and political center of the Mughal Empire.",
+      architectural_style: "Mughal architecture",
+      materials_used: "Red sandstone, marble inlays",
+      built_by: "Shah Jahan",
+      entry_fee: "₹35 (Indians), ₹500 (Foreigners)",
+      best_time_to_visit: "October to March (pleasant weather)",
+      opening_hours: "9:30 AM – 4:30 PM (Closed on Mondays)",
+      unesco_status: "UNESCO World Heritage Site (2007)",
       img: "https://images.unsplash.com/photo-1585506942812-e72b29cef752?q=80&w=600&auto=format&fit=crop",
-      nearest_airport: "Indira Gandhi International Airport",
+      nearest_airport: "Indira Gandhi International Airport (IGI)",
       nearest_railway_station: "Old Delhi Railway Station",
+      nearest_metro: "Lal Qila Metro Station (Violet Line)",
       how_to_reach:
-        "Nearest metro: Lal Qila (Violet Line); walking distance from station exit.",
+        "Take the Violet Line to Lal Qila Metro Station. Exit Gate 4 and walk 5 minutes toward Chandni Chowk.",
+      travel_tips:
+        "Carry a valid ID proof. Avoid peak afternoon sun during summers. Photography allowed but tripods require permission.",
+      map_coordinates: "28.6562,77.2410",
     },
     {
       name: "Qutub Minar",
       year: "1193 AD",
       history:
-        "The tallest brick minaret in the world. Built by Qutb-ud-din Aibak to celebrate Muslim dominance in Delhi.",
+        "Qutub Minar is the tallest brick minaret in the world and a symbol of the early Delhi Sultanate. It was started by Qutb-ud-din Aibak and later completed by his successors. The tower commemorates the beginning of Muslim rule in India.",
+      architectural_style: "Indo-Islamic architecture",
+      height: "73 meters",
+      built_by: "Qutb-ud-din Aibak",
+      entry_fee: "₹40 (Indians), ₹600 (Foreigners)",
+      best_time_to_visit: "Morning or late afternoon",
+      opening_hours: "7:00 AM – 5:00 PM",
+      unesco_status: "UNESCO World Heritage Site (1993)",
       img: "https://images.unsplash.com/photo-1555662847-476472569c3e?q=80&w=600&auto=format&fit=crop",
-      nearest_airport: "Indira Gandhi International Airport",
+      nearest_airport: "Indira Gandhi International Airport (IGI)",
       nearest_railway_station: "New Delhi Railway Station",
+      nearest_metro: "Qutub Minar Metro Station (Yellow Line)",
       how_to_reach:
-        "Nearest metro: Qutub Minar Station (Yellow Line); autos available.",
+        "Take the Yellow Line metro to Qutub Minar Station. Walk around 10 minutes or take an auto-rickshaw.",
+      travel_tips:
+        "Wear comfortable shoes as the complex requires walking. Evening lighting makes photography better.",
+      map_coordinates: "28.5244,77.1855",
     },
     {
       name: "Humayun's Tomb",
       year: "1572 AD",
       history:
-        "The first garden-tomb in India. It inspired the construction of the Taj Mahal.",
+        "Humayun’s Tomb was built by Empress Bega Begum in memory of Emperor Humayun. It was the first grand garden tomb in India and later inspired the design of the Taj Mahal. It marks the beginning of Mughal garden architecture.",
+      architectural_style: "Persian-Mughal garden tomb style",
+      built_by: "Bega Begum",
+      entry_fee: "₹35 (Indians), ₹550 (Foreigners)",
+      best_time_to_visit: "Early morning or evening",
+      opening_hours: "6:00 AM – 6:00 PM",
+      unesco_status: "UNESCO World Heritage Site (1993)",
       img: "https://images.unsplash.com/photo-1566552881560-0be862a7c445?q=80&w=600&auto=format&fit=crop",
-      nearest_airport: "Indira Gandhi International Airport",
+      nearest_airport: "Indira Gandhi International Airport (IGI)",
       nearest_railway_station: "Nizamuddin Railway Station",
+      nearest_metro: "JLN Stadium Metro Station (Violet Line)",
       how_to_reach:
-        "Short auto ride from JLN Stadium Metro Station (Violet Line).",
+        "From JLN Stadium Metro, take an auto or e-rickshaw. Entry Gate is on Mathura Road side.",
+      travel_tips:
+        "Visit early morning for peaceful experience. Carry water, especially during summer.",
+      map_coordinates: "28.5933,77.2507",
     },
+
     {
       name: "India Gate",
       year: "1931 AD",
       history:
-        "A war memorial dedicated to 70,000 soldiers of the British Indian Army who died in WWI.",
+        "India Gate is a war memorial dedicated to 70,000 Indian soldiers who lost their lives during World War I and the Third Anglo-Afghan War. Designed by Sir Edwin Lutyens, it stands as a symbol of sacrifice and national pride.",
+      architectural_style: "Triumphal arch (Colonial-era architecture)",
+      designed_by: "Sir Edwin Lutyens",
+      entry_fee: "Free",
+      best_time_to_visit: "Evening (illuminated view)",
+      opening_hours: "Open 24 hours",
       img: "https://images.unsplash.com/photo-1587474262715-9aa03234e568?q=80&w=600&auto=format&fit=crop",
-      nearest_airport: "Indira Gandhi International Airport",
+      nearest_airport: "Indira Gandhi International Airport (IGI)",
       nearest_railway_station: "New Delhi Railway Station",
+      nearest_metro: "Central Secretariat Metro Station (Yellow/Violet Line)",
       how_to_reach:
-        "Easily reachable by bus or taxi from Central Secretariat Metro Station (Yellow Line).",
+        "From Central Secretariat Metro, walk straight towards Kartavya Path. It is well signposted.",
+      travel_tips:
+        "Best enjoyed in the evening with street food nearby. Avoid weekends if you dislike crowds.",
+      map_coordinates: "28.6129,77.2295",
     },
   ],
-
   Karnataka: [
     {
       id: 1,
