@@ -36,7 +36,7 @@ export default function DesktopNav({ navLinks = [], isScrolled = false }) {
   return (
     <nav
       ref={navRef}
-      className="hidden md:flex items-center space-x-8 relative"
+      className="hidden md:flex items-center space-x-4 relative"
     >
       {navLinks.map((link) =>
         link.type === "dropdown" ? (

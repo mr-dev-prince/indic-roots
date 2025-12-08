@@ -12,4 +12,6 @@ export const navLinks = [
   { name: "Games", href: "/games" },
   { name: "Gallery", href: "/gallery" },
   { name: "Marketplace", href: "/marketplace" },
+  { name: "Students", href: "/curriculum" },
+  { name: "Record Places", href: "/record-places" },
 ];

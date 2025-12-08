@@ -1,6 +1,6 @@
 import React from "react";
 import Image from "next/image";
-import { Scroll, Flag, Anchor } from "lucide-react";
+import { Flag } from "lucide-react";
 import { timelineEvents } from "@/constants/TimeLine";
 import HistoryHero from "./HistoryHero";
 
