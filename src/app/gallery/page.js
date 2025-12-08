@@ -49,9 +49,6 @@ const GalleryLanding = () => {
                     </Link>
                   )}
                 </SignedIn>
-                <button className="px-8 py-4 bg-transparent border border-slate-600 hover:border-indigo-500 text-slate-400 hover:text-indigo-400 text-lg font-medium rounded-full transition-all duration-300">
-                  View Sample Gallery
-                </button>
               </div>
               <div className="pt-8 flex items-center justify-center lg:justify-start gap-4 text-xs text-slate-500 font-mono">
                 <span>🔒 End-to-End Encrypted</span>
