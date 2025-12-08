@@ -268,9 +268,7 @@ const VRLanding = () => {
                         <h3 className="text-white font-bold text-xl">
                           The Taj Mahal
                         </h3>
-                        <p className="text-cyan-400 text-sm">
-                          Agra, UP
-                        </p>
+                        <p className="text-cyan-400 text-sm">Agra, UP</p>
                       </div>
                       <div className="text-slate-400 text-xs">
                         4K • Spatial Audio
