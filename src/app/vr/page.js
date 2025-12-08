@@ -237,10 +237,10 @@ const VRLanding = () => {
                     <div className="flex justify-between items-end mb-2">
                       <div>
                         <h3 className="text-white font-bold text-xl">
-                          The Golden Temple
+                          The Taj Mahal
                         </h3>
                         <p className="text-cyan-400 text-sm">
-                          Amritsar, Punjab
+                          Agra, UP
                         </p>
                       </div>
                       <div className="text-slate-400 text-xs">
