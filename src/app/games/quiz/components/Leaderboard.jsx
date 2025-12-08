@@ -3,18 +3,24 @@ import { useEffect, useState } from "react";
 
 export default function Leaderboard({ state }) {
   const [scores, setScores] = useState([]);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     if (!state) return;
 
     const fetchLeaderboard = async () => {
       try {
-        const res = await fetch(`/api/games/quiz?state=${state}`);
+        setLoading(true);
+        const res = await fetch(
+          `/api/games/quiz/fetch-leaderboard?state=${state}`
+        );
         const data = await res.json();
         console.log(data);
         setScores(data.leaderboard || []);
       } catch (err) {
         console.error("Failed to fetch leaderboard:", err);
+      } finally {
+        setLoading(false);
       }
     };
 

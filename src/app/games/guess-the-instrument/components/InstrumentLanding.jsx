@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import {
   Music,
   Headphones,
@@ -10,18 +10,32 @@ import {
 } from "lucide-react";
 
 const RagaRhythmLandingHero = ({ start }) => {
-  const leaderboardData = [
-    { name: "Aarav Sharma", score: 480, title: "Grand Maestro" },
-    { name: "Meera Nair", score: 450, title: "Maestro" },
-    { name: "Rahul Desai", score: 420, title: "Virtuoso" },
-    { name: "Sana Kapoor", score: 390, title: "Prodigy" },
-    { name: "Ali Rizvi", score: 360, title: "Rhythm Expert" },
-    { name: "Devika Rana", score: 350, title: "Tune Specialist" },
-    { name: "Kabir Joshi", score: 330, title: "Pitch Master" },
-    { name: "Simran Mehta", score: 310, title: "Melody Ace" },
-    { name: "Rohan Singh", score: 300, title: "Harmony Player" },
-    { name: "Tara D'Souza", score: 290, title: "Sound Explorer" },
+  const titles = [
+    "Grand Maestro",
+    "Maestro",
+    "Virtuoso",
+    "Prodigy",
+    "Rhythm Expert",
+    "Tune Specialist",
+    "Pitch Master",
+    "Melody Ace",
+    "Harmony Player",
+    "Sound Explorer",
   ];
+  const [data, setData] = useState([]);
+
+  useEffect(() => {
+    try {
+      fetch("/api/games/guess-the-instrument/fetch-leaderboard")
+        .then((res) => res.json())
+        .then((data) => {
+          setData(data.leaderboard);
+        });
+    } catch (err) {
+      console.log(err);
+    }
+  }, []);
+
   return (
     <>
       <section className="relative min-h-screen bg-[#002B36] flex  items-center overflow-hidden pt-20 font-sans">
@@ -164,7 +178,7 @@ const RagaRhythmLandingHero = ({ start }) => {
 
             {/* Scrollable list */}
             <ul className="space-y-4 max-h-64 overflow-y-auto pr-2">
-              {leaderboardData.map((player, index) => (
+              {data?.map((player, index) => (
                 <li
                   key={index}
                   className="flex justify-between items-center bg-white p-4 rounded-xl border border-gray-200 hover:border-gray-400 transition-all"
@@ -179,7 +193,7 @@ const RagaRhythmLandingHero = ({ start }) => {
                         <User size={18} className="text-gray-700" />
                         {player.name}
                       </div>
-                      <p className="text-xs text-gray-500">{player.title}</p>
+                      <p className="text-xs text-gray-500">{titles[index] ?? ""}</p>
                     </div>
                   </div>
 

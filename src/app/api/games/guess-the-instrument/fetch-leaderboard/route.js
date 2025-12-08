@@ -9,8 +9,7 @@ export const GET = async () => {
 
     const leaderboard = await LeaderboardInstrument.find()
       .sort({ score: -1 })
-      .limit(10);
-
+   
     return NextResponse.json({ leaderboard });
   } catch (error) {
     return NextResponse.json(

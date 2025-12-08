@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { connectDb } from "@/app/db/connectDb";
-import Leaderboard from "@/app/model/Leaderboard";
+import { Leaderboard } from "@/app/model/Leaderboard";
 
 export const GET = async (request) => {
   try {
@@ -9,16 +9,15 @@ export const GET = async (request) => {
     const { searchParams } = new URL(request.url);
     const state = searchParams.get("state");
 
+    console.log(state);
+
     if (!state) {
-      return NextResponse.json(
-        { error: "State is required" },
-        { status: 400 }
-      );
+      return NextResponse.json({ error: "State is required" }, { status: 400 });
     }
 
-    const leaderboard = await Leaderboard.find({ state })
-      .sort({ score: -1 })
-      .limit(10);
+    const leaderboard = await Leaderboard.find();
+
+    console.log(leaderboard);
 
     return NextResponse.json({ leaderboard });
   } catch (err) {

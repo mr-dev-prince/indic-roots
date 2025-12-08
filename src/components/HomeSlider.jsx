@@ -4,6 +4,7 @@ import React, { useState, useEffect } from "react";
 import { ChevronLeft, ChevronRight, MapPin, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { slides } from "../constants/StatesData";
+import Link from "next/link";
 
 const HomeSlider = () => {
   const [current, setCurrent] = useState(0);
@@ -68,9 +69,12 @@ const HomeSlider = () => {
                 {slide.description}
               </p>
 
-              <button className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-full transition-all duration-300 flex items-center gap-2 mx-auto md:mx-0 hover:scale-105 shadow-lg hover:shadow-orange-600/30">
+              <Link
+                href={`/${slide.state.toLowerCase()}`}
+                className="px-8 cursor-pointer py-4 w-fit bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-full transition-all duration-300 flex items-center gap-2 mx-auto md:mx-0 hover:scale-105 shadow-lg hover:shadow-orange-600/30"
+              >
                 Explore {slide.state} <ArrowRight size={20} />
-              </button>
+              </Link>
             </div>
           </div>
         </div>
