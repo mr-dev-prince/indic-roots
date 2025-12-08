@@ -75,7 +75,7 @@ const Header = () => {
             : "opacity-0 -translate-y-5 pointer-events-none"
         }`}
       >
-        <div className="w-full px-8">
+        <div className="w-full px-4">
           <details className="w-full">
             <summary className="cursor-pointer text-gray-800 font-semibold text-lg hover:text-orange-600 tracking-wide">
               Explore
