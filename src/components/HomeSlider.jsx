@@ -48,9 +48,9 @@ const HomeSlider = () => {
             height={800}
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 z-20 flex items-center justify-center md:justify-start container mx-auto px-6 md:px-12">
+          <div className="absolute inset-0 z-20 flex items-center justify-center md:justify-start container mx-auto px-6 md:px-8">
             <div
-              className={`max-w-2xl text-center md:text-left text-white transition-all duration-1000 delay-300 transform ${
+              className={`text-center md:text-left text-white transition-all duration-1000 delay-300 transform ${
                 index === current
                   ? "translate-y-0 opacity-100"
                   : "translate-y-10 opacity-0"
@@ -60,8 +60,7 @@ const HomeSlider = () => {
                 <MapPin size={18} />
                 <span>Discover {slide.state}</span>
               </div>
-
-              <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight">
+              <h1 className="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight">
                 {slide.tagline}
               </h1>
 

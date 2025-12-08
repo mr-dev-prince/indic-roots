@@ -43,7 +43,7 @@ const GalleryLanding = () => {
                   {user && (
                     <Link
                       href={`/gallery/${user.id}`}
-                      className="px-8 py-4 ..."
+                      className="px-8 py-4 bg-white rounded-full"
                     >
                       Go to Gallery
                     </Link>
