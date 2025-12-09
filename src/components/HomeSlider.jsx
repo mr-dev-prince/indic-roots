@@ -7,6 +7,8 @@ import { slides } from "../constants/StatesData";
 import Link from "next/link";
 
 const HomeSlider = () => {
+  console.log(slides.map((s) => s.state));
+
   const [current, setCurrent] = useState(0);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
 
@@ -69,11 +71,13 @@ const HomeSlider = () => {
                 {slide.description}
               </p>
 
-              <Link
-                href={`/${slide.state.toLowerCase()}`}
-                className="px-8 cursor-pointer py-4 w-fit bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-full transition-all duration-300 flex items-center gap-2 mx-auto md:mx-0 hover:scale-105 shadow-lg hover:shadow-orange-600/30"
-              >
-                Explore {slide.state} <ArrowRight size={20} />
+              <Link href={slide.state}>
+                <button
+                  href={"/rajasthan"}
+                  className="inline-flex w-full max-w-max items-center justify-center gap-2 cursor-pointer px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white font-semibold rounded-full transition-all duration-300 mx-auto md:mx-0 hover:scale-105 shadow-lg hover:shadow-orange-600/30"
+                >
+                  Explore {slide.state} <ArrowRight size={20} />
+                </button>
               </Link>
             </div>
           </div>

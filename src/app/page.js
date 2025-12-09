@@ -2,6 +2,7 @@ import Hero from "@/components/Hero";
 import AIHeritageGuide from "../components/AIHeritageGuide";
 import HeritageFacts from "../components/HeritageFacts";
 import HomeSlider from "../components/HomeSlider";
+import FeedbackSection from "@/components/FeedbackSection";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <HeritageFacts />
       <AIHeritageGuide />
       <HomeSlider />
+      <FeedbackSection/>
     </div>
   );
 }

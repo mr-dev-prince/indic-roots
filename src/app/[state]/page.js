@@ -230,7 +230,7 @@ export default function Page() {
 
             <div className="w-full h-[420px]">
               <iframe
-                title="Rajasthan Map"
+                title={`${data.state.name} Map`}
                 src="https://www.google.com/maps?q=Rajasthan,India&output=embed"
                 className="w-full h-full"
                 loading="lazy"
