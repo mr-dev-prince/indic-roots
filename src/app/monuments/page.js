@@ -1,11 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState,useEffect } from "react";
 import {
   Landmark,
   MapPin,
-  Calendar,
-  ArrowRight,
+
   Compass,
   Camera,
   ChevronRight,
@@ -46,108 +45,6 @@ const MonumentsLanding = () => {
       img: "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?q=80&w=600&auto=format&fit=crop",
     },
   ];
-
-  const stateMonuments = {
-    Delhi: [
-      {
-        name: "Red Fort",
-        year: "1648 AD",
-        history:
-          "The main residence of the Mughal Emperors. Constructed by Shah Jahan using red sandstone.",
-        img: "https://images.unsplash.com/photo-1585506942812-e72b29cef752?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Qutub Minar",
-        year: "1193 AD",
-        history:
-          "The tallest brick minaret in the world. Built by Qutb-ud-din Aibak to celebrate Muslim dominance in Delhi.",
-        img: "https://images.unsplash.com/photo-1555662847-476472569c3e?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Humayun's Tomb",
-        year: "1572 AD",
-        history:
-          "The first garden-tomb in India. It inspired the construction of the Taj Mahal.",
-        img: "https://images.unsplash.com/photo-1566552881560-0be862a7c445?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "India Gate",
-        year: "1931 AD",
-        history:
-          "A war memorial dedicated to 70,000 soldiers of the British Indian Army who died in WWI.",
-        img: "https://images.unsplash.com/photo-1587474262715-9aa03234e568?q=80&w=600&auto=format&fit=crop",
-      },
-    ],
-    Karnataka: [
-      {
-        name: "Hampi (Virupaksha)",
-        year: "7th Century",
-        history:
-          "The capital of the Vijayanagara Empire. A sprawling complex of ruins, temples, and boulders.",
-        img: "https://images.unsplash.com/photo-1620766182966-c6eb5ed2b788?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Mysore Palace",
-        year: "1912 AD",
-        history:
-          "The official residence of the Wadiyar dynasty. Known for its Indo-Saracenic style.",
-        img: "https://images.unsplash.com/photo-1590050752117-238cb0fb5689?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Gol Gumbaz",
-        year: "1656 AD",
-        history:
-          "The mausoleum of King Mohammed Adil Shah. Famous for its whispering gallery.",
-        img: "https://images.unsplash.com/photo-1629217349966-337642502d53?q=80&w=600&auto=format&fit=crop",
-      },
-    ],
-    "Uttar Pradesh": [
-      {
-        name: "Taj Mahal",
-        year: "1632 AD",
-        history:
-          "An ivory-white marble mausoleum. A symbol of eternal love built by Shah Jahan.",
-        img: "https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Fatehpur Sikri",
-        year: "1571 AD",
-        history:
-          "The short-lived capital of the Mughal Empire, built by Emperor Akbar.",
-        img: "https://images.unsplash.com/photo-1600670011467-e8e4e086f6a7?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Bara Imambara",
-        year: "1784 AD",
-        history:
-          "A large complex in Lucknow, famous for its gravity-defying central hall and Bhulbhulaiya (maze).",
-        img: "https://images.unsplash.com/photo-1586863390262-863940565f02?q=80&w=600&auto=format&fit=crop",
-      },
-    ],
-    "Madhya Pradesh": [
-      {
-        name: "Khajuraho Temples",
-        year: "950 AD",
-        history:
-          "Famous for their nagara-style architectural symbolism and erotic sculptures.",
-        img: "https://images.unsplash.com/photo-1605213493515-442a18c8717d?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Sanchi Stupa",
-        year: "3rd Century BCE",
-        history:
-          "One of the oldest stone structures in India, commissioned by Emperor Ashoka.",
-        img: "https://images.unsplash.com/photo-1560100160-6a487aa5f479?q=80&w=600&auto=format&fit=crop",
-      },
-      {
-        name: "Gwalior Fort",
-        year: "10th Century",
-        history:
-          "Described as 'the pearl amongst fortresses in India' by Babur.",
-        img: "https://images.unsplash.com/photo-1625208617675-42da749900df?q=80&w=600&auto=format&fit=crop",
-      },
-    ],
-  };
 
   return (
     <div className="font-sans bg-stone-50 min-h-screen text-gray-800">
@@ -341,53 +238,7 @@ const MonumentsLanding = () => {
 
               <div className="grid grid-cols-1 gap-6">
                 {stateMonuments[activeState].map((monument, idx) => (
-                  <div
-                    key={idx}
-                    className="bg-white p-4 md:p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col md:flex-row gap-6 border border-stone-100 group animate-in fade-in slide-in-from-bottom-4"
-                    style={{ animationDelay: `${idx * 100}ms` }}
-                  >
-                    {/* Image + Built in year */}
-                    <div className="flex flex-col items-start w-full md:w-48 shrink-0">
-                      <div className="w-full h-48 md:h-40 rounded-xl overflow-hidden">
-                        <Image
-                          height={600}
-                          width={600}
-                          src={monument.img}
-                          alt={monument.name}
-                          className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
-                        />
-                      </div>
-                      <div className="mt-4 flex items-center gap-2 text-amber-600 font-bold uppercase text-xs tracking-wider">
-                        <Calendar size={12} /> Built in {monument.year}
-                      </div>
-                    </div>
-
-                    {/* Content */}
-                    <div className="flex-1 flex flex-col justify-center">
-                      <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-amber-700 transition-colors">
-                        {monument.name}
-                      </h3>
-                      <p className="text-gray-600 text-sm leading-relaxed mb-2">
-                        {monument.history}
-                      </p>
-
-                      {/* Travel Details */}
-                      <p className="text-gray-600 text-sm leading-relaxed mb-1">
-                        <b>Nearest Airport:</b> {monument.nearest_airport}
-                      </p>
-                      <p className="text-gray-600 text-sm leading-relaxed mb-1">
-                        <b>Nearest Railway Station:</b>{" "}
-                        {monument.nearest_railway_station}
-                      </p>
-                      <p className="text-gray-600 text-sm leading-relaxed mb-2">
-                        <b>How to reach:</b> {monument.how_to_reach}
-                      </p>
-
-                      <button className="self-start text-sm font-semibold text-stone-900 hover:text-amber-600 flex items-center gap-1 transition-colors border-b-2 border-transparent hover:border-amber-600 pb-0.5">
-                        Read Full History <ArrowRight size={14} />
-                      </button>
-                    </div>
-                  </div>
+                  <MonumentCard key={idx} monument={monument} />
                 ))}
               </div>
             </div>
@@ -399,3 +250,87 @@ const MonumentsLanding = () => {
 };
 
 export default MonumentsLanding;
+
+
+const InfoRow = ({ label, value }) => {
+  if (!value) return null;
+
+  return (
+    <p className="text-sm text-gray-700 mb-1">
+      <span className="font-semibold text-gray-900">{label}:</span> {value}
+    </p>
+  );
+};
+
+const MonumentCard = ({ monument }) => {
+  const [userLocation, setUserLocation] = useState(null);
+
+  useEffect(() => {
+    if ("geolocation" in navigator) {
+      navigator.geolocation.getCurrentPosition((pos) => {
+        setUserLocation({
+          lat: pos.coords.latitude,
+          lng: pos.coords.longitude,
+        });
+      });
+    }
+  }, []);
+
+  const destination = monument.map_coordinates; 
+  console.log(destination)
+  // Expected: "28.6562,77.2410" etc
+const staticMapUrl = destination
+  ? `https://www.google.com/maps?q=${destination}&z=14&output=embed`
+  : null;
+
+const directionsUrl =
+  userLocation && destination
+    ? `https://www.google.com/maps/dir/?api=1&origin=${userLocation.lat},${userLocation.lng}&destination=${destination}`
+    : null;
+
+
+  return (
+    <div className="bg-white rounded-xl shadow-md p-6 space-y-3">
+      <h2 className="text-xl font-bold">{monument.name}</h2>
+
+      <InfoRow label="Built In" value={monument.year} />
+      <InfoRow label="History" value={monument.history} />
+      <InfoRow label="Architectural Style" value={monument.architectural_style} />
+      <InfoRow label="Built By" value={monument.built_by} />
+      <InfoRow label="Entry Fee" value={monument.entry_fee} />
+      <InfoRow label="Best Time to Visit" value={monument.best_time_to_visit} />
+      <InfoRow label="Opening Hours" value={monument.opening_hours} />
+      <InfoRow label="UNESCO Status" value={monument.unesco_status} />
+      <InfoRow label="Nearest Airport" value={monument.nearest_airport} />
+      <InfoRow label="Nearest Railway Station" value={monument.nearest_railway_station} />
+      <InfoRow label="Nearest Metro" value={monument.nearest_metro} />
+      <InfoRow label="How to Reach" value={monument.how_to_reach} />
+      <InfoRow label="Travel Tips" value={monument.travel_tips} />
+
+      {/* Map Embed */}
+    <>
+  {staticMapUrl && (
+    <iframe
+      src={staticMapUrl}
+      width="100%"
+      height="250"
+      className="rounded-xl border"
+      loading="lazy"
+    />
+  )}
+
+  {directionsUrl && (
+    <a
+      href={directionsUrl}
+      target="_blank"
+      className="inline-block mt-3 text-blue-600 font-semibold"
+    >
+      Open Directions in Google Maps
+    </a>
+  )}
+</>
+
+    </div>
+  );
+};
+
