@@ -1,6 +1,6 @@
 export default function Unit1WhyWeTravel() {
   return (
-    <main className="min-h-screen bg-linear-to-b from-emerald-50 via-white to-white py-16 px-6 font-sans">
+    <main className="min-h-screen bg-gray-800 py-16 px-6 font-sans">
       <div className="max-w-6xl mx-auto space-y-20">
         {/* ================= Hero ================= */}
         <section className="text-center space-y-6 pt-10">
@@ -8,11 +8,11 @@ export default function Unit1WhyWeTravel() {
             Class 3 · Unit 1
           </span>
 
-          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 leading-tight">
+          <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight">
             Why Do We Travel?
           </h1>
 
-          <p className="text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed">
             Learn why people travel and how journeys help us discover new
             places, people, and cultures in a fun and easy way.
           </p>

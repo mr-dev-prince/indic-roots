@@ -1,7 +1,7 @@
 import Image from "next/image";
 const page = () => {
   return (
-    <main className="min-h-screen bg-linear-to-b from-emerald-50 to-white py-16 px-6 font-sans">
+    <main className="min-h-screen bg-gray-800 py-16 px-6 font-sans">
       <div className="max-w-6xl mx-auto space-y-20 pt-10">
         {/* ================= Hero ================= */}
         <section className="text-center space-y-6">
