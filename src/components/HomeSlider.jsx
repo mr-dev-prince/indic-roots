@@ -33,7 +33,7 @@ const HomeSlider = () => {
   };
 
   return (
-    <div className="relative w-full h-[80vh] md:h-screen overflow-hidden bg-gray-900 group">
+    <div className="relative w-full h-[70vh] md:h-screen overflow-hidden group">
       {slides.map((slide, index) => (
         <div
           key={slide.id}
