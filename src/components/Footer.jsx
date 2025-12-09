@@ -1,4 +1,6 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import {
   Facebook,
   Twitter,
@@ -6,9 +8,58 @@ import {
   Youtube,
   ArrowRight,
   Heart,
+  Loader,
+  Lock,
 } from "lucide-react";
+import { useUser } from "@clerk/nextjs";
+import axios from "axios";
+import sendEmail from "@/lib/sendEmail";
+import Link from "next/link";
+
+const SUBJECT = `
+  Congratulations! You have subscribed to Indic Daily Newsletter.
+`;
+
+const MESSAGE = `
+  You are successfully subscribed to Indic Daily Newsletter.
+  We are happy to have you onboard. Looking forward to have you as our valuable reader.
+`;
 
 const Footer = () => {
+  const { user } = useUser();
+  const [subscribing, setSubscribing] = useState(false);
+
+  const handleSubscribe = async () => {
+    if (!user?.emailAddresses[0]?.emailAddress || !user?.id) {
+      return;
+    }
+    setSubscribing(true);
+    try {
+      const res = await axios.post("/api/newsletter/subscribe", {
+        email: user?.emailAddresses[0]?.emailAddress,
+        userId: user?.id,
+        username: user?.fullName,
+      });
+
+      if (res.status == 201) {
+        await sendEmail({
+          subject: SUBJECT,
+          email: res.data.data.email,
+          username: user.fullName,
+          message: MESSAGE,
+        });
+      }
+      console.log(res);
+    } catch (error) {
+      console.log("Failed to subscribe");
+    } finally {
+      setSubscribing(false);
+    }
+  };
+
+  const isAdmin =
+    user?.emailAddresses[0]?.emailAddress == "chaurasiaprince065@gmail.com";
+
   return (
     <footer className="bg-gray-900 text-white pt-16 pb-8 font-sans border-t border-gray-800">
       <div className="container mx-auto px-6 md:px-12">
@@ -26,6 +77,17 @@ const Footer = () => {
               Celebrating the timeless legacy of India. From the snow-capped
               Himalayas to the serene backwaters, discover the soul of a nation.
             </p>
+            <div>
+              {isAdmin && (
+                <Link
+                  href={"/admin"}
+                  className="flex gap-4 bg-gray-700/50 p-2 rounded-full border-2 px-12 border-gray-900/50 hover:scale-95 duration-150"
+                >
+                  <Lock />
+                  Admin
+                </Link>
+              )}
+            </div>
           </div>
           <div>
             <h3 className="text-lg font-serif font-semibold mb-6 text-orange-500">
@@ -80,14 +142,25 @@ const Footer = () => {
             <form className="flex flex-col space-y-3">
               <input
                 type="email"
+                disabled
+                value={user?.emailAddresses[0]?.emailAddress || ""}
                 placeholder="Your email address"
-                className="bg-gray-800 border border-gray-700 text-white px-4 py-3 rounded focus:outline-none focus:border-orange-500 transition"
+                className="bg-gray-800 border border-gray-700 text-gray-400 px-4 py-3 rounded focus:outline-none focus:border-orange-500 transition"
               />
               <button
+                onClick={handleSubscribe}
                 type="button"
                 className="bg-orange-600 hover:bg-orange-700 text-white px-4 py-3 rounded font-medium transition-colors flex items-center justify-center gap-2"
               >
-                Subscribe <ArrowRight size={18} />
+                {subscribing ? (
+                  <>
+                    <Loader size={18} className="animate-spin" />
+                  </>
+                ) : (
+                  <>
+                    Subscribe <ArrowRight size={18} />
+                  </>
+                )}
               </button>
             </form>
           </div>

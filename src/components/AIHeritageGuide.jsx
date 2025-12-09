@@ -1,14 +1,9 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import {
-  MessageSquare,
-  Send,
-  Sparkles,
-  Bot,
-  User,
-} from "lucide-react";
+import { MessageSquare, Send, Sparkles, Bot, User } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 const AIHeritageGuide = () => {
   const [showReply, setShowReply] = useState(false);
@@ -16,7 +11,7 @@ const AIHeritageGuide = () => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowReply(true);
-    }, 1500); 
+    }, 1500);
     return () => clearTimeout(timer);
   }, []);
   //TODO-P: show the reply continuously in intervals
@@ -46,12 +41,12 @@ const AIHeritageGuide = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <button className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-orange-600/40 flex items-center gap-3 hover:-translate-y-1">
+              <Link
+                href={"/chat"}
+                className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-orange-600/40 flex items-center gap-3 hover:-translate-y-1"
+              >
                 Start Chatting <MessageSquare size={20} />
-              </button>
-              <button className="px-8 py-4 bg-transparent border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white text-lg font-medium rounded-full transition-all duration-300">
-                Learn How it Works
-              </button>
+              </Link>
             </div>
             <div className="pt-4 text-sm text-gray-500 flex items-center justify-center lg:justify-start gap-2">
               <div className="flex -space-x-2">

@@ -24,7 +24,7 @@ const Header = () => {
 
   return (
     <header
-      className={`fixed w-full z-50 transition-all duration-300 ${
+      className={`fixed w-full z-9999 transition-all duration-300 ${
         isScrolled
           ? "bg-white/90 backdrop-blur-md shadow-md py-3 text-gray-800"
           : "bg-transparent py-5 text-white"
