@@ -81,27 +81,27 @@ const Header = () => {
               Explore
             </summary>
             <div className="flex flex-col mt-3 pl-4">
-              <a
+              <Link
                 href="/history"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="text-gray-700 py-1 hover:text-orange-600"
               >
                 History
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/culture"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="text-gray-700 py-1 hover:text-orange-600"
               >
                 Culture
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/monuments"
                 onClick={() => setIsMobileMenuOpen(false)}
                 className="text-gray-700 py-1 hover:text-orange-600"
               >
                 Monuments
-              </a>
+              </Link>
             </div>
           </details>
         </div>

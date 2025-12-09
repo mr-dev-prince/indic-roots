@@ -1,10 +1,5 @@
-
 const page = () => {
-  return (
-    <div className="min-h-screen">
-      dummy data
-    </div>
-  )
-}
+  return <div className="min-h-screen">Dummy Data to be added</div>;
+};
 
-export default page
+export default page;
