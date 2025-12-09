@@ -13,7 +13,7 @@ const Class8Page = () => {
     "Understand sustainable tourism practices",
     "Plan international trips with budgeting",
     "Use travel technology and tools safely",
-    "Develop global citizenship and ethical travel habits",
+    "Develop global citizenship and ethical travel habits", 
   ];
 
   const learningFocus =

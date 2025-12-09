@@ -55,6 +55,18 @@ const AIChatPage = () => {
         throw new Error("ReadableStream not supported");
       }
 
+      if (res.status === 429) {
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: Date.now(),
+            type: "bot",
+            text: "You are sending messages too fast. Please wait a few seconds.",
+          },
+        ]);
+        return;
+      }
+
       const reader = res.body.getReader();
       const decoder = new TextDecoder();
 
