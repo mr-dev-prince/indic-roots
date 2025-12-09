@@ -277,14 +277,17 @@ const MonumentCard = ({ monument }) => {
   }, []);
 
   const destination = monument.map_coordinates; 
+  console.log(destination)
   // Expected: "28.6562,77.2410" etc
+const staticMapUrl = destination
+  ? `https://www.google.com/maps?q=${destination}&z=14&output=embed`
+  : null;
 
-  const mapUrl =
-    userLocation && destination
-      ? `https://www.google.com/maps/dir/?api=1&origin=${userLocation.lat},${userLocation.lng}&destination=${destination}&travelmode=driving`
-      : destination
-      ? `https://www.google.com/maps?q=${destination}`
-      : null;
+const directionsUrl =
+  userLocation && destination
+    ? `https://www.google.com/maps/dir/?api=1&origin=${userLocation.lat},${userLocation.lng}&destination=${destination}`
+    : null;
+
 
   return (
     <div className="bg-white rounded-xl shadow-md p-6 space-y-3">
@@ -305,16 +308,28 @@ const MonumentCard = ({ monument }) => {
       <InfoRow label="Travel Tips" value={monument.travel_tips} />
 
       {/* Map Embed */}
-      {mapUrl && (
-        <iframe
-          src={mapUrl}
-          width="100%"
-          height="250"
-          className="rounded-xl mt-4 border"
-          allowFullScreen
-          loading="lazy"
-        />
-      )}
+    <>
+  {staticMapUrl && (
+    <iframe
+      src={staticMapUrl}
+      width="100%"
+      height="250"
+      className="rounded-xl border"
+      loading="lazy"
+    />
+  )}
+
+  {directionsUrl && (
+    <a
+      href={directionsUrl}
+      target="_blank"
+      className="inline-block mt-3 text-blue-600 font-semibold"
+    >
+      Open Directions in Google Maps
+    </a>
+  )}
+</>
+
     </div>
   );
 };
