@@ -2,10 +2,11 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { Plus, Upload, X } from "lucide-react";
+import { Plus, X } from "lucide-react";
 import { useUser } from "@clerk/nextjs";
 import { useUpload } from "@/hooks/useUpload";
 import MemoriesListCard from "../components/MemoriesListCard";
+import { notifyError, notifySuccess } from "@/lib/toast";
 
 const UserSpace = () => {
   const { user, isLoaded, isSignedIn } = useUser();
@@ -30,10 +31,12 @@ const UserSpace = () => {
       if (!res.ok) throw new Error("Failed to load memories");
 
       const data = await res.json();
-      if (!data.success) throw new Error(data.error);
 
+      if (!data.success) throw new Error(data.error);
+      notifySuccess("Memories fetched !");
       setMemories(data.data);
     } catch (err) {
+      notifyError("Failed to fetch memory.");
       setError(err.message || "Unable to load memories");
     } finally {
       setLoading(false);
@@ -71,11 +74,12 @@ const UserSpace = () => {
       });
 
       if (!res.ok) throw new Error("Failed to save memory");
-
+      notifySuccess("Memory added successfully !");
       setPreviewImage(null);
       setPreviewFile(null);
       fetchMemories();
     } catch (err) {
+      notifyError(err.message || "Failed to save memory");
       setError(err.message || "Upload failed");
     }
   };

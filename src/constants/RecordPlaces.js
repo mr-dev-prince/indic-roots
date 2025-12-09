@@ -57,7 +57,7 @@ export const recordPlaces = [
       "Receiving an average annual rainfall of 11,777 mm, Mawsynram is famous for its lush landscapes and heavy monsoon rains.",
     category: "Natural / Rainfall",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mawsynram_view.jpg",
+      "https://www.stayvista.com/blog/wp-content/uploads/2025/05/iftekhar-nibir-RGuAFkcG7OY-unsplash-1024x768.jpg",
   },
   {
     name: "Roopkund Lake",
@@ -66,8 +66,7 @@ export const recordPlaces = [
     description:
       "A high-altitude glacial lake containing hundreds of human skeletons dating back centuries, shrouded in mystery and trekking allure.",
     category: "Natural / Lake / Historical",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/1/16/Roopkund_Lake_Uttarakhand.jpg",
+    image: "https://plus.unsplash.com/premium_photo-1719799235954-0f83cd00889c",
   },
   {
     name: "Rann of Kutch",
@@ -76,8 +75,7 @@ export const recordPlaces = [
     description:
       "Famous for its white salt flats, seasonal flooding, and the Rann Utsav cultural festival.",
     category: "Natural / Desert",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rann_of_Kutch_White_Desert.jpg",
+    image: "https://images.unsplash.com/photo-1669015881702-951de590db31",
   },
   {
     name: "Meenakshi Temple",
@@ -86,8 +84,7 @@ export const recordPlaces = [
     description:
       "A historic temple complex with intricately carved towers, vibrant architecture, and cultural significance.",
     category: "Historical / Temple",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/Meenakshi_Temple_Towers_Madurai.jpg",
+    image: "https://images.unsplash.com/photo-1692173248120-59547c3d4653",
   },
   {
     name: "Vembanad Lake",
@@ -96,7 +93,6 @@ export const recordPlaces = [
     description:
       "Stretching 96.5 km, it forms the largest wetland system in India and is known for houseboats and birdwatching.",
     category: "Natural / Lake",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/0/0a/Vembanad_Lake_Kerala.jpg",
+    image: "https://images.unsplash.com/photo-1593243437683-2e1f8af5390f",
   },
 ];

@@ -193,9 +193,7 @@ const RecordPlacesLanding = () => {
               </div>
             </div>
           </aside>
-
-          {/* Right: Content Cards */}
-          <main className="pt-16 grid grid-cols-1 ">
+          <main className="pt-16 space-y-6  ">
             {recordPlaces
               .filter((place) => place.category === activeCategory)
               .map((place, idx) => (
@@ -203,14 +201,14 @@ const RecordPlacesLanding = () => {
                   key={idx}
                   className="group flex bg-[#161B22] rounded-2xl border border-[#242C39] hover:border-[#FF9F1C]/60
                    transition-shadow duration-300 shadow-lg hover:shadow-[0_0_20px_-4px_#FF9F1C40]
-                  h-56 "
+                  h-56"
                   style={{
                     animation: "fadeUp 0.5s ease forwards",
                     animationDelay: `${idx * 80}ms`,
                   }}
                 >
                   {/* Image (fixed size, no growth) */}
-                  <div className="relative w-48 h-full shrink-0 overflow-hidden rounded-l-2xl">
+                  <div className="relative w-64 h-full shrink-0 overflow-hidden rounded-l-2xl">
                     <Image
                       width={600}
                       height={600}
@@ -254,8 +252,6 @@ const RecordPlacesLanding = () => {
                 </div>
               ))}
           </main>
-
-  
         </div>
 
         {/* Animations */}

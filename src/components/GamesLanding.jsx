@@ -40,12 +40,12 @@ const GamesLanding = () => {
               </p>
 
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                <button className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-orange-600/40 flex items-center gap-3 hover:-translate-y-1">
+                <Link
+                  href={"/games/quiz"}
+                  className="px-8 py-4 bg-orange-600 hover:bg-orange-700 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg hover:shadow-orange-600/40 flex items-center gap-3 hover:-translate-y-1"
+                >
                   Start Playing <Play size={20} fill="currentColor" />
-                </button>
-                <button className="px-8 py-4 bg-transparent border border-gray-600 hover:border-gray-400 text-gray-300 hover:text-white text-lg font-medium rounded-full transition-all duration-300 flex items-center gap-2">
-                  <Trophy size={20} /> View Leaderboard
-                </button>
+                </Link>
               </div>
               <div className="pt-6 flex items-center justify-center lg:justify-start gap-8 text-sm text-gray-500">
                 <div className="flex flex-col items-center lg:items-start">
@@ -85,7 +85,7 @@ const GamesLanding = () => {
                   </div>
                 </div>
                 <div className="p-6 space-y-4">
-                    {/* TODO: MOVE THIS TYPE OF CONSTANTS IN CONSTANT FOLDER OR AT THE TOP OR BOTTOM OF COMPONENT/PAGE*/}
+                  {/* TODO: MOVE THIS TYPE OF CONSTANTS IN CONSTANT FOLDER OR AT THE TOP OR BOTTOM OF COMPONENT/PAGE*/}
                   {[
                     {
                       name: "Aarav P.",
