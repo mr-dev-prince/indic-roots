@@ -85,7 +85,7 @@ const VRLanding = () => {
           title: "Theyyam Ritual Performance",
           duration: "11:20",
           views: "1.8M",
-          img: "https://www.keralatourism.org/images/festivals/description/20190221052802_350_1.jpg",
+          img: "https://images.unsplash.com/photo-1546778316-dfda79f1c84e",
           sketchfab:
             "https://sketchfab.com/models/bde3ad1aef2a420298f60ce880e46b37/embed",
           url: "https://www.youtube.com/embed/lCYKRwz0WA8?si=3Lx6Vb5zQ8d4U0uA",
@@ -166,46 +166,32 @@ const VRLanding = () => {
 
   return (
     <div className="font-sans bg-slate-950 min-h-screen text-white">
-      {/* ==================================================================
-          1. HERO SECTION (Full Screen Height, Cyan/Teal Theme)
-         ================================================================== */}
       <section className="relative min-h-screen flex items-center overflow-hidden pt-20">
-        {/* Background Blobs */}
         <div className="absolute top-0 right-0 w-2/3 h-full bg-cyan-600/10 blur-[120px] rounded-l-full pointer-events-none"></div>
         <div className="absolute bottom-0 left-0 w-1/2 h-1/2 bg-emerald-600/10 blur-[100px] rounded-tr-full pointer-events-none"></div>
-
         <div className="container mx-auto px-6 md:px-12 relative z-10">
           <div className="flex flex-col lg:flex-row items-center gap-16">
-            {/* --- Left Content: Text & CTA --- */}
             <div className="lg:w-1/2 space-y-8 text-center lg:text-left animate-in slide-in-from-left duration-700">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-cyan-800 text-cyan-400 text-sm font-semibold uppercase tracking-wider shadow-[0_0_15px_rgba(34,211,238,0.2)]">
                 <Glasses size={18} className="animate-pulse" />
                 <span>Immersive Reality</span>
               </div>
-
               <h1 className="text-3xl md:text-6xl font-serif font-bold text-white leading-tight">
                 Travel India <br />
                 <span className="text-transparent bg-clip-text bg-linear-to-r from-cyan-400 via-emerald-400 to-cyan-400">
                   From Your Room
                 </span>
               </h1>
-
               <p className="text-lg text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
                 Put on your headset and step into the sanctum of ancient
                 temples, fly over the Himalayas, or walk the bustling streets of
                 Varanasi. No ticket required.
               </p>
-
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
                 <button className="px-8 py-4 bg-linear-to-r from-cyan-600 to-emerald-600 hover:from-cyan-500 hover:to-emerald-500 text-white text-lg font-semibold rounded-full transition-all duration-300 shadow-lg shadow-cyan-900/50 flex items-center gap-3 hover:-translate-y-1">
-                  <Move3d size={20} /> Enter VR Mode
-                </button>
-                <button className="px-8 py-4 bg-transparent border border-slate-600 hover:border-cyan-500 text-slate-400 hover:text-cyan-400 text-lg font-medium rounded-full transition-all duration-300 flex items-center gap-2">
-                  Watch Demo
+                  <Move3d size={20} /> Explore
                 </button>
               </div>
-
-              {/* Compatibility Icons */}
               <div className="pt-8 flex items-center justify-center lg:justify-start gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
                 <div className="text-xs flex flex-col items-center gap-1">
                   <Cast size={24} />
@@ -223,11 +209,8 @@ const VRLanding = () => {
                 </div>
               </div>
             </div>
-
-            {/* --- Right Content: VR Mockup Card --- */}
             <div className="lg:w-1/2 w-full flex justify-center lg:justify-end perspective-1000 animate-in slide-in-from-right duration-700 delay-200">
               <div className="relative w-full max-w-md group">
-                {/* Glow Effect behind card */}
                 <div className="absolute -inset-1 bg-linear-to-r from-cyan-500 to-emerald-500 rounded-3xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
 
                 <div className="relative bg-slate-900 border border-slate-700 rounded-3xl overflow-hidden shadow-2xl transform transition-transform hover:scale-[1.01] duration-500">

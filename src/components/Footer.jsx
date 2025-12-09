@@ -15,6 +15,7 @@ import { useUser } from "@clerk/nextjs";
 import axios from "axios";
 import sendEmail from "@/lib/sendEmail";
 import Link from "next/link";
+import { notifyError, notifySuccess } from "@/lib/toast";
 
 const SUBJECT = `
   Congratulations! You have subscribed to Indic Daily Newsletter.
@@ -49,8 +50,10 @@ const Footer = () => {
           message: MESSAGE,
         });
       }
-      console.log(res);
+
+      notifySuccess("Newsletter Subscribed !");
     } catch (error) {
+      notifyError("Failed to Subscribe");
       console.log("Failed to subscribe");
     } finally {
       setSubscribing(false);
@@ -81,7 +84,7 @@ const Footer = () => {
               {isAdmin && (
                 <Link
                   href={"/admin"}
-                  className="flex gap-4 bg-gray-700/50 p-2 rounded-full border-2 px-12 border-gray-900/50 hover:scale-95 duration-150"
+                  className="flex gap-4 bg-gray-700/50 p-2 rounded-full border-2 px-5 border-gray-900/50 hover:scale-95 duration-150 w-fit"
                 >
                   <Lock />
                   Admin

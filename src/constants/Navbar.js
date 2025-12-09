@@ -14,4 +14,5 @@ export const navLinks = [
   { name: "Marketplace", href: "/marketplace" },
   { name: "Students", href: "/curriculum" },
   { name: "Record Places", href: "/record-places" },
+  { name: "Chat", href: "/chat" },
 ];
